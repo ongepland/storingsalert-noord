@@ -22,7 +22,7 @@
         "verwachting": "De treinen rijden weer normaal rond 12:15 uur."
       },
       "laatst_geplaatst": "2026-11-29T10:00:46.091603+01:00",
-      "laatst_gezien": "2026-11-29T12:10:21.850532+01:00",
+      "laatst_gezien": "2026-11-29T12:15:21.456207+01:00",
       "opgelost": true,
       "reden": "label Arriva",
       "regio": "Twente",
@@ -30,7 +30,7 @@
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 5
+      "voorbij": 6
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -57,7 +57,7 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-29T12:10:21.850532+01:00",
+      "laatst_gezien": "2026-11-29T12:15:21.456207+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
