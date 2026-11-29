@@ -1,37 +1,5 @@
 {
   "actief": {
-    "6069568": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-11-29T06:35:15.175216+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 735,
-        "vervangend_vervoer": "stopbussen"
-      },
-      "getroffen": "Zutphen – Goor",
-      "infoplus_publicatie": "2026-11-29T11:45:03+01:00",
-      "infoplus_start": "2026-11-29T05:54:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "seinstoring",
-        "situatie": "Tussen Zutphen en Goor zijn de beperkingen voorbij.",
-        "titel": "Zutphen - Hengelo",
-        "vervangend_vervoer": "er rijden nog stopbussen",
-        "verwachting": "De treinen rijden weer normaal rond 12:15 uur."
-      },
-      "laatst_geplaatst": "2026-11-29T10:00:46.091603+01:00",
-      "laatst_gezien": "2026-11-29T12:20:25.162112+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Twente",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 7
-    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -57,7 +25,7 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-29T12:30:32.742796+01:00",
+      "laatst_gezien": "2026-11-29T12:35:16.993014+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -79,6 +47,11 @@
       "afgemeld": "2026-11-28T18:40:21.294311+01:00",
       "eerst_gezien": "2026-11-28T14:05:17.032469+01:00",
       "laatst_gezien": "2026-11-28T18:25:22.039751+01:00"
+    },
+    "6069568": {
+      "afgemeld": "2026-11-29T12:35:16.993014+01:00",
+      "eerst_gezien": "2026-11-29T06:35:15.175216+01:00",
+      "laatst_gezien": "2026-11-29T12:20:25.162112+01:00"
     },
     "770c4f22-8a36-458b-b567-d3c6a4aaff73": {
       "afgemeld": "2026-11-29T00:46:36.063067+01:00",
