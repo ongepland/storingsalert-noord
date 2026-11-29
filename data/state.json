@@ -6,11 +6,11 @@
       "geplaatst": {
         "advies": "",
         "impact": "geen treinen",
-        "prognose": 915,
+        "prognose": 735,
         "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Zutphen – Goor",
-      "infoplus_publicatie": "2026-11-29T09:17:08+01:00",
+      "infoplus_publicatie": "2026-11-29T09:56:02+01:00",
       "infoplus_start": "2026-11-29T05:54:00+01:00",
       "inhoud": {
         "advies": "",
@@ -19,10 +19,10 @@
         "situatie": "Door een seinstoring: tussen Zutphen en Goor rijden er geen treinen.",
         "titel": "Zutphen - Hengelo",
         "vervangend_vervoer": "er rijden stopbussen",
-        "verwachting": "Dit duurt tot ongeveer 15:15 uur."
+        "verwachting": "Dit duurt tot ongeveer 12:15 uur."
       },
-      "laatst_geplaatst": "2026-11-29T09:20:22.921836+01:00",
-      "laatst_gezien": "2026-11-29T09:55:19.311387+01:00",
+      "laatst_geplaatst": "2026-11-29T10:00:46.091603+01:00",
+      "laatst_gezien": "2026-11-29T10:00:46.091603+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Twente",
@@ -57,7 +57,7 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-29T09:55:19.311387+01:00",
+      "laatst_gezien": "2026-11-29T10:00:46.091603+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
