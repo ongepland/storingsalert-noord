@@ -5,7 +5,7 @@
       "eerst_gezien": "2026-11-29T06:35:15.175216+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "geen treinen",
+        "impact": "voorbij",
         "prognose": 735,
         "vervangend_vervoer": "stopbussen"
       },
@@ -22,15 +22,15 @@
         "verwachting": "De treinen rijden weer normaal rond 12:15 uur."
       },
       "laatst_geplaatst": "2026-11-29T10:00:46.091603+01:00",
-      "laatst_gezien": "2026-11-29T11:50:23.291127+01:00",
-      "opgelost": false,
+      "laatst_gezien": "2026-11-29T11:55:17.394888+01:00",
+      "opgelost": true,
       "reden": "label Arriva",
       "regio": "Twente",
       "stromen": [
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 1
+      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -57,7 +57,7 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-29T11:50:23.291127+01:00",
+      "laatst_gezien": "2026-11-29T11:55:17.394888+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
