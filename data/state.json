@@ -1,5 +1,36 @@
 {
   "actief": {
+    "6069582": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-11-29T19:05:18.932524+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": 1185,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Geldrop – Roermond",
+      "infoplus_publicatie": "2026-11-29T19:03:11+01:00",
+      "infoplus_start": "2026-11-29T18:57:38+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "defecte trein",
+        "situatie": "Door een defecte trein: tussen Geldrop en Roermond is er een verstoring in de treindienst.",
+        "titel": "Eindhoven - Sittard",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 19:45 uur."
+      },
+      "laatst_gezien": "2026-11-29T19:05:18.932524+01:00",
+      "opgelost": false,
+      "reden": "station(s): Echt, Susteren",
+      "regio": "Limburg",
+      "stromen": [
+        "Limburg"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -25,7 +56,7 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-29T19:00:46.683798+01:00",
+      "laatst_gezien": "2026-11-29T19:05:18.932524+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -58,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-11-29T19:00:46.683798+01:00",
+      "laatst_gezien": "2026-11-29T19:05:18.932524+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
