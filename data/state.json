@@ -5,23 +5,24 @@
       "eerst_gezien": "2026-11-29T16:00:42.306161+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "verstoring",
+        "impact": "minder treinen",
         "prognose": 1005,
         "vervangend_vervoer": ""
       },
       "getroffen": "Almelo – Mariënberg",
-      "infoplus_publicatie": "2026-11-29T15:58:27+01:00",
+      "infoplus_publicatie": "2026-11-29T16:07:39+01:00",
       "infoplus_start": "2026-11-29T15:53:00+01:00",
       "inhoud": {
         "advies": "",
         "fase": "Gevolgen bekend",
         "oorzaak": "persoon op het spoor",
-        "situatie": "Door een persoon op het spoor: tussen Almelo en Mariënberg is er een verstoring in de treindienst.",
+        "situatie": "Door een persoon op het spoor: tussen Almelo en Mariënberg is er vertraging en rijden er minder treinen.",
         "titel": "Almelo - Hardenberg",
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 16:45 uur."
       },
-      "laatst_gezien": "2026-11-29T16:05:16.371178+01:00",
+      "laatst_geplaatst": "2026-11-29T16:10:27.646743+01:00",
+      "laatst_gezien": "2026-11-29T16:10:27.646743+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Vechtdallijnen",
@@ -56,7 +57,7 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-29T16:05:16.371178+01:00",
+      "laatst_gezien": "2026-11-29T16:10:27.646743+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
