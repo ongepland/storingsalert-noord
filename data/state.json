@@ -1,37 +1,5 @@
 {
   "actief": {
-    "6069582": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-11-29T19:05:18.932524+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "vertraging",
-        "prognose": 1200,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Geldrop – Roermond",
-      "infoplus_publicatie": "2026-11-29T19:31:04+01:00",
-      "infoplus_start": "2026-11-29T18:57:38+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Gevolgen bekend",
-        "oorzaak": "defecte trein",
-        "situatie": "Door een defecte trein: tussen Geldrop en Roermond is er vertraging.",
-        "titel": "Eindhoven - Sittard",
-        "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 20:00 uur."
-      },
-      "laatst_geplaatst": "2026-11-29T19:15:22.343354+01:00",
-      "laatst_gezien": "2026-11-29T19:52:04.570991+01:00",
-      "opgelost": false,
-      "reden": "station(s): Echt, Susteren",
-      "regio": "Limburg",
-      "stromen": [
-        "Limburg"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 0
-    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -57,7 +25,7 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-29T20:00:43.249348+01:00",
+      "laatst_gezien": "2026-11-29T20:05:18.583774+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,7 +58,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-11-29T20:00:43.249348+01:00",
+      "laatst_gezien": "2026-11-29T20:05:18.583774+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -112,6 +80,11 @@
       "afgemeld": "2026-11-29T16:45:24.283917+01:00",
       "eerst_gezien": "2026-11-29T16:00:42.306161+01:00",
       "laatst_gezien": "2026-11-29T16:30:38.108913+01:00"
+    },
+    "6069582": {
+      "afgemeld": "2026-11-29T20:05:18.583774+01:00",
+      "eerst_gezien": "2026-11-29T19:05:18.932524+01:00",
+      "laatst_gezien": "2026-11-29T19:52:04.570991+01:00"
     },
     "770c4f22-8a36-458b-b567-d3c6a4aaff73": {
       "afgemeld": "2026-11-29T00:46:36.063067+01:00",
