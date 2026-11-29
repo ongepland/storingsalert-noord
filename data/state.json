@@ -5,23 +5,24 @@
       "eerst_gezien": "2026-11-29T06:35:15.175216+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "verstoring",
+        "impact": "geen treinen",
         "prognose": 495,
         "vervangend_vervoer": ""
       },
       "getroffen": "Zutphen – Hengelo",
-      "infoplus_publicatie": "2026-11-29T06:30:25+01:00",
+      "infoplus_publicatie": "2026-11-29T06:37:06+01:00",
       "infoplus_start": "2026-11-29T05:54:00+01:00",
       "inhoud": {
         "advies": "",
         "fase": "Gevolgen bekend",
         "oorzaak": "seinstoring",
-        "situatie": "Door een seinstoring: tussen Zutphen en Hengelo is er een verstoring in de treindienst.",
+        "situatie": "Door een seinstoring: tussen Zutphen en Hengelo rijden er geen treinen.",
         "titel": "Zutphen - Hengelo",
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 8:15 uur."
       },
-      "laatst_gezien": "2026-11-29T06:35:15.175216+01:00",
+      "laatst_geplaatst": "2026-11-29T06:40:23.025490+01:00",
+      "laatst_gezien": "2026-11-29T06:40:23.025490+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Twente",
@@ -56,7 +57,7 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-29T06:35:15.175216+01:00",
+      "laatst_gezien": "2026-11-29T06:40:23.025490+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
