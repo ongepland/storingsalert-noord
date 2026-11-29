@@ -5,8 +5,8 @@
       "eerst_gezien": "2026-11-29T16:00:42.306161+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "minder treinen",
-        "prognose": 1005,
+        "impact": "voorbij",
+        "prognose": 990,
         "vervangend_vervoer": ""
       },
       "getroffen": "Almelo – Mariënberg",
@@ -22,15 +22,15 @@
         "verwachting": "De treinen rijden weer normaal rond 16:30 uur."
       },
       "laatst_geplaatst": "2026-11-29T16:10:27.646743+01:00",
-      "laatst_gezien": "2026-11-29T16:25:15.869910+01:00",
-      "opgelost": false,
+      "laatst_gezien": "2026-11-29T16:30:38.108913+01:00",
+      "opgelost": true,
       "reden": "label Arriva",
       "regio": "Vechtdallijnen",
       "stromen": [
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 1
+      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -57,7 +57,7 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-29T16:25:15.869910+01:00",
+      "laatst_gezien": "2026-11-29T16:30:38.108913+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -70,11 +70,6 @@
   "fout": false,
   "maand": "2026-11",
   "recent": {
-    "6069556": {
-      "afgemeld": "2026-11-28T16:25:16.515604+01:00",
-      "eerst_gezien": "2026-11-28T13:25:16.019329+01:00",
-      "laatst_gezien": "2026-11-28T16:15:23.071601+01:00"
-    },
     "6069557": {
       "afgemeld": "2026-11-28T18:40:21.294311+01:00",
       "eerst_gezien": "2026-11-28T14:05:17.032469+01:00",
