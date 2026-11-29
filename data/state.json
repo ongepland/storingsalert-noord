@@ -25,7 +25,40 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-29T17:10:23.651196+01:00",
+      "laatst_gezien": "2026-11-29T17:15:27.827352+01:00",
+      "link": "https://www.ns.nl/reisplanner/#/",
+      "opgelost": false,
+      "reden": "calamiteit (wordt altijd gemeld)",
+      "regio": "",
+      "stromen": [],
+      "type": "CALAMITY",
+      "voorbij": 0
+    },
+    "daecb6c1-32ea-4deb-8ead-d75a822a92fb": {
+      "afwezig": 0,
+      "alle_regios": false,
+      "betreft": "niet herkend (landelijk bericht)",
+      "eerst_gezien": "2026-11-29T17:15:27.827352+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": null,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "",
+      "herkend": "",
+      "infoplus_publicatie": "",
+      "infoplus_start": "",
+      "inhoud": {
+        "advies": "",
+        "fase": "",
+        "oorzaak": "",
+        "situatie": "Door uitloop van werkzaamheden rijden er op maandag 30 november veel minder treinen van en naar Weesp. Houd rekening met een langere reistijd, vaker overstappen en drukke treinen.",
+        "titel": "Uitloop werkzaamheden: maandag 30 november veel minder treinen van/naar Weesp",
+        "vervangend_vervoer": "",
+        "verwachting": ""
+      },
+      "laatst_gezien": "2026-11-29T17:15:27.827352+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
