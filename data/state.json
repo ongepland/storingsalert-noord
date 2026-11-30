@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-11-30T15:55:18.026961+01:00",
+      "laatst_gezien": "2026-11-30T16:00:49.765549+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -52,7 +52,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 18:00 uur."
       },
-      "laatst_gezien": "2026-11-30T15:55:18.026961+01:00",
+      "laatst_gezien": "2026-11-30T16:00:49.765549+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -87,7 +87,7 @@
         "verwachting": ""
       },
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-30T15:55:18.026961+01:00",
+      "laatst_gezien": "2026-11-30T16:00:49.765549+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
