@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-11-30T16:55:17.725027+01:00",
+      "laatst_gezien": "2026-11-30T17:00:43.932089+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -52,7 +52,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 18:00 uur."
       },
-      "laatst_gezien": "2026-11-30T16:55:17.725027+01:00",
+      "laatst_gezien": "2026-11-30T17:00:43.932089+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -69,7 +69,7 @@
       "eerst_gezien": "2026-11-25T08:15:25.116145+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "verstoring",
+        "impact": "minder treinen",
         "prognose": null,
         "vervangend_vervoer": ""
       },
@@ -81,13 +81,14 @@
         "advies": "",
         "fase": "",
         "oorzaak": "",
-        "situatie": "Vanwege een staking van een deel van de schoonmakers vragen wij je om je afval mee te nemen bij het verlaten van de trein en het station.",
-        "titel": "Staking schoonmakers",
+        "situatie": "Door de aanhoudende schoonmaakstaking lukt het ons op dit moment minder goed om onze treinen en stations schoon te houden. Help mee, en neem je eigen afval mee. Gooi het buiten het station in een afvalbak. Zo help je ons én je medereizigers om zo prettig mogelijk te blijven reizen.",
+        "titel": "Treinen en stations tijdelijk minder schoon door schoonmaakstaking: Help en neem je afval mee",
         "vervangend_vervoer": "",
         "verwachting": ""
       },
+      "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-11-30T16:55:17.725027+01:00",
+      "laatst_gezien": "2026-11-30T17:00:43.932089+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
