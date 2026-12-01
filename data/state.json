@@ -5,31 +5,32 @@
       "eerst_gezien": "2026-11-30T08:00:43.104727+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "voorbij",
+        "impact": "minder treinen",
         "prognose": 1200,
         "vervangend_vervoer": ""
       },
       "getroffen": "Arnhem Centraal – Doetinchem",
-      "infoplus_publicatie": "2026-12-01T14:10:41+01:00",
+      "infoplus_publicatie": "2026-12-01T15:19:18+01:00",
       "infoplus_start": "2026-11-27T07:19:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Storing voorbij",
+        "fase": "Impact bekend",
         "oorzaak": "beperkingen materieel",
-        "situatie": "Tussen Arnhem Centraal en Doetinchem zijn de beperkingen voorbij.",
+        "situatie": "Door beperkingen in de materieelinzet: tussen Arnhem Centraal en Doetinchem rijden er minder stoptreinen.",
         "titel": "Arnhem - Doetinchem",
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-01T15:20:23.903939+01:00",
-      "opgelost": true,
+      "laatst_geplaatst": "2026-12-01T15:25:17.152147+01:00",
+      "laatst_gezien": "2026-12-01T15:25:17.152147+01:00",
+      "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
       "stromen": [
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 14
+      "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -57,7 +58,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-01T15:20:23.903939+01:00",
+      "laatst_gezien": "2026-12-01T15:25:17.152147+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
