@@ -22,12 +22,43 @@
         "verwachting": "De treinen rijden weer normaal rond donderdag 3 december 20:00 uur."
       },
       "laatst_geplaatst": "2026-12-01T15:25:17.152147+01:00",
-      "laatst_gezien": "2026-12-02T21:55:20.702231+01:00",
+      "laatst_gezien": "2026-12-02T22:00:49.604021+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
       "stromen": [
         "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6069642": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-02T22:00:49.604021+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": 1350,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Sittard – Heerlen",
+      "infoplus_publicatie": "2026-12-02T21:57:06+01:00",
+      "infoplus_start": "2026-12-02T21:34:46+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "hulpdiensten",
+        "situatie": "Door inzet van hulpdiensten: tussen Sittard en Heerlen is er een verstoring in de treindienst.",
+        "titel": "Sittard - Heerlen",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 22:30 uur."
+      },
+      "laatst_gezien": "2026-12-02T22:00:49.604021+01:00",
+      "opgelost": false,
+      "reden": "station(s): Geleen Oost, Hoensbroek, Nuth, Schinnen, Spaubeek",
+      "regio": "Limburg",
+      "stromen": [
+        "Limburg"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -58,7 +89,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-02T21:55:20.702231+01:00",
+      "laatst_gezien": "2026-12-02T22:00:49.604021+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
