@@ -10,19 +10,19 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Landgraaf – Aachen Hbf",
-      "infoplus_publicatie": "2026-12-03T17:51:00+01:00",
+      "infoplus_publicatie": "2026-12-03T20:46:48+01:00",
       "infoplus_start": "2026-12-03T15:55:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Storing voorbij",
         "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Door spoorproblemen in het buitenland: tussen Landgraaf en Aken rijden er geen treinen.",
+        "situatie": "Tussen Landgraaf en Aken zijn de beperkingen voorbij.",
         "titel": "Heerlen - Aachen Hbf",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 21:15 uur."
+        "verwachting": "De treinen rijden weer normaal rond 21:00 uur."
       },
       "laatst_geplaatst": "2026-12-03T17:55:19.028144+01:00",
-      "laatst_gezien": "2026-12-03T20:45:24.456128+01:00",
+      "laatst_gezien": "2026-12-03T20:50:24.272073+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -30,7 +30,7 @@
         "Limburg"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -58,7 +58,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-03T20:45:24.456128+01:00",
+      "laatst_gezien": "2026-12-03T20:50:24.272073+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
