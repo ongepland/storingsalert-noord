@@ -22,10 +22,41 @@
         "verwachting": "De treinen rijden weer normaal rond donderdag 3 december 20:00 uur."
       },
       "laatst_geplaatst": "2026-12-01T15:25:17.152147+01:00",
-      "laatst_gezien": "2026-12-03T06:15:23.741206+01:00",
+      "laatst_gezien": "2026-12-03T06:18:49.283571+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
+      "stromen": [
+        "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6069647": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-03T06:18:49.283571+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": 1140,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Almelo – Hardenberg",
+      "infoplus_publicatie": "2026-12-03T06:17:01+01:00",
+      "infoplus_start": "2026-12-03T06:16:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "beperkingen materieel",
+        "situatie": "Door beperkingen in de materieelinzet: tussen Almelo en Hardenberg rijden er minder stoptreinen.",
+        "titel": "Almelo - Hardenberg",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 19:00 uur."
+      },
+      "laatst_gezien": "2026-12-03T06:18:49.283571+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Vechtdallijnen",
       "stromen": [
         "Oost"
       ],
@@ -58,7 +89,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-03T06:15:23.741206+01:00",
+      "laatst_gezien": "2026-12-03T06:18:49.283571+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
