@@ -22,7 +22,7 @@
         "verwachting": "De treinen rijden weer normaal rond donderdag 3 december 20:00 uur."
       },
       "laatst_geplaatst": "2026-12-01T15:25:17.152147+01:00",
-      "laatst_gezien": "2026-12-03T18:55:17.167593+01:00",
+      "laatst_gezien": "2026-12-03T19:00:47.247571+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -33,7 +33,7 @@
       "voorbij": 0
     },
     "6069647": {
-      "afwezig": 0,
+      "afwezig": 1,
       "eerst_gezien": "2026-12-03T06:18:49.283571+01:00",
       "geplaatst": {
         "advies": "",
@@ -85,7 +85,7 @@
         "verwachting": "Dit duurt tot ongeveer 21:15 uur."
       },
       "laatst_geplaatst": "2026-12-03T17:55:19.028144+01:00",
-      "laatst_gezien": "2026-12-03T18:55:17.167593+01:00",
+      "laatst_gezien": "2026-12-03T19:00:47.247571+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -121,7 +121,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-03T18:55:17.167593+01:00",
+      "laatst_gezien": "2026-12-03T19:00:47.247571+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
