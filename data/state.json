@@ -1,37 +1,5 @@
 {
   "actief": {
-    "6069661": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-03T17:05:19.710482+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "geen treinen",
-        "prognose": 1275,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Landgraaf – Aachen Hbf",
-      "infoplus_publicatie": "2026-12-03T20:46:48+01:00",
-      "infoplus_start": "2026-12-03T15:55:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Tussen Landgraaf en Aken zijn de beperkingen voorbij.",
-        "titel": "Heerlen - Aachen Hbf",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 21:00 uur."
-      },
-      "laatst_geplaatst": "2026-12-03T17:55:19.028144+01:00",
-      "laatst_gezien": "2026-12-03T20:50:24.272073+01:00",
-      "opgelost": false,
-      "reden": "label Arriva",
-      "regio": "Limburg",
-      "stromen": [
-        "Limburg"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 1
-    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -58,7 +26,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-03T21:00:44.559247+01:00",
+      "laatst_gezien": "2026-12-03T21:05:17.079737+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,6 +58,11 @@
       "afgemeld": "2026-12-03T19:10:23.597801+01:00",
       "eerst_gezien": "2026-12-03T06:18:49.283571+01:00",
       "laatst_gezien": "2026-12-03T18:55:17.167593+01:00"
+    },
+    "6069661": {
+      "afgemeld": "2026-12-03T21:05:17.079737+01:00",
+      "eerst_gezien": "2026-12-03T17:05:19.710482+01:00",
+      "laatst_gezien": "2026-12-03T20:50:24.272073+01:00"
     }
   }
 }
