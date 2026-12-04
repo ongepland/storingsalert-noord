@@ -1,37 +1,5 @@
 {
   "actief": {
-    "6069672": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-04T06:25:17.658530+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "geen treinen",
-        "prognose": 495,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Zutphen – Hengelo",
-      "infoplus_publicatie": "2026-12-04T07:00:38+01:00",
-      "infoplus_start": "2026-12-04T05:53:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Impact bekend",
-        "oorzaak": "wisselstoring",
-        "situatie": "Door een wisselstoring: tussen Zutphen en Hengelo rijden er geen treinen.",
-        "titel": "Zutphen - Hengelo",
-        "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 8:15 uur."
-      },
-      "laatst_geplaatst": "2026-12-04T07:05:20.348459+01:00",
-      "laatst_gezien": "2026-12-04T07:15:21.951026+01:00",
-      "opgelost": false,
-      "reden": "station(s): Oldenzaal",
-      "regio": "Twente",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 0
-    },
     "6069673": {
       "afwezig": 0,
       "eerst_gezien": "2026-12-04T06:30:34.610918+01:00",
@@ -53,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 8:30 uur."
       },
-      "laatst_gezien": "2026-12-04T07:25:18.123238+01:00",
+      "laatst_gezien": "2026-12-04T07:30:34.628915+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -84,7 +52,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt ten minste tot 20:00 uur."
       },
-      "laatst_gezien": "2026-12-04T07:25:18.123238+01:00",
+      "laatst_gezien": "2026-12-04T07:30:34.628915+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -120,7 +88,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-04T07:25:18.123238+01:00",
+      "laatst_gezien": "2026-12-04T07:30:34.628915+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -147,6 +115,11 @@
       "afgemeld": "2026-12-03T21:05:17.079737+01:00",
       "eerst_gezien": "2026-12-03T17:05:19.710482+01:00",
       "laatst_gezien": "2026-12-03T20:50:24.272073+01:00"
+    },
+    "6069672": {
+      "afgemeld": "2026-12-04T07:30:34.628915+01:00",
+      "eerst_gezien": "2026-12-04T06:25:17.658530+01:00",
+      "laatst_gezien": "2026-12-04T07:15:21.951026+01:00"
     }
   }
 }
