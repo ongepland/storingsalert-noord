@@ -1,7 +1,7 @@
 {
   "actief": {
     "6069673": {
-      "afwezig": 0,
+      "afwezig": 1,
       "eerst_gezien": "2026-12-04T06:30:34.610918+01:00",
       "geplaatst": {
         "advies": "",
@@ -42,7 +42,7 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Arnhem Centraal – Doetinchem",
-      "infoplus_publicatie": "2026-12-04T06:33:15+01:00",
+      "infoplus_publicatie": "2026-12-04T08:30:43+01:00",
       "infoplus_start": "2026-12-04T06:31:00+01:00",
       "inhoud": {
         "advies": "",
@@ -51,12 +51,43 @@
         "situatie": "Door beperkingen in de materieelinzet: tussen Arnhem Centraal en Doetinchem rijden er minder stoptreinen.",
         "titel": "Arnhem - Doetinchem",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt ten minste tot 20:00 uur."
+        "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-04T08:30:35.562428+01:00",
+      "laatst_gezien": "2026-12-04T08:35:16.402226+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
+      "stromen": [
+        "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6069675": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-04T08:35:16.402226+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": 1170,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Almelo – Hardenberg",
+      "infoplus_publicatie": "2026-12-04T08:33:40+01:00",
+      "infoplus_start": "2026-12-04T08:32:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Impact bekend",
+        "oorzaak": "beperkingen materieel",
+        "situatie": "Door beperkingen in de materieelinzet: tussen Almelo en Hardenberg rijden er minder stoptreinen.",
+        "titel": "Almelo - Hardenberg",
+        "vervangend_vervoer": "",
+        "verwachting": "De treinen rijden weer normaal rond 19:30 uur."
+      },
+      "laatst_gezien": "2026-12-04T08:35:16.402226+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Vechtdallijnen",
       "stromen": [
         "Oost"
       ],
@@ -89,7 +120,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-04T08:30:35.562428+01:00",
+      "laatst_gezien": "2026-12-04T08:35:16.402226+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
