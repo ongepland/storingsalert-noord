@@ -1,37 +1,5 @@
 {
   "actief": {
-    "6069673": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-04T06:30:34.610918+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 510,
-        "vervangend_vervoer": "stopbussen"
-      },
-      "getroffen": "Bad Nieuweschans – Weener",
-      "infoplus_publicatie": "2026-12-04T08:19:26+01:00",
-      "infoplus_start": "2026-12-04T06:02:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Tussen Bad Nieuweschans en Weener zijn de beperkingen voorbij.",
-        "titel": "Groningen - Leer",
-        "vervangend_vervoer": "er rijden nog stopbussen",
-        "verwachting": "De treinen rijden weer normaal rond 8:30 uur."
-      },
-      "laatst_geplaatst": "2026-12-04T07:45:22.196582+01:00",
-      "laatst_gezien": "2026-12-04T08:30:35.562428+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Groningen",
-      "stromen": [
-        "Noord"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 2
-    },
     "6069674": {
       "afwezig": 0,
       "eerst_gezien": "2026-12-04T06:35:23.393602+01:00",
@@ -53,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-04T08:40:25.579714+01:00",
+      "laatst_gezien": "2026-12-04T08:45:25.587528+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -84,7 +52,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 19:30 uur."
       },
-      "laatst_gezien": "2026-12-04T08:40:25.579714+01:00",
+      "laatst_gezien": "2026-12-04T08:45:25.587528+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Vechtdallijnen",
@@ -115,7 +83,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 9:00 uur."
       },
-      "laatst_gezien": "2026-12-04T08:40:25.579714+01:00",
+      "laatst_gezien": "2026-12-04T08:45:25.587528+01:00",
       "opgelost": false,
       "reden": "station(s): Enschede Kennispark",
       "regio": "Twente",
@@ -151,7 +119,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-04T08:40:25.579714+01:00",
+      "laatst_gezien": "2026-12-04T08:45:25.587528+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -183,6 +151,11 @@
       "afgemeld": "2026-12-04T07:30:34.628915+01:00",
       "eerst_gezien": "2026-12-04T06:25:17.658530+01:00",
       "laatst_gezien": "2026-12-04T07:15:21.951026+01:00"
+    },
+    "6069673": {
+      "afgemeld": "2026-12-04T08:45:25.587528+01:00",
+      "eerst_gezien": "2026-12-04T06:30:34.610918+01:00",
+      "laatst_gezien": "2026-12-04T08:30:35.562428+01:00"
     }
   }
 }
