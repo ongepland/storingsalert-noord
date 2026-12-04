@@ -1,5 +1,36 @@
 {
   "actief": {
+    "6069672": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-04T06:25:17.658530+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": 495,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Hengelo – Oldenzaal",
+      "infoplus_publicatie": "2026-12-04T06:23:01+01:00",
+      "infoplus_start": "2026-12-04T05:53:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Impact bekend",
+        "oorzaak": "wisselstoring",
+        "situatie": "Door een wisselstoring: tussen Hengelo en Oldenzaal rijden er minder stoptreinen.",
+        "titel": "Hengelo - Bielefeld",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 8:15 uur."
+      },
+      "laatst_gezien": "2026-12-04T06:25:17.658530+01:00",
+      "opgelost": false,
+      "reden": "station(s): Oldenzaal",
+      "regio": "Twente",
+      "stromen": [
+        "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -26,7 +57,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-04T06:20:23.500623+01:00",
+      "laatst_gezien": "2026-12-04T06:25:17.658530+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
