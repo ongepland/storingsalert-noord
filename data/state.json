@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-04T18:25:16.896050+01:00",
+      "laatst_gezien": "2026-12-04T18:30:43.279505+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -52,7 +52,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 19:30 uur."
       },
-      "laatst_gezien": "2026-12-04T18:25:16.896050+01:00",
+      "laatst_gezien": "2026-12-04T18:30:43.279505+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Vechtdallijnen",
@@ -67,8 +67,8 @@
       "eerst_gezien": "2026-12-04T17:50:23.420070+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "minder treinen",
-        "prognose": 1140,
+        "impact": "voorbij",
+        "prognose": 1110,
         "vervangend_vervoer": ""
       },
       "getroffen": "Groningen – Hoogezand-Sappemeer",
@@ -84,15 +84,15 @@
         "verwachting": "De treinen rijden weer normaal rond 18:30 uur."
       },
       "laatst_geplaatst": "2026-12-04T18:10:23.526670+01:00",
-      "laatst_gezien": "2026-12-04T18:25:16.896050+01:00",
-      "opgelost": false,
+      "laatst_gezien": "2026-12-04T18:30:43.279505+01:00",
+      "opgelost": true,
       "reden": "label Arriva",
       "regio": "Groningen",
       "stromen": [
         "Noord"
       ],
       "type": "DISRUPTION",
-      "voorbij": 1
+      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -120,7 +120,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-04T18:25:16.896050+01:00",
+      "laatst_gezien": "2026-12-04T18:30:43.279505+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
