@@ -10,19 +10,19 @@
         "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Bad Nieuweschans – Weener",
-      "infoplus_publicatie": "2026-12-04T07:40:08+01:00",
+      "infoplus_publicatie": "2026-12-04T08:19:26+01:00",
       "infoplus_start": "2026-12-04T06:02:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Vervangend vervoer",
+        "fase": "Storing voorbij",
         "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Door spoorproblemen in het buitenland: tussen Bad Nieuweschans en Weener rijden er geen treinen.",
+        "situatie": "Tussen Bad Nieuweschans en Weener zijn de beperkingen voorbij.",
         "titel": "Groningen - Leer",
-        "vervangend_vervoer": "er rijden stopbussen",
-        "verwachting": "Dit duurt tot ongeveer 8:30 uur."
+        "vervangend_vervoer": "er rijden nog stopbussen",
+        "verwachting": "De treinen rijden weer normaal rond 8:30 uur."
       },
       "laatst_geplaatst": "2026-12-04T07:45:22.196582+01:00",
-      "laatst_gezien": "2026-12-04T08:20:23.592903+01:00",
+      "laatst_gezien": "2026-12-04T08:25:19.419199+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -30,7 +30,7 @@
         "Noord"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "6069674": {
       "afwezig": 0,
@@ -53,7 +53,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt ten minste tot 20:00 uur."
       },
-      "laatst_gezien": "2026-12-04T08:20:23.592903+01:00",
+      "laatst_gezien": "2026-12-04T08:25:19.419199+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -89,7 +89,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-04T08:20:23.592903+01:00",
+      "laatst_gezien": "2026-12-04T08:25:19.419199+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
