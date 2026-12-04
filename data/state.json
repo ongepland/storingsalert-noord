@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-04T18:20:27.795501+01:00",
+      "laatst_gezien": "2026-12-04T18:25:16.896050+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -52,7 +52,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 19:30 uur."
       },
-      "laatst_gezien": "2026-12-04T18:20:27.795501+01:00",
+      "laatst_gezien": "2026-12-04T18:25:16.896050+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Vechtdallijnen",
@@ -72,19 +72,19 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Groningen – Hoogezand-Sappemeer",
-      "infoplus_publicatie": "2026-12-04T18:08:35+01:00",
+      "infoplus_publicatie": "2026-12-04T18:22:10+01:00",
       "infoplus_start": "2026-12-04T17:41:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Storing voorbij",
         "oorzaak": "brandmelding",
-        "situatie": "Door een brandmelding: tussen Groningen en Hoogezand-Sappemeer rijden er minder treinen.",
+        "situatie": "Tussen Groningen en Hoogezand-Sappemeer zijn de beperkingen voorbij.",
         "titel": "Groningen - Bad Nieuweschans; Groningen - Veendam",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 19:00 uur."
+        "verwachting": "De treinen rijden weer normaal rond 18:30 uur."
       },
       "laatst_geplaatst": "2026-12-04T18:10:23.526670+01:00",
-      "laatst_gezien": "2026-12-04T18:20:27.795501+01:00",
+      "laatst_gezien": "2026-12-04T18:25:16.896050+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -92,7 +92,7 @@
         "Noord"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -120,7 +120,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-04T18:20:27.795501+01:00",
+      "laatst_gezien": "2026-12-04T18:25:16.896050+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
