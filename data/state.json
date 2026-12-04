@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-04T08:50:22.401312+01:00",
+      "laatst_gezien": "2026-12-04T08:55:17.478348+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -52,7 +52,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 19:30 uur."
       },
-      "laatst_gezien": "2026-12-04T08:50:22.401312+01:00",
+      "laatst_gezien": "2026-12-04T08:55:17.478348+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Vechtdallijnen",
@@ -72,18 +72,18 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Hengelo – Enschede",
-      "infoplus_publicatie": "2026-12-04T08:36:41+01:00",
+      "infoplus_publicatie": "2026-12-04T08:49:50+01:00",
       "infoplus_start": "2026-12-04T08:25:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Storing voorbij",
         "oorzaak": "hulpdiensten",
-        "situatie": "Door inzet van hulpdiensten: tussen Hengelo en Enschede is er vertraging en rijden er minder treinen.",
+        "situatie": "Tussen Hengelo en Enschede zijn de beperkingen voorbij.",
         "titel": "Hengelo - Enschede",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 9:00 uur."
+        "verwachting": "De treinen rijden weer normaal rond 9:00 uur."
       },
-      "laatst_gezien": "2026-12-04T08:50:22.401312+01:00",
+      "laatst_gezien": "2026-12-04T08:55:17.478348+01:00",
       "opgelost": false,
       "reden": "station(s): Enschede Kennispark",
       "regio": "Twente",
@@ -91,7 +91,7 @@
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -119,7 +119,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-04T08:50:22.401312+01:00",
+      "laatst_gezien": "2026-12-04T08:55:17.478348+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
