@@ -6,11 +6,11 @@
       "geplaatst": {
         "advies": "",
         "impact": "geen treinen",
-        "prognose": 1035,
+        "prognose": 1095,
         "vervangend_vervoer": ""
       },
       "getroffen": "Arnhem Centraal – Elst",
-      "infoplus_publicatie": "2026-12-05T16:26:27+01:00",
+      "infoplus_publicatie": "2026-12-05T17:00:54+01:00",
       "infoplus_start": "2026-12-05T12:29:00+01:00",
       "inhoud": {
         "advies": "",
@@ -19,10 +19,10 @@
         "situatie": "Door een aanrijding: tussen Arnhem Centraal en Elst rijden er geen treinen.",
         "titel": "Arnhem - Tiel",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 17:30 uur."
+        "verwachting": "Dit duurt tot ongeveer 18:15 uur."
       },
-      "laatst_geplaatst": "2026-12-05T15:25:21.479666+01:00",
-      "laatst_gezien": "2026-12-05T17:00:43.567553+01:00",
+      "laatst_geplaatst": "2026-12-05T17:05:17.446218+01:00",
+      "laatst_gezien": "2026-12-05T17:05:17.446218+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -58,7 +58,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-05T17:00:43.567553+01:00",
+      "laatst_gezien": "2026-12-05T17:05:17.446218+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
