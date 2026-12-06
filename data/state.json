@@ -1,37 +1,5 @@
 {
   "actief": {
-    "6069718": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-06T13:55:17.281602+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "geen treinen",
-        "prognose": 1020,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Arnhem Centraal – Emmerich",
-      "infoplus_publicatie": "2026-12-06T16:39:42+01:00",
-      "infoplus_start": "2026-12-06T12:09:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Tussen Arnhem Centraal en Emmerich zijn de beperkingen voorbij.",
-        "titel": "Arnhem - Duisburg - Düsseldorf",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 16:45 uur."
-      },
-      "laatst_geplaatst": "2026-12-06T16:30:32.599607+01:00",
-      "laatst_gezien": "2026-12-06T16:45:25.361023+01:00",
-      "opgelost": false,
-      "reden": "station(s): Duiven, Westervoort",
-      "regio": "Achterhoek",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 1
-    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -58,7 +26,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-06T16:55:15.805084+01:00",
+      "laatst_gezien": "2026-12-06T17:00:38.815833+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -85,6 +53,11 @@
       "afgemeld": "2026-12-06T08:30:33.167133+01:00",
       "eerst_gezien": "2026-12-06T08:05:20.995581+01:00",
       "laatst_gezien": "2026-12-06T08:15:22.670732+01:00"
+    },
+    "6069718": {
+      "afgemeld": "2026-12-06T17:00:38.815833+01:00",
+      "eerst_gezien": "2026-12-06T13:55:17.281602+01:00",
+      "laatst_gezien": "2026-12-06T16:45:25.361023+01:00"
     }
   }
 }
