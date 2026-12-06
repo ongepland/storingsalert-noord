@@ -6,23 +6,23 @@
       "geplaatst": {
         "advies": "",
         "impact": "geen treinen",
-        "prognose": 900,
+        "prognose": 960,
         "vervangend_vervoer": ""
       },
       "getroffen": "Arnhem Centraal – Emmerich",
-      "infoplus_publicatie": "2026-12-06T14:32:42+01:00",
+      "infoplus_publicatie": "2026-12-06T14:51:41+01:00",
       "infoplus_start": "2026-12-06T12:09:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Impact bekend",
         "oorzaak": "spoorproblemen buitenland",
         "situatie": "Door spoorproblemen in het buitenland: tussen Arnhem Centraal en Emmerich rijden er geen treinen.",
         "titel": "Arnhem - Duisburg - Düsseldorf",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 15:00 uur."
+        "verwachting": "Dit duurt ten minste tot 16:00 uur."
       },
-      "laatst_geplaatst": "2026-12-06T14:35:17.230476+01:00",
-      "laatst_gezien": "2026-12-06T14:50:28.113268+01:00",
+      "laatst_geplaatst": "2026-12-06T14:55:22.717691+01:00",
+      "laatst_gezien": "2026-12-06T14:55:22.717691+01:00",
       "opgelost": false,
       "reden": "station(s): Duiven, Westervoort",
       "regio": "Achterhoek",
@@ -58,7 +58,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-06T14:50:28.113268+01:00",
+      "laatst_gezien": "2026-12-06T14:55:22.717691+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
