@@ -1,7 +1,7 @@
 {
   "actief": {
     "6069751": {
-      "afwezig": 0,
+      "afwezig": 1,
       "eerst_gezien": "2026-12-07T20:35:19.356144+01:00",
       "geplaatst": {
         "advies": "",
@@ -57,7 +57,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-07T20:55:16.667074+01:00",
+      "laatst_gezien": "2026-12-07T21:00:41.782674+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,7 +90,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-07T20:55:16.667074+01:00",
+      "laatst_gezien": "2026-12-07T21:00:41.782674+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
