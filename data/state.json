@@ -1,36 +1,5 @@
 {
   "actief": {
-    "6069751": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-07T20:35:19.356144+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 1260,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Hengelo – Enschede; Hengelo – Hengelo Oost",
-      "infoplus_publicatie": "2026-12-07T20:44:39+01:00",
-      "infoplus_start": "2026-12-07T20:14:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "defecte trein",
-        "situatie": "Tussen Hengelo en Enschede zijn de beperkingen voorbij en tussen Hengelo en Hengelo Oost zijn de beperkingen voorbij.",
-        "titel": "Hengelo - Enschede; Hengelo - Oldenzaal",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 21:00 uur."
-      },
-      "laatst_gezien": "2026-12-07T20:55:16.667074+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Twente",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 2
-    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -57,7 +26,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-07T21:05:18.272149+01:00",
+      "laatst_gezien": "2026-12-07T21:10:23.479450+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,7 +59,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-07T21:05:18.272149+01:00",
+      "laatst_gezien": "2026-12-07T21:10:23.479450+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -132,6 +101,11 @@
       "afgemeld": "2026-12-07T19:00:45.307556+01:00",
       "eerst_gezien": "2026-12-07T18:20:24.730510+01:00",
       "laatst_gezien": "2026-12-07T18:45:22.438991+01:00"
+    },
+    "6069751": {
+      "afgemeld": "2026-12-07T21:10:23.479450+01:00",
+      "eerst_gezien": "2026-12-07T20:35:19.356144+01:00",
+      "laatst_gezien": "2026-12-07T20:55:16.667074+01:00"
     }
   }
 }
