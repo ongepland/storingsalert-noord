@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-07T18:15:24.352597+01:00",
+      "laatst_gezien": "2026-12-07T18:20:24.730510+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -40,24 +40,55 @@
         "prognose": 1275,
         "vervangend_vervoer": ""
       },
-      "getroffen": "Enschede Kennispark – Enschede",
-      "infoplus_publicatie": "2026-12-07T18:08:26+01:00",
+      "getroffen": "Hengelo – Enschede",
+      "infoplus_publicatie": "2026-12-07T18:17:55+01:00",
       "infoplus_start": "2026-12-07T18:06:00+01:00",
       "inhoud": {
         "advies": "",
         "fase": "Gevolgen bekend",
         "oorzaak": "aanrijding",
-        "situatie": "Door een aanrijding: tussen Enschede Kennispark en Enschede rijden er geen treinen.",
-        "titel": "Hengelo - Enschede",
+        "situatie": "Door een aanrijding: tussen Hengelo en Enschede rijden er geen treinen.",
+        "titel": "Deventer - Enschede; Zwolle - Enschede",
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 21:15 uur."
       },
-      "laatst_gezien": "2026-12-07T18:15:24.352597+01:00",
+      "laatst_gezien": "2026-12-07T18:20:24.730510+01:00",
       "opgelost": false,
       "reden": "station(s): Enschede Kennispark",
       "regio": "Twente",
       "stromen": [
         "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6069746": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-07T18:20:24.730510+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": 1125,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Buitenpost – Leeuwarden",
+      "infoplus_publicatie": "2026-12-07T18:14:16+01:00",
+      "infoplus_start": "2026-12-07T17:58:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "persoon op het spoor",
+        "situatie": "Door een persoon op het spoor: tussen Buitenpost en Leeuwarden is er vertraging en rijden er minder treinen.",
+        "titel": "Groningen Europapark - Leeuwarden",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 18:45 uur."
+      },
+      "laatst_gezien": "2026-12-07T18:20:24.730510+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Friesland",
+      "stromen": [
+        "Noord"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -88,7 +119,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-07T18:15:24.352597+01:00",
+      "laatst_gezien": "2026-12-07T18:20:24.730510+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -121,7 +152,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-07T18:15:24.352597+01:00",
+      "laatst_gezien": "2026-12-07T18:20:24.730510+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
