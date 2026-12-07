@@ -1,37 +1,5 @@
 {
   "actief": {
-    "6069736": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-07T11:10:24.483380+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "geen treinen",
-        "prognose": 720,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Roermond – Sittard",
-      "infoplus_publicatie": "2026-12-07T11:41:11+01:00",
-      "infoplus_start": "2026-12-07T10:30:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Impact bekend",
-        "oorzaak": "wisselstoring",
-        "situatie": "Door een wisselstoring: tussen Roermond en Sittard rijden er geen treinen.",
-        "titel": "Roermond - Sittard",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 12:00 uur."
-      },
-      "laatst_geplaatst": "2026-12-07T11:45:22.155465+01:00",
-      "laatst_gezien": "2026-12-07T12:00:45.829691+01:00",
-      "opgelost": false,
-      "reden": "station(s): Echt, Susteren",
-      "regio": "Limburg",
-      "stromen": [
-        "Limburg"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 0
-    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -58,7 +26,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-07T12:10:23.032836+01:00",
+      "laatst_gezien": "2026-12-07T12:15:25.804237+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -91,7 +59,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-07T12:10:23.032836+01:00",
+      "laatst_gezien": "2026-12-07T12:15:25.804237+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -118,6 +86,11 @@
       "afgemeld": "2026-12-07T11:35:16.441578+01:00",
       "eerst_gezien": "2026-12-07T11:00:44.478107+01:00",
       "laatst_gezien": "2026-12-07T11:20:24.119091+01:00"
+    },
+    "6069736": {
+      "afgemeld": "2026-12-07T12:15:25.804237+01:00",
+      "eerst_gezien": "2026-12-07T11:10:24.483380+01:00",
+      "laatst_gezien": "2026-12-07T12:00:45.829691+01:00"
     }
   }
 }
