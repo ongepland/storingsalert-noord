@@ -1,5 +1,36 @@
 {
   "actief": {
+    "6069735": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-07T11:00:44.478107+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": 705,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Nijmegen – Oss; Nijmegen – Boxmeer",
+      "infoplus_publicatie": "2026-12-07T10:56:11+01:00",
+      "infoplus_start": "2026-12-07T10:49:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "defecte trein",
+        "situatie": "Door een defecte trein: tussen Nijmegen en Oss is er een verstoring in de treindienst en tussen Nijmegen en Boxmeer is er een verstoring in de treindienst.",
+        "titel": "Nijmegen - 's-Hertogenbosch; Nijmegen - Venlo",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 11:45 uur."
+      },
+      "laatst_gezien": "2026-12-07T11:00:44.478107+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Limburg",
+      "stromen": [
+        "Limburg"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -26,7 +57,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-07T10:55:18.027939+01:00",
+      "laatst_gezien": "2026-12-07T11:00:44.478107+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -59,7 +90,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-07T10:55:18.027939+01:00",
+      "laatst_gezien": "2026-12-07T11:00:44.478107+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
