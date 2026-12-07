@@ -1,7 +1,7 @@
 {
   "actief": {
     "02ce5cda-2b22-4077-bc05-dc7cdef65a80": {
-      "afwezig": 2,
+      "afwezig": 3,
       "alle_regios": false,
       "betreft": "niet herkend (landelijk bericht)",
       "eerst_gezien": "2026-12-07T05:53:55.403905+01:00",
@@ -59,7 +59,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-07T06:40:22.442305+01:00",
+      "laatst_gezien": "2026-12-07T06:45:22.126861+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
