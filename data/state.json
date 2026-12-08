@@ -21,44 +21,12 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-08T19:05:40.918826+01:00",
+      "laatst_gezien": "2026-12-08T19:10:22.653733+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
       "stromen": [
         "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 0
-    },
-    "6069762": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-08T16:43:27.095773+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "geen treinen",
-        "prognose": 1155,
-        "vervangend_vervoer": "stopbussen"
-      },
-      "getroffen": "Maastricht Brightlands – Visé",
-      "infoplus_publicatie": "2026-12-08T18:03:12+01:00",
-      "infoplus_start": "2026-12-08T16:33:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Vervangend vervoer",
-        "oorzaak": "gestrande trein",
-        "situatie": "Door een gestrande trein: tussen Maastricht Brightlands en Visé rijden er geen treinen.",
-        "titel": "Maastricht - Liège / Luik",
-        "vervangend_vervoer": "er rijden stopbussen",
-        "verwachting": "De treinen rijden weer normaal rond 19:00 uur."
-      },
-      "laatst_geplaatst": "2026-12-08T17:55:23.043155+01:00",
-      "laatst_gezien": "2026-12-08T18:55:17.140127+01:00",
-      "opgelost": false,
-      "reden": "label Arriva",
-      "regio": "Limburg",
-      "stromen": [
-        "Limburg"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -89,7 +57,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-08T19:05:40.918826+01:00",
+      "laatst_gezien": "2026-12-08T19:10:22.653733+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -122,7 +90,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-08T19:05:40.918826+01:00",
+      "laatst_gezien": "2026-12-08T19:10:22.653733+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -144,6 +112,11 @@
       "afgemeld": "2026-12-07T21:10:23.479450+01:00",
       "eerst_gezien": "2026-12-07T20:35:19.356144+01:00",
       "laatst_gezien": "2026-12-07T20:55:16.667074+01:00"
+    },
+    "6069762": {
+      "afgemeld": "2026-12-08T19:10:22.653733+01:00",
+      "eerst_gezien": "2026-12-08T16:43:27.095773+01:00",
+      "laatst_gezien": "2026-12-08T18:55:17.140127+01:00"
     }
   }
 }
