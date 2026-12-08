@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-08T12:10:22.470981+01:00",
+      "laatst_gezien": "2026-12-08T12:15:29.605233+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -57,7 +57,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-08T12:10:22.470981+01:00",
+      "laatst_gezien": "2026-12-08T12:15:29.605233+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,7 +90,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-08T12:10:22.470981+01:00",
+      "laatst_gezien": "2026-12-08T12:15:29.605233+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -103,11 +103,6 @@
   "fout": false,
   "maand": "2026-12",
   "recent": {
-    "6069736": {
-      "afgemeld": "2026-12-07T12:15:25.804237+01:00",
-      "eerst_gezien": "2026-12-07T11:10:24.483380+01:00",
-      "laatst_gezien": "2026-12-07T12:00:45.829691+01:00"
-    },
     "6069744": {
       "afgemeld": "2026-12-07T19:25:20.798294+01:00",
       "eerst_gezien": "2026-12-07T18:10:24.150502+01:00",
