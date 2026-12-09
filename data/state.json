@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:05 uur."
       },
-      "laatst_gezien": "2026-12-09T11:35:17.003224+01:00",
+      "laatst_gezien": "2026-12-09T11:40:22.676170+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -30,38 +30,6 @@
       ],
       "type": "DISRUPTION",
       "voorbij": 0
-    },
-    "6069784": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-09T10:45:28.803113+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 690,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Didam – Wehl",
-      "infoplus_publicatie": "2026-12-09T11:00:38+01:00",
-      "infoplus_start": "2026-12-09T10:15:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "sein- en overwegstoring",
-        "situatie": "Tussen Didam en Wehl zijn de beperkingen voorbij.",
-        "titel": "Arnhem - Winterswijk",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 11:30 uur."
-      },
-      "laatst_geplaatst": "2026-12-09T10:55:17.965481+01:00",
-      "laatst_gezien": "2026-12-09T11:25:17.699219+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Achterhoek",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 5
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +57,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-09T11:35:17.003224+01:00",
+      "laatst_gezien": "2026-12-09T11:40:22.676170+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -122,7 +90,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-09T11:35:17.003224+01:00",
+      "laatst_gezien": "2026-12-09T11:40:22.676170+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -144,6 +112,11 @@
       "afgemeld": "2026-12-09T09:25:17.085732+01:00",
       "eerst_gezien": "2026-12-09T07:20:27.741821+01:00",
       "laatst_gezien": "2026-12-09T09:10:21.428650+01:00"
+    },
+    "6069784": {
+      "afgemeld": "2026-12-09T11:40:22.676170+01:00",
+      "eerst_gezien": "2026-12-09T10:45:28.803113+01:00",
+      "laatst_gezien": "2026-12-09T11:25:17.699219+01:00"
     }
   }
 }
