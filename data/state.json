@@ -21,12 +21,43 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond donderdag 10 december 20:00 uur."
       },
-      "laatst_gezien": "2026-12-09T19:55:18.753441+01:00",
+      "laatst_gezien": "2026-12-09T20:00:44.929826+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
       "stromen": [
         "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6069795": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-09T20:00:44.929826+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": 1320,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Leeuwarden – Deinum",
+      "infoplus_publicatie": "2026-12-09T19:59:26+01:00",
+      "infoplus_start": "2026-12-09T19:53:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "seinstoring",
+        "situatie": "Door een seinstoring: tussen Leeuwarden en Deinum is er vertraging en rijden er minder treinen.",
+        "titel": "Leeuwarden - Harlingen Haven",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 22:00 uur."
+      },
+      "laatst_gezien": "2026-12-09T20:00:44.929826+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Friesland",
+      "stromen": [
+        "Noord"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -57,7 +88,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-09T19:55:18.753441+01:00",
+      "laatst_gezien": "2026-12-09T20:00:44.929826+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-09T19:55:18.753441+01:00",
+      "laatst_gezien": "2026-12-09T20:00:44.929826+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
