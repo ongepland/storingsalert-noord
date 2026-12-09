@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:05 uur."
       },
-      "laatst_gezien": "2026-12-09T14:30:35.867738+01:00",
+      "laatst_gezien": "2026-12-09T14:35:19.557285+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -41,7 +41,7 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Eindhoven Centraal – Weert",
-      "infoplus_publicatie": "2026-12-09T14:23:01+01:00",
+      "infoplus_publicatie": "2026-12-09T14:34:04+01:00",
       "infoplus_start": "2026-12-09T14:03:00+01:00",
       "inhoud": {
         "advies": "",
@@ -50,9 +50,9 @@
         "situatie": "Door een defecte trein: tussen Eindhoven Centraal en Weert is er vertraging en rijden er minder treinen.",
         "titel": "Eindhoven - Sittard",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt ten minste tot 14:45 uur."
+        "verwachting": "Dit duurt tot ongeveer 15:00 uur."
       },
-      "laatst_gezien": "2026-12-09T14:30:35.867738+01:00",
+      "laatst_gezien": "2026-12-09T14:35:19.557285+01:00",
       "opgelost": false,
       "reden": "station(s): Echt, Susteren",
       "regio": "Limburg",
@@ -88,7 +88,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-09T14:30:35.867738+01:00",
+      "laatst_gezien": "2026-12-09T14:35:19.557285+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -121,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-09T14:30:35.867738+01:00",
+      "laatst_gezien": "2026-12-09T14:35:19.557285+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
