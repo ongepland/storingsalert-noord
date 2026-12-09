@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:05 uur."
       },
-      "laatst_gezien": "2026-12-09T07:40:24.169502+01:00",
+      "laatst_gezien": "2026-12-09T07:45:23.304726+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -37,11 +37,11 @@
       "geplaatst": {
         "advies": "",
         "impact": "geen treinen",
-        "prognose": 600,
+        "prognose": 645,
         "vervangend_vervoer": ""
       },
       "getroffen": "Cuijk – Boxmeer",
-      "infoplus_publicatie": "2026-12-09T07:38:52+01:00",
+      "infoplus_publicatie": "2026-12-09T07:40:11+01:00",
       "infoplus_start": "2026-12-09T07:11:00+01:00",
       "inhoud": {
         "advies": "",
@@ -50,9 +50,10 @@
         "situatie": "Door een seinstoring: tussen Cuijk en Boxmeer rijden er geen treinen.",
         "titel": "Nijmegen - Venlo",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 10:00 uur."
+        "verwachting": "Dit duurt tot ongeveer 10:45 uur."
       },
-      "laatst_gezien": "2026-12-09T07:40:24.169502+01:00",
+      "laatst_geplaatst": "2026-12-09T07:45:23.304726+01:00",
+      "laatst_gezien": "2026-12-09T07:45:23.304726+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -88,7 +89,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-09T07:40:24.169502+01:00",
+      "laatst_gezien": "2026-12-09T07:45:23.304726+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -121,7 +122,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-09T07:40:24.169502+01:00",
+      "laatst_gezien": "2026-12-09T07:45:23.304726+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
