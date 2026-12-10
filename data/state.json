@@ -21,12 +21,43 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond donderdag 10 december 20:00 uur."
       },
-      "laatst_gezien": "2026-12-10T19:20:23.916587+01:00",
+      "laatst_gezien": "2026-12-10T19:25:20.624133+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
       "stromen": [
         "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6069838": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-10T19:25:20.624133+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": 1215,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Groningen – Buitenpost",
+      "infoplus_publicatie": "2026-12-10T19:21:42+01:00",
+      "infoplus_start": "2026-12-10T19:17:25+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "defecte trein",
+        "situatie": "Door een defecte trein: tussen Groningen en Buitenpost is er een verstoring in de treindienst.",
+        "titel": "Groningen Europapark - Leeuwarden",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 20:15 uur."
+      },
+      "laatst_gezien": "2026-12-10T19:25:20.624133+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Friesland",
+      "stromen": [
+        "Noord"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -57,7 +88,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-10T19:20:23.916587+01:00",
+      "laatst_gezien": "2026-12-10T19:25:20.624133+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-10T19:20:23.916587+01:00",
+      "laatst_gezien": "2026-12-10T19:25:20.624133+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
