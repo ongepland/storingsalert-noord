@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond donderdag 10 december 20:00 uur."
       },
-      "laatst_gezien": "2026-12-10T11:05:25.127337+01:00",
+      "laatst_gezien": "2026-12-10T11:10:22.433229+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -53,7 +53,7 @@
         "verwachting": "Dit duurt tot ongeveer 12:15 uur."
       },
       "laatst_geplaatst": "2026-12-10T09:40:23.760200+01:00",
-      "laatst_gezien": "2026-12-10T11:05:25.127337+01:00",
+      "laatst_gezien": "2026-12-10T11:10:22.433229+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -62,38 +62,6 @@
       ],
       "type": "DISRUPTION",
       "voorbij": 0
-    },
-    "6069815": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-10T10:25:19.724611+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 660,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Landgraaf – Aachen Hbf",
-      "infoplus_publicatie": "2026-12-10T10:40:09+01:00",
-      "infoplus_start": "2026-12-10T09:54:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Tussen Landgraaf en Aken zijn de beperkingen voorbij.",
-        "titel": "Heerlen - Aachen Hbf",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 11:00 uur."
-      },
-      "laatst_geplaatst": "2026-12-10T10:35:18.045439+01:00",
-      "laatst_gezien": "2026-12-10T10:55:17.733025+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Limburg",
-      "stromen": [
-        "Limburg"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 3
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -121,7 +89,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-10T11:05:25.127337+01:00",
+      "laatst_gezien": "2026-12-10T11:10:22.433229+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -154,7 +122,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-10T11:05:25.127337+01:00",
+      "laatst_gezien": "2026-12-10T11:10:22.433229+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -191,6 +159,11 @@
       "afgemeld": "2026-12-10T09:10:24.568395+01:00",
       "eerst_gezien": "2026-12-10T06:00:42.622199+01:00",
       "laatst_gezien": "2026-12-10T08:55:19.929884+01:00"
+    },
+    "6069815": {
+      "afgemeld": "2026-12-10T11:10:22.433229+01:00",
+      "eerst_gezien": "2026-12-10T10:25:19.724611+01:00",
+      "laatst_gezien": "2026-12-10T10:55:17.733025+01:00"
     }
   }
 }
