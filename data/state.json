@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond donderdag 10 december 20:00 uur."
       },
-      "laatst_gezien": "2026-12-10T10:20:27.301575+01:00",
+      "laatst_gezien": "2026-12-10T10:25:19.724611+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -53,7 +53,38 @@
         "verwachting": "Dit duurt tot ongeveer 12:15 uur."
       },
       "laatst_geplaatst": "2026-12-10T09:40:23.760200+01:00",
-      "laatst_gezien": "2026-12-10T10:20:27.301575+01:00",
+      "laatst_gezien": "2026-12-10T10:25:19.724611+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Limburg",
+      "stromen": [
+        "Limburg"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6069815": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-10T10:25:19.724611+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "geen treinen",
+        "prognose": 750,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Landgraaf – Aachen Hbf",
+      "infoplus_publicatie": "2026-12-10T10:23:07+01:00",
+      "infoplus_start": "2026-12-10T09:54:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "spoorproblemen buitenland",
+        "situatie": "Door spoorproblemen in het buitenland: tussen Landgraaf en Aken rijden er geen treinen.",
+        "titel": "Heerlen - Aachen Hbf",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 12:30 uur."
+      },
+      "laatst_gezien": "2026-12-10T10:25:19.724611+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -89,7 +120,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-10T10:20:27.301575+01:00",
+      "laatst_gezien": "2026-12-10T10:25:19.724611+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -122,7 +153,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-10T10:20:27.301575+01:00",
+      "laatst_gezien": "2026-12-10T10:25:19.724611+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
