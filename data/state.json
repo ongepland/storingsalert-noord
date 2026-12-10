@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond donderdag 10 december 20:00 uur."
       },
-      "laatst_gezien": "2026-12-10T13:25:19.939860+01:00",
+      "laatst_gezien": "2026-12-10T13:30:36.164875+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -41,18 +41,18 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Geldrop – Roermond",
-      "infoplus_publicatie": "2026-12-10T13:20:27+01:00",
+      "infoplus_publicatie": "2026-12-10T13:25:48+01:00",
       "infoplus_start": "2026-12-10T13:09:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Storing voorbij",
         "oorzaak": "defecte trein",
-        "situatie": "Door een defecte trein: tussen Geldrop en Roermond is er vertraging en rijden er minder treinen.",
+        "situatie": "Tussen Geldrop en Roermond zijn de beperkingen voorbij.",
         "titel": "Eindhoven - Sittard",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 13:45 uur."
+        "verwachting": "De treinen rijden weer normaal rond 13:45 uur."
       },
-      "laatst_gezien": "2026-12-10T13:25:19.939860+01:00",
+      "laatst_gezien": "2026-12-10T13:30:36.164875+01:00",
       "opgelost": false,
       "reden": "station(s): Echt, Susteren",
       "regio": "Limburg",
@@ -60,7 +60,7 @@
         "Limburg"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -88,7 +88,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-10T13:25:19.939860+01:00",
+      "laatst_gezien": "2026-12-10T13:30:36.164875+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -121,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-10T13:25:19.939860+01:00",
+      "laatst_gezien": "2026-12-10T13:30:36.164875+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
