@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-11T18:10:24.325020+01:00",
+      "laatst_gezien": "2026-12-11T18:15:23.558829+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -53,7 +53,7 @@
         "verwachting": "Dit duurt ten minste tot zaterdag 12 december 2:00 uur."
       },
       "laatst_geplaatst": "2026-12-11T15:45:22.844869+01:00",
-      "laatst_gezien": "2026-12-11T18:10:24.325020+01:00",
+      "laatst_gezien": "2026-12-11T18:15:23.558829+01:00",
       "opgelost": false,
       "reden": "station(s): Enschede Kennispark",
       "regio": "Twente",
@@ -62,38 +62,6 @@
       ],
       "type": "DISRUPTION",
       "voorbij": 0
-    },
-    "6069859": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-11T16:00:45.955049+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 1080,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Heerenveen – Leeuwarden",
-      "infoplus_publicatie": "2026-12-11T17:40:30+01:00",
-      "infoplus_start": "2026-12-11T15:38:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "stroomstoring",
-        "situatie": "Tussen Heerenveen en Leeuwarden zijn de beperkingen voorbij.",
-        "titel": "Zwolle - Leeuwarden",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 18:00 uur."
-      },
-      "laatst_geplaatst": "2026-12-11T17:25:16.694175+01:00",
-      "laatst_gezien": "2026-12-11T18:00:45.189487+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Friesland",
-      "stromen": [
-        "Noord"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 4
     },
     "6069860": {
       "afwezig": 0,
@@ -117,7 +85,7 @@
         "verwachting": "De treinen rijden weer normaal rond 18:15 uur."
       },
       "laatst_geplaatst": "2026-12-11T17:25:16.694175+01:00",
-      "laatst_gezien": "2026-12-11T18:10:24.325020+01:00",
+      "laatst_gezien": "2026-12-11T18:15:23.558829+01:00",
       "opgelost": true,
       "reden": "label Arriva",
       "regio": "Friesland",
@@ -125,7 +93,7 @@
         "Noord"
       ],
       "type": "DISRUPTION",
-      "voorbij": 2
+      "voorbij": 3
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -153,7 +121,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-11T18:10:24.325020+01:00",
+      "laatst_gezien": "2026-12-11T18:15:23.558829+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -186,7 +154,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-11T18:10:24.325020+01:00",
+      "laatst_gezien": "2026-12-11T18:15:23.558829+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -223,6 +191,11 @@
       "afgemeld": "2026-12-11T15:30:37.982009+01:00",
       "eerst_gezien": "2026-12-11T14:45:25.367476+01:00",
       "laatst_gezien": "2026-12-11T15:15:24.986597+01:00"
+    },
+    "6069859": {
+      "afgemeld": "2026-12-11T18:15:23.558829+01:00",
+      "eerst_gezien": "2026-12-11T16:00:45.955049+01:00",
+      "laatst_gezien": "2026-12-11T18:00:45.189487+01:00"
     }
   }
 }
