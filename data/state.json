@@ -6,11 +6,11 @@
       "geplaatst": {
         "advies": "Door drukte op de weg rijden de vervangende stopbussen met vertraging. Houdt rekening met een langere reistijd.",
         "impact": "geen treinen",
-        "prognose": 120,
+        "prognose": 1245,
         "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Zwolle – Nijverdal",
-      "infoplus_publicatie": "2026-12-11T15:40:34+01:00",
+      "infoplus_publicatie": "2026-12-11T20:20:30+01:00",
       "infoplus_start": "2026-12-11T03:54:00+01:00",
       "inhoud": {
         "advies": "Door drukte op de weg rijden de vervangende stopbussen met vertraging. Houdt rekening met een langere reistijd.",
@@ -19,10 +19,10 @@
         "situatie": "Door een stroomstoring: tussen Zwolle en Nijverdal rijden er geen treinen.",
         "titel": "Zwolle - Enschede",
         "vervangend_vervoer": "er rijden stopbussen",
-        "verwachting": "Dit duurt ten minste tot zaterdag 12 december 2:00 uur."
+        "verwachting": "Dit duurt tot ongeveer 20:45 uur."
       },
-      "laatst_geplaatst": "2026-12-11T15:45:22.844869+01:00",
-      "laatst_gezien": "2026-12-11T20:20:21.807575+01:00",
+      "laatst_geplaatst": "2026-12-11T20:25:15.565055+01:00",
+      "laatst_gezien": "2026-12-11T20:25:15.565055+01:00",
       "opgelost": false,
       "reden": "station(s): Enschede Kennispark",
       "regio": "Twente",
@@ -58,7 +58,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-11T20:20:21.807575+01:00",
+      "laatst_gezien": "2026-12-11T20:25:15.565055+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -91,7 +91,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-11T20:20:21.807575+01:00",
+      "laatst_gezien": "2026-12-11T20:25:15.565055+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
