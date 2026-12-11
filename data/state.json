@@ -1,37 +1,5 @@
 {
   "actief": {
-    "6069848": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-11T05:00:41.613620+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 1245,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Zwolle – Nijverdal",
-      "infoplus_publicatie": "2026-12-11T20:40:12+01:00",
-      "infoplus_start": "2026-12-11T03:54:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "stroomstoring",
-        "situatie": "Tussen Zwolle en Nijverdal zijn de beperkingen voorbij.",
-        "titel": "Zwolle - Enschede",
-        "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 22:15 uur."
-      },
-      "laatst_geplaatst": "2026-12-11T20:25:15.565055+01:00",
-      "laatst_gezien": "2026-12-11T22:00:50.223787+01:00",
-      "opgelost": true,
-      "reden": "station(s): Enschede Kennispark",
-      "regio": "Twente",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 19
-    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -58,7 +26,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-11T22:10:31.098676+01:00",
+      "laatst_gezien": "2026-12-11T22:15:23.860434+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -91,7 +59,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-11T22:10:31.098676+01:00",
+      "laatst_gezien": "2026-12-11T22:15:23.860434+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -108,6 +76,11 @@
       "afgemeld": "2026-12-11T20:15:30.128214+01:00",
       "eerst_gezien": "2026-12-07T17:15:25.609829+01:00",
       "laatst_gezien": "2026-12-11T20:00:45.448878+01:00"
+    },
+    "6069848": {
+      "afgemeld": "2026-12-11T22:15:23.860434+01:00",
+      "eerst_gezien": "2026-12-11T05:00:41.613620+01:00",
+      "laatst_gezien": "2026-12-11T22:00:50.223787+01:00"
     },
     "6069851": {
       "afgemeld": "2026-12-11T09:25:16.930488+01:00",
