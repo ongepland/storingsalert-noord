@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 13:00 uur."
       },
-      "laatst_gezien": "2026-12-12T09:20:21.427240+01:00",
+      "laatst_gezien": "2026-12-12T09:25:21.196224+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -57,7 +57,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-12T09:20:21.427240+01:00",
+      "laatst_gezien": "2026-12-12T09:25:21.196224+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,7 +90,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-12T09:20:21.427240+01:00",
+      "laatst_gezien": "2026-12-12T09:25:21.196224+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -112,11 +112,6 @@
       "afgemeld": "2026-12-11T22:15:23.860434+01:00",
       "eerst_gezien": "2026-12-11T05:00:41.613620+01:00",
       "laatst_gezien": "2026-12-11T22:00:50.223787+01:00"
-    },
-    "6069851": {
-      "afgemeld": "2026-12-11T09:25:16.930488+01:00",
-      "eerst_gezien": "2026-12-11T09:00:44.904280+01:00",
-      "laatst_gezien": "2026-12-11T09:10:22.529025+01:00"
     },
     "6069857": {
       "afgemeld": "2026-12-11T15:30:37.982009+01:00",
