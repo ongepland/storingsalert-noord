@@ -6,11 +6,11 @@
       "geplaatst": {
         "advies": "",
         "impact": "minder treinen",
-        "prognose": 825,
+        "prognose": 885,
         "vervangend_vervoer": ""
       },
       "getroffen": "Eindhoven Centraal – Sittard",
-      "infoplus_publicatie": "2026-12-12T13:26:55+01:00",
+      "infoplus_publicatie": "2026-12-12T13:35:41+01:00",
       "infoplus_start": "2026-12-12T10:51:20+01:00",
       "inhoud": {
         "advies": "",
@@ -19,10 +19,10 @@
         "situatie": "Door een defecte trein: tussen Eindhoven Centraal en Sittard rijden er minder treinen.",
         "titel": "Eindhoven - Sittard",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 14:00 uur."
+        "verwachting": "Dit duurt tot ongeveer 14:45 uur."
       },
-      "laatst_geplaatst": "2026-12-12T12:45:24.942085+01:00",
-      "laatst_gezien": "2026-12-12T13:35:16.998014+01:00",
+      "laatst_geplaatst": "2026-12-12T13:40:22.298438+01:00",
+      "laatst_gezien": "2026-12-12T13:40:22.298438+01:00",
       "opgelost": false,
       "reden": "station(s): Echt, Susteren",
       "regio": "Limburg",
@@ -58,7 +58,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-12T13:35:16.998014+01:00",
+      "laatst_gezien": "2026-12-12T13:40:22.298438+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -91,7 +91,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-12T13:35:16.998014+01:00",
+      "laatst_gezien": "2026-12-12T13:40:22.298438+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
