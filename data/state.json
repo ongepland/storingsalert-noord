@@ -21,12 +21,43 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 13:15 uur."
       },
-      "laatst_gezien": "2026-12-12T11:00:41.851145+01:00",
+      "laatst_gezien": "2026-12-12T11:05:16.142064+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
       "stromen": [
         "Noord"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6069871": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-12T11:05:16.142064+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": 705,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Geldrop – Roermond",
+      "infoplus_publicatie": "2026-12-12T11:00:59+01:00",
+      "infoplus_start": "2026-12-12T10:51:20+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "defecte trein",
+        "situatie": "Door een defecte trein: tussen Geldrop en Roermond is er een verstoring in de treindienst.",
+        "titel": "Eindhoven - Sittard",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 11:45 uur."
+      },
+      "laatst_gezien": "2026-12-12T11:05:16.142064+01:00",
+      "opgelost": false,
+      "reden": "station(s): Echt, Susteren",
+      "regio": "Limburg",
+      "stromen": [
+        "Limburg"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -57,7 +88,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-12T11:00:41.851145+01:00",
+      "laatst_gezien": "2026-12-12T11:05:16.142064+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-12T11:00:41.851145+01:00",
+      "laatst_gezien": "2026-12-12T11:05:16.142064+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
