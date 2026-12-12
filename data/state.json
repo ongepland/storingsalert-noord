@@ -10,19 +10,19 @@
         "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Bad Nieuweschans – Leer (Ostfriesl)",
-      "infoplus_publicatie": "2026-12-12T11:34:45+01:00",
+      "infoplus_publicatie": "2026-12-12T13:02:06+01:00",
       "infoplus_start": "2026-12-12T07:41:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Vervangend vervoer",
+        "fase": "Storing voorbij",
         "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Door spoorproblemen in het buitenland: tussen Bad Nieuweschans en Leer rijden er geen treinen.",
+        "situatie": "Tussen Bad Nieuweschans en Leer zijn de beperkingen voorbij.",
         "titel": "Groningen - Leer",
-        "vervangend_vervoer": "er rijden stopbussen",
+        "vervangend_vervoer": "er rijden nog stopbussen",
         "verwachting": "De treinen rijden weer normaal rond 13:15 uur."
       },
       "laatst_geplaatst": "2026-12-12T11:40:23.019429+01:00",
-      "laatst_gezien": "2026-12-12T13:00:42.074204+01:00",
+      "laatst_gezien": "2026-12-12T13:05:17.488434+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -30,7 +30,7 @@
         "Noord"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "6069871": {
       "afwezig": 0,
@@ -54,7 +54,7 @@
         "verwachting": "Dit duurt tot ongeveer 13:45 uur."
       },
       "laatst_geplaatst": "2026-12-12T12:45:24.942085+01:00",
-      "laatst_gezien": "2026-12-12T13:00:42.074204+01:00",
+      "laatst_gezien": "2026-12-12T13:05:17.488434+01:00",
       "opgelost": false,
       "reden": "station(s): Echt, Susteren",
       "regio": "Limburg",
@@ -90,7 +90,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-12T13:00:42.074204+01:00",
+      "laatst_gezien": "2026-12-12T13:05:17.488434+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -123,7 +123,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-12T13:00:42.074204+01:00",
+      "laatst_gezien": "2026-12-12T13:05:17.488434+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
