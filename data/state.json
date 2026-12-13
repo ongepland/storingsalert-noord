@@ -1,36 +1,5 @@
 {
   "actief": {
-    "6069898": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-13T16:10:22.294685+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 990,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Geldrop – Roermond",
-      "infoplus_publicatie": "2026-12-13T16:22:38+01:00",
-      "infoplus_start": "2026-12-13T16:00:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "defecte trein",
-        "situatie": "Tussen Geldrop en Roermond zijn de beperkingen voorbij.",
-        "titel": "Eindhoven - Sittard",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 16:30 uur."
-      },
-      "laatst_gezien": "2026-12-13T16:30:33.058628+01:00",
-      "opgelost": true,
-      "reden": "station(s): Echt, Susteren",
-      "regio": "Limburg",
-      "stromen": [
-        "Limburg"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 2
-    },
     "6069899": {
       "afwezig": 0,
       "eerst_gezien": "2026-12-13T16:15:25.353970+01:00",
@@ -52,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 17:15 uur."
       },
-      "laatst_gezien": "2026-12-13T16:40:23.846613+01:00",
+      "laatst_gezien": "2026-12-13T16:45:23.845033+01:00",
       "opgelost": false,
       "reden": "station(s): Duiven, Westervoort",
       "regio": "Achterhoek",
@@ -88,7 +57,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-13T16:40:23.846613+01:00",
+      "laatst_gezien": "2026-12-13T16:45:23.845033+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -121,7 +90,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-13T16:40:23.846613+01:00",
+      "laatst_gezien": "2026-12-13T16:45:23.845033+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -138,6 +107,11 @@
       "afgemeld": "2026-12-13T10:40:23.453880+01:00",
       "eerst_gezien": "2026-12-13T08:55:16.699769+01:00",
       "laatst_gezien": "2026-12-13T10:25:20.783152+01:00"
+    },
+    "6069898": {
+      "afgemeld": "2026-12-13T16:45:23.845033+01:00",
+      "eerst_gezien": "2026-12-13T16:10:22.294685+01:00",
+      "laatst_gezien": "2026-12-13T16:30:33.058628+01:00"
     }
   }
 }
