@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-14T09:40:23.735041+01:00",
+      "laatst_gezien": "2026-12-14T09:45:30.526466+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -53,7 +53,7 @@
         "verwachting": "De treinen rijden weer normaal rond 19:30 uur."
       },
       "laatst_geplaatst": "2026-12-14T04:45:23.376060+01:00",
-      "laatst_gezien": "2026-12-14T09:40:23.735041+01:00",
+      "laatst_gezien": "2026-12-14T09:45:30.526466+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Vechtdallijnen",
@@ -84,7 +84,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 10:15 uur."
       },
-      "laatst_gezien": "2026-12-14T09:40:23.735041+01:00",
+      "laatst_gezien": "2026-12-14T09:45:30.526466+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -104,19 +104,19 @@
         "vervangend_vervoer": "snelbussen"
       },
       "getroffen": "Zuidbroek – Veendam",
-      "infoplus_publicatie": "2026-12-14T09:18:03+01:00",
+      "infoplus_publicatie": "2026-12-14T09:40:44+01:00",
       "infoplus_start": "2026-12-14T08:31:52+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Vervangend vervoer",
+        "fase": "Storing voorbij",
         "oorzaak": "systeemstoring",
-        "situatie": "Door een systeemstoring: tussen Zuidbroek en Veendam rijden er geen treinen.",
+        "situatie": "Tussen Zuidbroek en Veendam zijn de beperkingen voorbij.",
         "titel": "Groningen - Veendam",
-        "vervangend_vervoer": "er rijden snelbussen",
-        "verwachting": "Dit duurt tot ongeveer 10:00 uur."
+        "vervangend_vervoer": "er rijden nog snelbussen",
+        "verwachting": "De treinen rijden weer normaal rond 10:00 uur."
       },
       "laatst_geplaatst": "2026-12-14T09:20:22.431691+01:00",
-      "laatst_gezien": "2026-12-14T09:40:23.735041+01:00",
+      "laatst_gezien": "2026-12-14T09:45:30.526466+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -124,7 +124,7 @@
         "Noord"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -152,7 +152,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-14T09:40:23.735041+01:00",
+      "laatst_gezien": "2026-12-14T09:45:30.526466+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -185,7 +185,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-14T09:40:23.735041+01:00",
+      "laatst_gezien": "2026-12-14T09:45:30.526466+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
