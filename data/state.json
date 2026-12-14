@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_gezien": "2026-12-14T12:05:18.481417+01:00",
+      "laatst_gezien": "2026-12-14T12:10:23.072844+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -53,7 +53,7 @@
         "verwachting": "De treinen rijden weer normaal rond 19:30 uur."
       },
       "laatst_geplaatst": "2026-12-14T04:45:23.376060+01:00",
-      "laatst_gezien": "2026-12-14T12:05:18.481417+01:00",
+      "laatst_gezien": "2026-12-14T12:10:23.072844+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Vechtdallijnen",
@@ -73,19 +73,19 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Nijmegen – Cuijk",
-      "infoplus_publicatie": "2026-12-14T10:07:50+01:00",
+      "infoplus_publicatie": "2026-12-14T12:08:09+01:00",
       "infoplus_start": "2026-12-14T08:04:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Impact bekend",
+        "fase": "Storing voorbij",
         "oorzaak": "seinstoring",
-        "situatie": "Door een seinstoring: tussen Nijmegen en Cuijk rijden er minder treinen.",
+        "situatie": "Tussen Nijmegen en Cuijk zijn de beperkingen voorbij.",
         "titel": "Nijmegen - Venlo",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 12:15 uur."
+        "verwachting": "De treinen rijden weer normaal rond 12:15 uur."
       },
       "laatst_geplaatst": "2026-12-14T10:10:22.783910+01:00",
-      "laatst_gezien": "2026-12-14T12:05:18.481417+01:00",
+      "laatst_gezien": "2026-12-14T12:10:23.072844+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -93,7 +93,7 @@
         "Limburg"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -121,7 +121,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-14T12:05:18.481417+01:00",
+      "laatst_gezien": "2026-12-14T12:10:23.072844+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -154,7 +154,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-14T12:05:18.481417+01:00",
+      "laatst_gezien": "2026-12-14T12:10:23.072844+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
