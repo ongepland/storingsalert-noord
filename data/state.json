@@ -21,7 +21,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 18:00 uur."
       },
-      "laatst_gezien": "2026-12-15T09:05:19.818173+01:00",
+      "laatst_gezien": "2026-12-15T09:10:22.340852+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -53,7 +53,7 @@
         "verwachting": "Dit duurt tot ongeveer 11:15 uur."
       },
       "laatst_geplaatst": "2026-12-15T08:45:23.237581+01:00",
-      "laatst_gezien": "2026-12-15T09:05:19.818173+01:00",
+      "laatst_gezien": "2026-12-15T09:10:22.340852+01:00",
       "opgelost": false,
       "reden": "station(s): Geleen Oost, Hoensbroek, Nuth, Schinnen, Spaubeek",
       "regio": "Limburg",
@@ -62,37 +62,6 @@
       ],
       "type": "DISRUPTION",
       "voorbij": 0
-    },
-    "6069938": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-15T08:45:23.237581+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "verstoring",
-        "prognose": 570,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Hengelo – Bad Bentheim",
-      "infoplus_publicatie": "2026-12-15T08:51:55+01:00",
-      "infoplus_start": "2026-12-15T08:34:50+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "defecte trein",
-        "situatie": "Tussen Hengelo en Bad Bentheim zijn de beperkingen voorbij.",
-        "titel": "Hengelo - Bielefeld",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 9:00 uur."
-      },
-      "laatst_gezien": "2026-12-15T08:55:16.246430+01:00",
-      "opgelost": false,
-      "reden": "station(s): Oldenzaal",
-      "regio": "Twente",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -120,7 +89,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-15T09:05:19.818173+01:00",
+      "laatst_gezien": "2026-12-15T09:10:22.340852+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -153,7 +122,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-15T09:05:19.818173+01:00",
+      "laatst_gezien": "2026-12-15T09:10:22.340852+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -185,6 +154,11 @@
       "afgemeld": "2026-12-14T10:10:22.783910+01:00",
       "eerst_gezien": "2026-12-14T08:45:21.787952+01:00",
       "laatst_gezien": "2026-12-14T09:55:21.732999+01:00"
+    },
+    "6069938": {
+      "afgemeld": "2026-12-15T09:10:22.340852+01:00",
+      "eerst_gezien": "2026-12-15T08:45:23.237581+01:00",
+      "laatst_gezien": "2026-12-15T08:55:16.246430+01:00"
     }
   }
 }
