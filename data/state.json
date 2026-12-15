@@ -6,11 +6,11 @@
       "geplaatst": {
         "advies": "Door een technisch probleem geeft de reisplanner onjuiste adviezen.",
         "impact": "minder treinen",
-        "prognose": 1080,
+        "prognose": 375,
         "vervangend_vervoer": ""
       },
       "getroffen": "Coevorden – Bad Bentheim",
-      "infoplus_publicatie": "2026-12-15T12:14:54+01:00",
+      "infoplus_publicatie": "2026-12-15T14:55:58+01:00",
       "infoplus_start": "2026-12-13T08:47:00+01:00",
       "inhoud": {
         "advies": "Door een technisch probleem geeft de reisplanner onjuiste adviezen.",
@@ -19,10 +19,10 @@
         "situatie": "Door spoorproblemen in het buitenland: tussen Coevorden en Bad Bentheim rijden er minder treinen.",
         "titel": "Coevorden - Bad Bentheim",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 18:00 uur."
+        "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
-      "laatst_geplaatst": "2026-12-15T12:15:21.425778+01:00",
-      "laatst_gezien": "2026-12-15T14:55:17.937623+01:00",
+      "laatst_geplaatst": "2026-12-15T15:00:28.362030+01:00",
+      "laatst_gezien": "2026-12-15T15:00:28.362030+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -58,7 +58,7 @@
       },
       "laatst_geplaatst": "2026-11-30T17:00:43.932089+01:00",
       "laatst_gewijzigd": "2026-11-25T11:05:17.531694+01:00",
-      "laatst_gezien": "2026-12-15T14:55:17.937623+01:00",
+      "laatst_gezien": "2026-12-15T15:00:28.362030+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -91,7 +91,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-15T14:55:17.937623+01:00",
+      "laatst_gezien": "2026-12-15T15:00:28.362030+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
