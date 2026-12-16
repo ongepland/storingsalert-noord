@@ -1,7 +1,7 @@
 {
   "actief": {
     "2fd774d2-c793-41f0-9780-a0c6d5de8b57": {
-      "afwezig": 5,
+      "afwezig": 6,
       "alle_regios": false,
       "betreft": "niet herkend (landelijk bericht)",
       "eerst_gezien": "2026-12-16T05:30:21.889031+01:00",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T06:25:12.905677+01:00",
-      "laatst_gezien": "2026-12-16T09:05:14.335140+01:00",
+      "laatst_gezien": "2026-12-16T09:10:21.103460+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -86,7 +86,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 18:45 uur."
       },
-      "laatst_gezien": "2026-12-16T09:05:14.335140+01:00",
+      "laatst_gezien": "2026-12-16T09:10:21.103460+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -120,7 +120,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-16T09:05:14.335140+01:00",
+      "laatst_gezien": "2026-12-16T09:10:21.103460+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -154,7 +154,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-16T09:05:14.335140+01:00",
+      "laatst_gezien": "2026-12-16T09:10:21.103460+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -164,7 +164,7 @@
       "voorbij": 0
     },
     "ac589025-1c79-4e46-859a-7b0e0913e57f": {
-      "afwezig": 8,
+      "afwezig": 9,
       "alle_regios": false,
       "betreft": "niet herkend (landelijk bericht)",
       "eerst_gezien": "2026-12-07T09:05:25.801616+01:00",
