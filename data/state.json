@@ -7,22 +7,22 @@
         "advies": "",
         "impact": "minder treinen",
         "prognose": 375,
-        "vervangend_vervoer": ""
+        "vervangend_vervoer": "bussen"
       },
       "getroffen": "Coevorden – Bad Bentheim",
-      "infoplus_publicatie": "2026-12-16T06:40:19+01:00",
+      "infoplus_publicatie": "2026-12-16T23:27:33+01:00",
       "infoplus_start": "2026-12-13T08:47:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Impact bekend",
+        "fase": "Vervangend vervoer",
         "oorzaak": "spoorproblemen buitenland",
         "situatie": "Door spoorproblemen in het buitenland: tussen Coevorden en Bad Bentheim rijden er minder treinen.",
         "titel": "Coevorden - Bad Bentheim",
-        "vervangend_vervoer": "",
+        "vervangend_vervoer": "er rijden ook bussen",
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
-      "laatst_geplaatst": "2026-12-16T06:25:12.905677+01:00",
-      "laatst_gezien": "2026-12-16T23:25:12.473704+01:00",
+      "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
+      "laatst_gezien": "2026-12-16T23:30:22.651719+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -56,7 +56,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-16T23:25:12.473704+01:00",
+      "laatst_gezien": "2026-12-16T23:30:22.651719+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,7 +90,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-16T23:25:12.473704+01:00",
+      "laatst_gezien": "2026-12-16T23:30:22.651719+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
