@@ -22,7 +22,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T06:25:12.905677+01:00",
-      "laatst_gezien": "2026-12-16T19:00:41.151250+01:00",
+      "laatst_gezien": "2026-12-16T19:05:19.765502+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -42,19 +42,19 @@
         "vervangend_vervoer": "bussen"
       },
       "getroffen": "Leeuwarden – Sneek",
-      "infoplus_publicatie": "2026-12-16T17:48:29+01:00",
+      "infoplus_publicatie": "2026-12-16T19:03:43+01:00",
       "infoplus_start": "2026-12-16T16:12:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Vervangend vervoer",
+        "fase": "Storing voorbij",
         "oorzaak": "aanrijding",
-        "situatie": "Door een aanrijding: tussen Leeuwarden en Sneek rijden er geen treinen.",
+        "situatie": "Tussen Leeuwarden en Sneek zijn de beperkingen voorbij.",
         "titel": "Leeuwarden - Stavoren",
-        "vervangend_vervoer": "er rijden bussen",
-        "verwachting": "Dit duurt tot ongeveer 19:15 uur."
+        "vervangend_vervoer": "er rijden nog bussen",
+        "verwachting": "De treinen rijden weer normaal rond 19:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T17:00:29.303149+01:00",
-      "laatst_gezien": "2026-12-16T19:00:41.151250+01:00",
+      "laatst_gezien": "2026-12-16T19:05:19.765502+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Friesland",
@@ -62,7 +62,7 @@
         "Noord"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -88,7 +88,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-16T19:00:41.151250+01:00",
+      "laatst_gezien": "2026-12-16T19:05:19.765502+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -122,7 +122,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-16T19:00:41.151250+01:00",
+      "laatst_gezien": "2026-12-16T19:05:19.765502+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
