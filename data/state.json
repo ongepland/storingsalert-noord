@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-16T08:25:13.346261+01:00",
+      "laatst_gezien": "2026-12-16T08:30:23.354728+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T06:25:12.905677+01:00",
-      "laatst_gezien": "2026-12-16T08:25:13.346261+01:00",
+      "laatst_gezien": "2026-12-16T08:30:23.354728+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -86,7 +86,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 18:45 uur."
       },
-      "laatst_gezien": "2026-12-16T08:25:13.346261+01:00",
+      "laatst_gezien": "2026-12-16T08:30:23.354728+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -94,6 +94,39 @@
         "Oost"
       ],
       "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
+      "afwezig": 0,
+      "alle_regios": false,
+      "betreft": "niet herkend (landelijk bericht)",
+      "eerst_gezien": "2026-11-25T08:15:25.116145+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": null,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "",
+      "herkend": "",
+      "infoplus_publicatie": "",
+      "infoplus_start": "",
+      "inhoud": {
+        "advies": "",
+        "fase": "",
+        "oorzaak": "",
+        "situatie": "Door de aanhoudende schoonmaakstaking lukt het ons op dit moment minder goed om onze treinen en stations schoon te houden. Help mee, en neem je eigen afval mee. Gooi het buiten het station in een afvalbak. Zo help je ons én je medereizigers om zo prettig mogelijk te blijven reizen.",
+        "titel": "Treinen en stations tijdelijk minder schoon door schoonmaakstaking: help en neem je afval mee",
+        "vervangend_vervoer": "",
+        "verwachting": ""
+      },
+      "laatst_gezien": "2026-12-16T08:30:23.354728+01:00",
+      "link": "https://www.ns.nl/reisplanner/#/",
+      "opgelost": false,
+      "reden": "calamiteit (wordt altijd gemeld)",
+      "regio": "",
+      "stromen": [],
+      "type": "CALAMITY",
       "voorbij": 0
     },
     "74eec21a-9878-49da-b40f-1eebd966a29f": {
@@ -120,7 +153,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-16T08:25:13.346261+01:00",
+      "laatst_gezien": "2026-12-16T08:30:23.354728+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -130,7 +163,7 @@
       "voorbij": 0
     },
     "ac589025-1c79-4e46-859a-7b0e0913e57f": {
-      "afwezig": 0,
+      "afwezig": 1,
       "alle_regios": false,
       "betreft": "niet herkend (landelijk bericht)",
       "eerst_gezien": "2026-12-07T09:05:25.801616+01:00",
@@ -175,11 +208,6 @@
       "afgemeld": "2026-12-15T09:10:22.340852+01:00",
       "eerst_gezien": "2026-12-15T08:45:23.237581+01:00",
       "laatst_gezien": "2026-12-15T08:55:16.246430+01:00"
-    },
-    "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
-      "afgemeld": "2026-12-16T06:25:12.905677+01:00",
-      "eerst_gezien": "2026-11-25T08:15:25.116145+01:00",
-      "laatst_gezien": "2026-12-16T05:25:15.078844+01:00"
     }
   }
 }
