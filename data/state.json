@@ -1,5 +1,38 @@
 {
   "actief": {
+    "5e431656-04e4-4526-8f8a-698b0234fd30": {
+      "afwezig": 0,
+      "alle_regios": false,
+      "betreft": "niet herkend (landelijk bericht)",
+      "eerst_gezien": "2026-12-17T00:35:13.245881+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": null,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "",
+      "herkend": "",
+      "infoplus_publicatie": "",
+      "infoplus_start": "",
+      "inhoud": {
+        "advies": "",
+        "fase": "",
+        "oorzaak": "",
+        "situatie": "Van maandag 21 december tot en met donderdag 31 december rijden we op enkele trajecten minder treinen in de spits. Op beide kerstdagen rijden de treinen zoals op zondag.  Ook sommige regionale vervoerders rijden een aangepaste dienstregeling tijdens de kerstvakantie en oud en nieuw. Check hiervoor de site van de vervoerder.   Plan je reis in de Reisplanner om te zien wat dit voor jouw reis betekent. Zet de optie ‘Meldingen’ aan om updates te ontvangen over je geplande reis.",
+        "titel": "Aangepaste dienstregeling tijdens de kerstvakantie en oud en nieuw",
+        "vervangend_vervoer": "",
+        "verwachting": ""
+      },
+      "laatst_gezien": "2026-12-17T00:35:13.245881+01:00",
+      "link": "https://www.ns.nl/reisplanner/#/",
+      "opgelost": false,
+      "reden": "calamiteit (wordt altijd gemeld)",
+      "regio": "",
+      "stromen": [],
+      "type": "CALAMITY",
+      "voorbij": 0
+    },
     "6069894": {
       "afwezig": 0,
       "eerst_gezien": "2026-12-15T03:15:31.193032+01:00",
@@ -22,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-17T00:30:29.173188+01:00",
+      "laatst_gezien": "2026-12-17T00:35:13.245881+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -56,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T00:30:29.173188+01:00",
+      "laatst_gezien": "2026-12-17T00:35:13.245881+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -90,7 +123,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-17T00:30:29.173188+01:00",
+      "laatst_gezien": "2026-12-17T00:35:13.245881+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
