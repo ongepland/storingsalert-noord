@@ -22,7 +22,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T06:25:12.905677+01:00",
-      "laatst_gezien": "2026-12-16T18:25:13.294185+01:00",
+      "laatst_gezien": "2026-12-16T18:30:37.187785+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -42,18 +42,18 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Arnhem Centraal – Doetinchem",
-      "infoplus_publicatie": "2026-12-16T04:46:51+01:00",
+      "infoplus_publicatie": "2026-12-16T18:27:45+01:00",
       "infoplus_start": "2026-12-16T04:44:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Impact bekend",
+        "fase": "Storing voorbij",
         "oorzaak": "beperkingen materieel",
-        "situatie": "Door beperkingen in de materieelinzet: tussen Arnhem Centraal en Doetinchem rijden er minder treinen.",
+        "situatie": "Tussen Arnhem Centraal en Doetinchem zijn de beperkingen voorbij.",
         "titel": "Arnhem - Doetinchem",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 18:45 uur."
+        "verwachting": "De treinen rijden weer normaal rond 18:45 uur."
       },
-      "laatst_gezien": "2026-12-16T18:25:13.294185+01:00",
+      "laatst_gezien": "2026-12-16T18:30:37.187785+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -61,7 +61,7 @@
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "6069972": {
       "afwezig": 0,
@@ -85,7 +85,7 @@
         "verwachting": "Dit duurt tot ongeveer 19:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T17:00:29.303149+01:00",
-      "laatst_gezien": "2026-12-16T18:25:13.294185+01:00",
+      "laatst_gezien": "2026-12-16T18:30:37.187785+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Friesland",
@@ -94,38 +94,6 @@
       ],
       "type": "DISRUPTION",
       "voorbij": 0
-    },
-    "6069976": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-16T17:15:17.240433+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 1095,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Roermond – Sittard",
-      "infoplus_publicatie": "2026-12-16T18:08:58+01:00",
-      "infoplus_start": "2026-12-16T16:25:58+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "defecte trein",
-        "situatie": "Tussen Roermond en Sittard zijn de beperkingen voorbij.",
-        "titel": "Roermond - Sittard",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 18:15 uur."
-      },
-      "laatst_geplaatst": "2026-12-16T17:35:14.596467+01:00",
-      "laatst_gezien": "2026-12-16T18:15:18.492058+01:00",
-      "opgelost": true,
-      "reden": "station(s): Echt, Susteren",
-      "regio": "Limburg",
-      "stromen": [
-        "Limburg"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -151,7 +119,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-16T18:25:13.294185+01:00",
+      "laatst_gezien": "2026-12-16T18:30:37.187785+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -185,7 +153,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-16T18:25:13.294185+01:00",
+      "laatst_gezien": "2026-12-16T18:30:37.187785+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -202,6 +170,11 @@
       "afgemeld": "2026-12-16T09:40:17.229132+01:00",
       "eerst_gezien": "2026-12-16T05:30:21.889031+01:00",
       "laatst_gezien": "2026-12-16T08:40:17.073556+01:00"
+    },
+    "6069976": {
+      "afgemeld": "2026-12-16T18:30:37.187785+01:00",
+      "eerst_gezien": "2026-12-16T17:15:17.240433+01:00",
+      "laatst_gezien": "2026-12-16T18:15:18.492058+01:00"
     },
     "ac589025-1c79-4e46-859a-7b0e0913e57f": {
       "afgemeld": "2026-12-16T09:25:14.502075+01:00",
