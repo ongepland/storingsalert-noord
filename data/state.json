@@ -1,5 +1,38 @@
 {
   "actief": {
+    "2fd774d2-c793-41f0-9780-a0c6d5de8b57": {
+      "afwezig": 0,
+      "alle_regios": false,
+      "betreft": "niet herkend (landelijk bericht)",
+      "eerst_gezien": "2026-12-16T05:30:21.889031+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": null,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "",
+      "herkend": "",
+      "infoplus_publicatie": "",
+      "infoplus_start": "",
+      "inhoud": {
+        "advies": "",
+        "fase": "",
+        "oorzaak": "",
+        "situatie": "Door werkzaamheden van zaterdag 19 t/m woensdag 23 december rijden er bussen in plaats van treinen tussen Gouda en Woerden",
+        "titel": "Werkzaamheden Gouda-Woerden zaterdag 19 t/m 23 december",
+        "vervangend_vervoer": "",
+        "verwachting": ""
+      },
+      "laatst_gezien": "2026-12-16T05:30:21.889031+01:00",
+      "link": "https://www.ns.nl/reisplanner/#/",
+      "opgelost": false,
+      "reden": "calamiteit (wordt altijd gemeld)",
+      "regio": "",
+      "stromen": [],
+      "type": "CALAMITY",
+      "voorbij": 0
+    },
     "6069894": {
       "afwezig": 0,
       "eerst_gezien": "2026-12-15T03:15:31.193032+01:00",
@@ -22,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-15T15:00:28.362030+01:00",
-      "laatst_gezien": "2026-12-16T05:25:15.078844+01:00",
+      "laatst_gezien": "2026-12-16T05:30:21.889031+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -53,7 +86,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 18:45 uur."
       },
-      "laatst_gezien": "2026-12-16T05:25:15.078844+01:00",
+      "laatst_gezien": "2026-12-16T05:30:21.889031+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -64,7 +97,7 @@
       "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
-      "afwezig": 0,
+      "afwezig": 1,
       "alle_regios": false,
       "betreft": "niet herkend (landelijk bericht)",
       "eerst_gezien": "2026-11-25T08:15:25.116145+01:00",
@@ -122,7 +155,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-16T05:25:15.078844+01:00",
+      "laatst_gezien": "2026-12-16T05:30:21.889031+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -155,7 +188,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-16T05:25:15.078844+01:00",
+      "laatst_gezien": "2026-12-16T05:30:21.889031+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
