@@ -22,7 +22,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T06:25:12.905677+01:00",
-      "laatst_gezien": "2026-12-16T18:05:18.886900+01:00",
+      "laatst_gezien": "2026-12-16T18:10:20.967760+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -53,7 +53,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 18:45 uur."
       },
-      "laatst_gezien": "2026-12-16T18:05:18.886900+01:00",
+      "laatst_gezien": "2026-12-16T18:10:20.967760+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -85,7 +85,7 @@
         "verwachting": "Dit duurt tot ongeveer 19:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T17:00:29.303149+01:00",
-      "laatst_gezien": "2026-12-16T18:05:18.886900+01:00",
+      "laatst_gezien": "2026-12-16T18:10:20.967760+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Friesland",
@@ -105,19 +105,19 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Roermond – Sittard",
-      "infoplus_publicatie": "2026-12-16T17:50:19+01:00",
+      "infoplus_publicatie": "2026-12-16T18:08:58+01:00",
       "infoplus_start": "2026-12-16T16:25:58+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Impact bekend",
+        "fase": "Storing voorbij",
         "oorzaak": "defecte trein",
-        "situatie": "Door een defecte trein: tussen Roermond en Sittard rijden er geen treinen.",
+        "situatie": "Tussen Roermond en Sittard zijn de beperkingen voorbij.",
         "titel": "Roermond - Sittard",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 18:15 uur."
+        "verwachting": "De treinen rijden weer normaal rond 18:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T17:35:14.596467+01:00",
-      "laatst_gezien": "2026-12-16T18:05:18.886900+01:00",
+      "laatst_gezien": "2026-12-16T18:10:20.967760+01:00",
       "opgelost": false,
       "reden": "station(s): Echt, Susteren",
       "regio": "Limburg",
@@ -125,7 +125,7 @@
         "Limburg"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -151,7 +151,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-16T18:05:18.886900+01:00",
+      "laatst_gezien": "2026-12-16T18:10:20.967760+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -185,7 +185,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-16T18:05:18.886900+01:00",
+      "laatst_gezien": "2026-12-16T18:10:20.967760+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
