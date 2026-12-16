@@ -22,7 +22,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T06:25:12.905677+01:00",
-      "laatst_gezien": "2026-12-16T19:10:21.600247+01:00",
+      "laatst_gezien": "2026-12-16T19:15:15.854128+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -54,7 +54,7 @@
         "verwachting": "De treinen rijden weer normaal rond 19:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T17:00:29.303149+01:00",
-      "laatst_gezien": "2026-12-16T19:10:21.600247+01:00",
+      "laatst_gezien": "2026-12-16T19:15:15.854128+01:00",
       "opgelost": true,
       "reden": "label Arriva",
       "regio": "Friesland",
@@ -62,7 +62,7 @@
         "Noord"
       ],
       "type": "DISRUPTION",
-      "voorbij": 2
+      "voorbij": 3
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -88,7 +88,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-16T19:10:21.600247+01:00",
+      "laatst_gezien": "2026-12-16T19:15:15.854128+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -122,7 +122,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-16T19:10:21.600247+01:00",
+      "laatst_gezien": "2026-12-16T19:15:15.854128+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
