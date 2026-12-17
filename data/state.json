@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T06:20:22.309504+01:00",
+      "laatst_gezien": "2026-12-17T06:25:14.061714+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,41 +55,10 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-17T06:20:22.309504+01:00",
+      "laatst_gezien": "2026-12-17T06:25:14.061714+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 0
-    },
-    "6069985": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-17T06:05:14.472961+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "verstoring",
-        "prognose": 435,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Zwolle – Wierden",
-      "infoplus_publicatie": "2026-12-17T06:00:37+01:00",
-      "infoplus_start": "2026-12-17T05:51:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Gevolgen bekend",
-        "oorzaak": "uitloop werkzaamheden",
-        "situatie": "Door uitloop van werkzaamheden: tussen Zwolle en Wierden is er een verstoring in de treindienst.",
-        "titel": "Zwolle - Enschede",
-        "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 7:15 uur."
-      },
-      "laatst_gezien": "2026-12-17T06:10:17.704742+01:00",
-      "opgelost": false,
-      "reden": "station(s): Enschede Kennispark",
-      "regio": "Twente",
       "stromen": [
         "Oost"
       ],
@@ -106,18 +75,18 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Sittard – Maastricht",
-      "infoplus_publicatie": "2026-12-17T06:00:58+01:00",
+      "infoplus_publicatie": "2026-12-17T06:20:51+01:00",
       "infoplus_start": "2026-12-17T05:54:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Storing voorbij",
         "oorzaak": "gestrande trein",
-        "situatie": "Door een gestrande trein: tussen Sittard en Maastricht is er een verstoring in de treindienst.",
+        "situatie": "Tussen Sittard en Maastricht zijn de beperkingen voorbij.",
         "titel": "Sittard - Maastricht",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 7:00 uur."
+        "verwachting": "De treinen rijden weer normaal rond 6:45 uur."
       },
-      "laatst_gezien": "2026-12-17T06:20:22.309504+01:00",
+      "laatst_gezien": "2026-12-17T06:25:14.061714+01:00",
       "opgelost": false,
       "reden": "station(s): Beek-Elsloo, Bunde, Geleen-Lutterade",
       "regio": "Limburg",
@@ -125,7 +94,7 @@
         "Limburg"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -151,7 +120,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T06:20:22.309504+01:00",
+      "laatst_gezien": "2026-12-17T06:25:14.061714+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -185,7 +154,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-17T06:20:22.309504+01:00",
+      "laatst_gezien": "2026-12-17T06:25:14.061714+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -217,6 +186,11 @@
       "afgemeld": "2026-12-16T18:30:37.187785+01:00",
       "eerst_gezien": "2026-12-16T17:15:17.240433+01:00",
       "laatst_gezien": "2026-12-16T18:15:18.492058+01:00"
+    },
+    "6069985": {
+      "afgemeld": "2026-12-17T06:25:14.061714+01:00",
+      "eerst_gezien": "2026-12-17T06:05:14.472961+01:00",
+      "laatst_gezien": "2026-12-17T06:10:17.704742+01:00"
     },
     "ac589025-1c79-4e46-859a-7b0e0913e57f": {
       "afgemeld": "2026-12-16T09:25:14.502075+01:00",
