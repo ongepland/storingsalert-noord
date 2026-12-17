@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T10:15:34.781764+01:00",
+      "laatst_gezien": "2026-12-17T10:20:21.729858+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-17T10:15:34.781764+01:00",
+      "laatst_gezien": "2026-12-17T10:20:21.729858+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -70,8 +70,8 @@
       "eerst_gezien": "2026-12-17T06:50:22.629130+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "geen treinen",
-        "prognose": 645,
+        "impact": "voorbij",
+        "prognose": 630,
         "vervangend_vervoer": "snelbussen"
       },
       "getroffen": "Deventer – Rijssen",
@@ -87,15 +87,46 @@
         "verwachting": "De treinen rijden weer normaal rond 10:30 uur."
       },
       "laatst_geplaatst": "2026-12-17T08:50:21.046762+01:00",
-      "laatst_gezien": "2026-12-17T10:15:34.781764+01:00",
-      "opgelost": false,
+      "laatst_gezien": "2026-12-17T10:20:21.729858+01:00",
+      "opgelost": true,
       "reden": "station(s): Enschede Kennispark",
       "regio": "Twente",
       "stromen": [
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 1
+      "voorbij": 2
+    },
+    "6069999": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-17T10:20:21.729858+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": 765,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Zevenaar – Emmerich",
+      "infoplus_publicatie": "2026-12-17T10:17:04+01:00",
+      "infoplus_start": "2026-12-17T10:08:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "spoorproblemen buitenland",
+        "situatie": "Door spoorproblemen in het buitenland: tussen Zevenaar en Emmerich is er vertraging en rijden er minder treinen.",
+        "titel": "Arnhem - Duisburg - Düsseldorf",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 12:45 uur."
+      },
+      "laatst_gezien": "2026-12-17T10:20:21.729858+01:00",
+      "opgelost": false,
+      "reden": "station(s): Duiven, Westervoort",
+      "regio": "Achterhoek",
+      "stromen": [
+        "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -121,7 +152,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T10:15:34.781764+01:00",
+      "laatst_gezien": "2026-12-17T10:20:21.729858+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -155,7 +186,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-17T10:15:34.781764+01:00",
+      "laatst_gezien": "2026-12-17T10:20:21.729858+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
