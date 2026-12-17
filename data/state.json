@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T10:25:17.725658+01:00",
+      "laatst_gezien": "2026-12-17T10:30:22.780049+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-17T10:25:17.725658+01:00",
+      "laatst_gezien": "2026-12-17T10:30:22.780049+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -87,7 +87,7 @@
         "verwachting": "De treinen rijden weer normaal rond 10:30 uur."
       },
       "laatst_geplaatst": "2026-12-17T08:50:21.046762+01:00",
-      "laatst_gezien": "2026-12-17T10:25:17.725658+01:00",
+      "laatst_gezien": "2026-12-17T10:30:22.780049+01:00",
       "opgelost": true,
       "reden": "station(s): Enschede Kennispark",
       "regio": "Twente",
@@ -95,7 +95,7 @@
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 3
+      "voorbij": 4
     },
     "6069999": {
       "afwezig": 0,
@@ -118,7 +118,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 12:45 uur."
       },
-      "laatst_gezien": "2026-12-17T10:25:17.725658+01:00",
+      "laatst_gezien": "2026-12-17T10:30:22.780049+01:00",
       "opgelost": false,
       "reden": "station(s): Duiven, Westervoort",
       "regio": "Achterhoek",
@@ -152,7 +152,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T10:25:17.725658+01:00",
+      "laatst_gezien": "2026-12-17T10:30:22.780049+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -186,7 +186,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-17T10:25:17.725658+01:00",
+      "laatst_gezien": "2026-12-17T10:30:22.780049+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
