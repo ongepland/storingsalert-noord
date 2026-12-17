@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T16:30:22.288274+01:00",
+      "laatst_gezien": "2026-12-17T16:35:12.355781+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-17T16:30:22.288274+01:00",
+      "laatst_gezien": "2026-12-17T16:35:12.355781+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -87,7 +87,7 @@
         "verwachting": "Dit duurt tot ongeveer 17:15 uur."
       },
       "laatst_geplaatst": "2026-12-17T16:00:31.390555+01:00",
-      "laatst_gezien": "2026-12-17T16:30:22.288274+01:00",
+      "laatst_gezien": "2026-12-17T16:35:12.355781+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Twente",
@@ -98,7 +98,7 @@
       "voorbij": 0
     },
     "6070007": {
-      "afwezig": 1,
+      "afwezig": 2,
       "eerst_gezien": "2026-12-17T15:30:23.475574+01:00",
       "geplaatst": {
         "advies": "",
@@ -153,7 +153,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T16:30:22.288274+01:00",
+      "laatst_gezien": "2026-12-17T16:35:12.355781+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -187,7 +187,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-17T16:30:22.288274+01:00",
+      "laatst_gezien": "2026-12-17T16:35:12.355781+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
