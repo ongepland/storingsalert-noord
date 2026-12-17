@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T17:05:13.912834+01:00",
+      "laatst_gezien": "2026-12-17T17:10:17.967300+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-17T17:05:13.912834+01:00",
+      "laatst_gezien": "2026-12-17T17:10:17.967300+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -66,7 +66,7 @@
       "voorbij": 0
     },
     "6070004": {
-      "afwezig": 1,
+      "afwezig": 2,
       "eerst_gezien": "2026-12-17T15:30:23.475574+01:00",
       "geplaatst": {
         "advies": "",
@@ -97,6 +97,37 @@
       "type": "DISRUPTION",
       "voorbij": 3
     },
+    "6070009": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-17T17:10:17.967300+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": 1080,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Deventer – Wierden",
+      "infoplus_publicatie": "2026-12-17T17:09:29+01:00",
+      "infoplus_start": "2026-12-17T17:01:34+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "defecte trein",
+        "situatie": "Door een defecte trein: tussen Deventer en Wierden is er een verstoring in de treindienst.",
+        "titel": "Deventer - Enschede",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 18:00 uur."
+      },
+      "laatst_gezien": "2026-12-17T17:10:17.967300+01:00",
+      "opgelost": false,
+      "reden": "station(s): Enschede Kennispark",
+      "regio": "Twente",
+      "stromen": [
+        "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
       "alle_regios": false,
@@ -121,7 +152,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T17:05:13.912834+01:00",
+      "laatst_gezien": "2026-12-17T17:10:17.967300+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -155,7 +186,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-17T17:05:13.912834+01:00",
+      "laatst_gezien": "2026-12-17T17:10:17.967300+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
