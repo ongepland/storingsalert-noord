@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T15:55:13.100909+01:00",
+      "laatst_gezien": "2026-12-17T16:00:31.390555+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-17T15:55:13.100909+01:00",
+      "laatst_gezien": "2026-12-17T16:00:31.390555+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -70,23 +70,24 @@
       "eerst_gezien": "2026-12-17T15:30:23.475574+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "geen treinen",
-        "prognose": 990,
+        "impact": "minder treinen",
+        "prognose": 1035,
         "vervangend_vervoer": ""
       },
       "getroffen": "Zutphen – Lochem; Zutphen – Vorden",
-      "infoplus_publicatie": "2026-12-17T15:28:15+01:00",
+      "infoplus_publicatie": "2026-12-17T15:54:48+01:00",
       "infoplus_start": "2026-12-17T14:13:00+01:00",
       "inhoud": {
         "advies": "",
         "fase": "Gevolgen bekend",
         "oorzaak": "wisselstoring",
-        "situatie": "Door een wisselstoring: tussen Zutphen en Lochem rijden er geen treinen en tussen Zutphen en Vorden rijden er geen treinen.",
+        "situatie": "Door een wisselstoring: tussen Zutphen en Lochem is er vertraging en rijden er minder treinen en tussen Zutphen en Vorden is er vertraging en rijden er minder treinen.",
         "titel": "Zutphen - Hengelo; Zutphen - Winterswijk",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 16:30 uur."
+        "verwachting": "Dit duurt tot ongeveer 17:15 uur."
       },
-      "laatst_gezien": "2026-12-17T15:55:13.100909+01:00",
+      "laatst_geplaatst": "2026-12-17T16:00:31.390555+01:00",
+      "laatst_gezien": "2026-12-17T16:00:31.390555+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Twente",
@@ -118,7 +119,7 @@
         "verwachting": "Dit duurt tot ongeveer 16:30 uur."
       },
       "laatst_geplaatst": "2026-12-17T15:35:12.862096+01:00",
-      "laatst_gezien": "2026-12-17T15:55:13.100909+01:00",
+      "laatst_gezien": "2026-12-17T16:00:31.390555+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -152,7 +153,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T15:55:13.100909+01:00",
+      "laatst_gezien": "2026-12-17T16:00:31.390555+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -186,7 +187,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-17T15:55:13.100909+01:00",
+      "laatst_gezien": "2026-12-17T16:00:31.390555+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
