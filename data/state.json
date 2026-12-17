@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T06:00:27.735729+01:00",
+      "laatst_gezien": "2026-12-17T06:05:14.472961+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,12 +55,74 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-17T06:00:27.735729+01:00",
+      "laatst_gezien": "2026-12-17T06:05:14.472961+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
       "stromen": [
         "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6069985": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-17T06:05:14.472961+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": 435,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Zwolle – Wierden",
+      "infoplus_publicatie": "2026-12-17T06:00:37+01:00",
+      "infoplus_start": "2026-12-17T05:51:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "uitloop werkzaamheden",
+        "situatie": "Door uitloop van werkzaamheden: tussen Zwolle en Wierden is er een verstoring in de treindienst.",
+        "titel": "Zwolle - Enschede",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 7:15 uur."
+      },
+      "laatst_gezien": "2026-12-17T06:05:14.472961+01:00",
+      "opgelost": false,
+      "reden": "station(s): Enschede Kennispark",
+      "regio": "Twente",
+      "stromen": [
+        "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6069986": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-17T06:05:14.472961+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": 420,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Sittard – Maastricht",
+      "infoplus_publicatie": "2026-12-17T06:00:58+01:00",
+      "infoplus_start": "2026-12-17T05:54:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "gestrande trein",
+        "situatie": "Door een gestrande trein: tussen Sittard en Maastricht is er een verstoring in de treindienst.",
+        "titel": "Sittard - Maastricht",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 7:00 uur."
+      },
+      "laatst_gezien": "2026-12-17T06:05:14.472961+01:00",
+      "opgelost": false,
+      "reden": "station(s): Beek-Elsloo, Bunde, Geleen-Lutterade",
+      "regio": "Limburg",
+      "stromen": [
+        "Limburg"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -89,7 +151,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-17T06:00:27.735729+01:00",
+      "laatst_gezien": "2026-12-17T06:05:14.472961+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -123,7 +185,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-17T06:00:27.735729+01:00",
+      "laatst_gezien": "2026-12-17T06:05:14.472961+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
