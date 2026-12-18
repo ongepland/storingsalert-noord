@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
+      "laatst_gezien": "2026-12-18T10:25:13.717397+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
+      "laatst_gezien": "2026-12-18T10:25:13.717397+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -70,7 +70,7 @@
       "eerst_gezien": "2026-12-18T06:25:12.276843+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "minder treinen",
+        "impact": "voorbij",
         "prognose": 630,
         "vervangend_vervoer": "bussen"
       },
@@ -87,15 +87,15 @@
         "verwachting": "De treinen rijden weer normaal rond 10:30 uur."
       },
       "laatst_geplaatst": "2026-12-18T06:30:46.872432+01:00",
-      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
-      "opgelost": false,
+      "laatst_gezien": "2026-12-18T10:25:13.717397+01:00",
+      "opgelost": true,
       "reden": "station(s): Duiven, Westervoort",
       "regio": "Achterhoek",
       "stromen": [
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 1
+      "voorbij": 2
     },
     "6070019": {
       "afwezig": 0,
@@ -119,7 +119,7 @@
         "verwachting": "Dit duurt tot ongeveer 18:30 uur."
       },
       "laatst_geplaatst": "2026-12-18T09:35:16.557377+01:00",
-      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
+      "laatst_gezien": "2026-12-18T10:25:13.717397+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -134,8 +134,8 @@
       "eerst_gezien": "2026-12-18T10:15:15.425760+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "verstoring",
-        "prognose": 645,
+        "impact": "voorbij",
+        "prognose": 630,
         "vervangend_vervoer": ""
       },
       "getroffen": "Eindhoven Centraal – Weert",
@@ -150,15 +150,15 @@
         "vervangend_vervoer": "",
         "verwachting": "De treinen rijden weer normaal rond 10:30 uur."
       },
-      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
-      "opgelost": false,
+      "laatst_gezien": "2026-12-18T10:25:13.717397+01:00",
+      "opgelost": true,
       "reden": "station(s): Echt, Susteren",
       "regio": "Limburg",
       "stromen": [
         "Limburg"
       ],
       "type": "DISRUPTION",
-      "voorbij": 1
+      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -184,7 +184,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
+      "laatst_gezien": "2026-12-18T10:25:13.717397+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -218,7 +218,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
+      "laatst_gezien": "2026-12-18T10:25:13.717397+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
