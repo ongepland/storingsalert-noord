@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-18T06:35:17.686108+01:00",
+      "laatst_gezien": "2026-12-18T06:40:19.851540+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-18T06:35:17.686108+01:00",
+      "laatst_gezien": "2026-12-18T06:40:19.851540+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -87,9 +87,40 @@
         "verwachting": "Dit duurt tot ongeveer 10:30 uur."
       },
       "laatst_geplaatst": "2026-12-18T06:30:46.872432+01:00",
-      "laatst_gezien": "2026-12-18T06:35:17.686108+01:00",
+      "laatst_gezien": "2026-12-18T06:40:19.851540+01:00",
       "opgelost": false,
       "reden": "station(s): Duiven, Westervoort",
+      "regio": "Achterhoek",
+      "stromen": [
+        "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6070019": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-18T06:40:19.851540+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": 660,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Arnhem Centraal – Doetinchem",
+      "infoplus_publicatie": "2026-12-18T06:39:40+01:00",
+      "infoplus_start": "2026-12-18T06:36:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Impact bekend",
+        "oorzaak": "beperkingen materieel",
+        "situatie": "Door beperkingen in de materieelinzet: tussen Arnhem Centraal en Doetinchem rijden er minder treinen.",
+        "titel": "Arnhem - Doetinchem",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 11:00 uur."
+      },
+      "laatst_gezien": "2026-12-18T06:40:19.851540+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
       "regio": "Achterhoek",
       "stromen": [
         "Oost"
@@ -121,7 +152,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-18T06:35:17.686108+01:00",
+      "laatst_gezien": "2026-12-18T06:40:19.851540+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -155,7 +186,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-18T06:35:17.686108+01:00",
+      "laatst_gezien": "2026-12-18T06:40:19.851540+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
