@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-18T10:40:20.799324+01:00",
+      "laatst_gezien": "2026-12-18T10:45:38.216040+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-18T10:40:20.799324+01:00",
+      "laatst_gezien": "2026-12-18T10:45:38.216040+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -87,7 +87,7 @@
         "verwachting": "Dit duurt tot ongeveer 18:30 uur."
       },
       "laatst_geplaatst": "2026-12-18T09:35:16.557377+01:00",
-      "laatst_gezien": "2026-12-18T10:40:20.799324+01:00",
+      "laatst_gezien": "2026-12-18T10:45:38.216040+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -121,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-18T10:40:20.799324+01:00",
+      "laatst_gezien": "2026-12-18T10:45:38.216040+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -155,7 +155,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-18T10:40:20.799324+01:00",
+      "laatst_gezien": "2026-12-18T10:45:38.216040+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -168,11 +168,6 @@
   "fout": false,
   "maand": "2026-12",
   "recent": {
-    "6069991": {
-      "afgemeld": "2026-12-17T10:45:17.350081+01:00",
-      "eerst_gezien": "2026-12-17T06:50:22.629130+01:00",
-      "laatst_gezien": "2026-12-17T10:30:22.780049+01:00"
-    },
     "6069999": {
       "afgemeld": "2026-12-17T11:55:13.754474+01:00",
       "eerst_gezien": "2026-12-17T10:20:21.729858+01:00",
