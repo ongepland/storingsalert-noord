@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-18T07:25:36.445741+01:00",
+      "laatst_gezien": "2026-12-18T07:30:45.983454+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-18T07:25:36.445741+01:00",
+      "laatst_gezien": "2026-12-18T07:30:45.983454+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -87,7 +87,7 @@
         "verwachting": "Dit duurt tot ongeveer 10:30 uur."
       },
       "laatst_geplaatst": "2026-12-18T06:30:46.872432+01:00",
-      "laatst_gezien": "2026-12-18T07:25:36.445741+01:00",
+      "laatst_gezien": "2026-12-18T07:30:45.983454+01:00",
       "opgelost": false,
       "reden": "station(s): Duiven, Westervoort",
       "regio": "Achterhoek",
@@ -118,10 +118,41 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 11:00 uur."
       },
-      "laatst_gezien": "2026-12-18T07:25:36.445741+01:00",
+      "laatst_gezien": "2026-12-18T07:30:45.983454+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
+      "stromen": [
+        "Oost"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6070021": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-18T07:30:45.983454+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": null,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Deventer – Wierden",
+      "infoplus_publicatie": "2026-12-18T07:29:11+01:00",
+      "infoplus_start": "2026-12-18T07:03:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "defecte trein",
+        "situatie": "Door een defecte trein: tussen Deventer en Wierden is er vertraging en rijden er minder treinen.",
+        "titel": "Deventer - Enschede",
+        "vervangend_vervoer": "",
+        "verwachting": "Het is nog niet bekend hoe lang dit zal duren."
+      },
+      "laatst_gezien": "2026-12-18T07:30:45.983454+01:00",
+      "opgelost": false,
+      "reden": "station(s): Enschede Kennispark",
+      "regio": "Twente",
       "stromen": [
         "Oost"
       ],
@@ -152,7 +183,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-18T07:25:36.445741+01:00",
+      "laatst_gezien": "2026-12-18T07:30:45.983454+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -186,7 +217,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-18T07:25:36.445741+01:00",
+      "laatst_gezien": "2026-12-18T07:30:45.983454+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
