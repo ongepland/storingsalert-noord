@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-18T10:15:15.425760+01:00",
+      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-18T10:15:15.425760+01:00",
+      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -75,19 +75,19 @@
         "vervangend_vervoer": "bussen"
       },
       "getroffen": "Arnhem Centraal – Emmerich",
-      "infoplus_publicatie": "2026-12-18T07:16:58+01:00",
+      "infoplus_publicatie": "2026-12-18T10:14:22+01:00",
       "infoplus_start": "2026-12-18T06:21:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Vervangend vervoer",
+        "fase": "Storing voorbij",
         "oorzaak": "beperkingen materieel",
-        "situatie": "Door beperkingen in de materieelinzet: tussen Arnhem Centraal en Emmerich rijden er minder treinen.",
+        "situatie": "Tussen Arnhem Centraal en Emmerich zijn de beperkingen voorbij.",
         "titel": "Arnhem - Duisburg - Düsseldorf",
-        "vervangend_vervoer": "er rijden bussen",
-        "verwachting": "Dit duurt tot ongeveer 10:30 uur."
+        "vervangend_vervoer": "er rijden nog bussen",
+        "verwachting": "De treinen rijden weer normaal rond 10:30 uur."
       },
       "laatst_geplaatst": "2026-12-18T06:30:46.872432+01:00",
-      "laatst_gezien": "2026-12-18T10:15:15.425760+01:00",
+      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
       "opgelost": false,
       "reden": "station(s): Duiven, Westervoort",
       "regio": "Achterhoek",
@@ -95,7 +95,7 @@
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "6070019": {
       "afwezig": 0,
@@ -119,7 +119,7 @@
         "verwachting": "Dit duurt tot ongeveer 18:30 uur."
       },
       "laatst_geplaatst": "2026-12-18T09:35:16.557377+01:00",
-      "laatst_gezien": "2026-12-18T10:15:15.425760+01:00",
+      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -139,18 +139,18 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Eindhoven Centraal – Weert",
-      "infoplus_publicatie": "2026-12-18T10:11:56+01:00",
+      "infoplus_publicatie": "2026-12-18T10:17:57+01:00",
       "infoplus_start": "2026-12-18T10:05:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Storing voorbij",
         "oorzaak": "defecte trein",
-        "situatie": "Door een defecte trein: tussen Eindhoven Centraal en Weert is er een verstoring in de treindienst.",
+        "situatie": "Tussen Eindhoven Centraal en Weert zijn de beperkingen voorbij.",
         "titel": "Eindhoven - Sittard",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 10:45 uur."
+        "verwachting": "De treinen rijden weer normaal rond 10:30 uur."
       },
-      "laatst_gezien": "2026-12-18T10:15:15.425760+01:00",
+      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
       "opgelost": false,
       "reden": "station(s): Echt, Susteren",
       "regio": "Limburg",
@@ -158,7 +158,7 @@
         "Limburg"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -184,7 +184,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-18T10:15:15.425760+01:00",
+      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -218,7 +218,7 @@
         "verwachting": ""
       },
       "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-18T10:15:15.425760+01:00",
+      "laatst_gezien": "2026-12-18T10:20:21.929690+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
