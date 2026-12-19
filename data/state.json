@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-19T03:10:20.312332+01:00",
+      "laatst_gezien": "2026-12-19T03:15:18.285627+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-19T03:10:20.312332+01:00",
+      "laatst_gezien": "2026-12-19T03:15:18.285627+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -89,41 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-19T03:10:20.312332+01:00",
-      "link": "https://www.ns.nl/reisplanner/#/",
-      "opgelost": false,
-      "reden": "calamiteit (wordt altijd gemeld)",
-      "regio": "",
-      "stromen": [],
-      "type": "CALAMITY",
-      "voorbij": 0
-    },
-    "74eec21a-9878-49da-b40f-1eebd966a29f": {
-      "afwezig": 11,
-      "alle_regios": false,
-      "betreft": "niet herkend (landelijk bericht)",
-      "eerst_gezien": "2026-12-16T05:20:16.820309+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "verstoring",
-        "prognose": null,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "",
-      "herkend": "",
-      "infoplus_publicatie": "",
-      "infoplus_start": "",
-      "inhoud": {
-        "advies": "",
-        "fase": "",
-        "oorzaak": "",
-        "situatie": "Door werkzaamheden rijden er van zaterdag 19 t/m woensdag 23 december bussen in plaats van treinen tussen Gouda en Woerden. En op zaterdag 19 t/m maandag 21 december rijden er door werkzaamheden tussen Boxtel en Eindhoven bussen in plaats van treinen.",
-        "titel": "Werkzaamheden Gouda-Woerden en Boxtel-Eindhoven",
-        "vervangend_vervoer": "",
-        "verwachting": ""
-      },
-      "laatst_geplaatst": "2026-12-16T08:35:13.757091+01:00",
-      "laatst_gezien": "2026-12-19T02:15:20.043202+01:00",
+      "laatst_gezien": "2026-12-19T03:15:18.285627+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -155,6 +121,11 @@
       "afgemeld": "2026-12-18T10:40:20.799324+01:00",
       "eerst_gezien": "2026-12-18T10:15:15.425760+01:00",
       "laatst_gezien": "2026-12-18T10:25:13.717397+01:00"
+    },
+    "74eec21a-9878-49da-b40f-1eebd966a29f": {
+      "afgemeld": "2026-12-19T03:15:18.285627+01:00",
+      "eerst_gezien": "2026-12-16T05:20:16.820309+01:00",
+      "laatst_gezien": "2026-12-19T02:15:20.043202+01:00"
     }
   }
 }
