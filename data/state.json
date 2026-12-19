@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-19T18:05:21.044783+01:00",
+      "laatst_gezien": "2026-12-19T18:10:18.650049+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-19T18:05:21.044783+01:00",
+      "laatst_gezien": "2026-12-19T18:10:18.650049+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -87,7 +87,7 @@
         "verwachting": "De treinen rijden weer normaal rond 18:15 uur."
       },
       "laatst_geplaatst": "2026-12-19T17:35:18.359129+01:00",
-      "laatst_gezien": "2026-12-19T18:05:21.044783+01:00",
+      "laatst_gezien": "2026-12-19T18:10:18.650049+01:00",
       "opgelost": true,
       "reden": "station(s): Echt, Susteren",
       "regio": "Limburg",
@@ -95,7 +95,7 @@
         "Limburg"
       ],
       "type": "DISRUPTION",
-      "voorbij": 5
+      "voorbij": 6
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -121,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-19T18:05:21.044783+01:00",
+      "laatst_gezien": "2026-12-19T18:10:18.650049+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
