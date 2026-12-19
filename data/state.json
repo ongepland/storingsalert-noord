@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-19T18:45:21.242179+01:00",
+      "laatst_gezien": "2026-12-19T18:50:30.639464+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-19T18:45:21.242179+01:00",
+      "laatst_gezien": "2026-12-19T18:50:30.639464+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-19T18:45:21.242179+01:00",
+      "laatst_gezien": "2026-12-19T18:50:30.639464+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -102,11 +102,6 @@
   "fout": false,
   "maand": "2026-12",
   "recent": {
-    "6070019": {
-      "afgemeld": "2026-12-18T18:45:22.178150+01:00",
-      "eerst_gezien": "2026-12-18T06:40:19.851540+01:00",
-      "laatst_gezien": "2026-12-18T18:30:39.016314+01:00"
-    },
     "6070045": {
       "afgemeld": "2026-12-19T18:30:24.896520+01:00",
       "eerst_gezien": "2026-12-19T17:25:15.877150+01:00",
