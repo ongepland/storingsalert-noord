@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-20T07:20:18.892480+01:00",
+      "laatst_gezien": "2026-12-20T07:25:18.633435+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-20T07:20:18.892480+01:00",
+      "laatst_gezien": "2026-12-20T07:25:18.633435+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -71,22 +71,23 @@
       "geplaatst": {
         "advies": "",
         "impact": "minder treinen",
-        "prognose": 570,
+        "prognose": 1350,
         "vervangend_vervoer": ""
       },
       "getroffen": "Bad Nieuweschans – Leer (Ostfriesl)",
-      "infoplus_publicatie": "2026-12-20T07:11:14+01:00",
+      "infoplus_publicatie": "2026-12-20T07:20:08+01:00",
       "infoplus_start": "2026-12-20T06:59:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Impact bekend",
         "oorzaak": "spoorproblemen buitenland",
         "situatie": "Door spoorproblemen in het buitenland: tussen Bad Nieuweschans en Leer is er vertraging en rijden er minder treinen.",
         "titel": "Groningen - Leer",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 9:30 uur."
+        "verwachting": "Dit duurt tot ongeveer 22:30 uur."
       },
-      "laatst_gezien": "2026-12-20T07:20:18.892480+01:00",
+      "laatst_geplaatst": "2026-12-20T07:25:18.633435+01:00",
+      "laatst_gezien": "2026-12-20T07:25:18.633435+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -120,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-20T07:20:18.892480+01:00",
+      "laatst_gezien": "2026-12-20T07:25:18.633435+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
