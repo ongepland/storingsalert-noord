@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-20T22:00:34.002460+01:00",
+      "laatst_gezien": "2026-12-20T22:05:18.347605+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-20T22:00:34.002460+01:00",
+      "laatst_gezien": "2026-12-20T22:05:18.347605+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -72,22 +72,22 @@
         "advies": "",
         "impact": "geen treinen",
         "prognose": 0,
-        "vervangend_vervoer": ""
+        "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Zevenaar – Emmerich",
-      "infoplus_publicatie": "2026-12-20T21:32:38+01:00",
+      "infoplus_publicatie": "2026-12-20T22:01:21+01:00",
       "infoplus_start": "2026-12-20T19:47:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Impact bekend",
+        "fase": "Vervangend vervoer",
         "oorzaak": "spoorproblemen buitenland",
         "situatie": "Door spoorproblemen in het buitenland: tussen Zevenaar en Emmerich rijden er geen stoptreinen.",
         "titel": "Arnhem - Duisburg - Düsseldorf",
-        "vervangend_vervoer": "",
+        "vervangend_vervoer": "er rijden stopbussen",
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 0:00 uur."
       },
-      "laatst_geplaatst": "2026-12-20T21:35:35.502151+01:00",
-      "laatst_gezien": "2026-12-20T22:00:34.002460+01:00",
+      "laatst_geplaatst": "2026-12-20T22:05:18.347605+01:00",
+      "laatst_gezien": "2026-12-20T22:05:18.347605+01:00",
       "opgelost": false,
       "reden": "station(s): Duiven, Westervoort",
       "regio": "Achterhoek",
@@ -121,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-20T22:00:34.002460+01:00",
+      "laatst_gezien": "2026-12-20T22:05:18.347605+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
