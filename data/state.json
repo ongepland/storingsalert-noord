@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-20T12:10:21.960307+01:00",
+      "laatst_gezien": "2026-12-20T12:15:24.939016+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-20T12:10:21.960307+01:00",
+      "laatst_gezien": "2026-12-20T12:15:24.939016+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -64,38 +64,6 @@
       ],
       "type": "DISRUPTION",
       "voorbij": 0
-    },
-    "6070050": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-20T07:15:21.150202+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 720,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Bad Nieuweschans – Leer (Ostfriesl)",
-      "infoplus_publicatie": "2026-12-20T11:39:15+01:00",
-      "infoplus_start": "2026-12-20T06:59:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Tussen Bad Nieuweschans en Leer zijn de beperkingen voorbij.",
-        "titel": "Groningen - Leer",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 12:00 uur."
-      },
-      "laatst_geplaatst": "2026-12-20T08:05:16.946679+01:00",
-      "laatst_gezien": "2026-12-20T12:00:31.195751+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Groningen",
-      "stromen": [
-        "Noord"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 5
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -121,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-20T12:10:21.960307+01:00",
+      "laatst_gezien": "2026-12-20T12:15:24.939016+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -138,6 +106,11 @@
       "afgemeld": "2026-12-19T18:30:24.896520+01:00",
       "eerst_gezien": "2026-12-19T17:25:15.877150+01:00",
       "laatst_gezien": "2026-12-19T18:15:19.302402+01:00"
+    },
+    "6070050": {
+      "afgemeld": "2026-12-20T12:15:24.939016+01:00",
+      "eerst_gezien": "2026-12-20T07:15:21.150202+01:00",
+      "laatst_gezien": "2026-12-20T12:00:31.195751+01:00"
     }
   }
 }
