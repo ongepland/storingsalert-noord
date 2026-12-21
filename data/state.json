@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T14:55:19.767059+01:00",
+      "laatst_gezien": "2026-12-21T15:00:33.364482+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-21T14:55:19.767059+01:00",
+      "laatst_gezien": "2026-12-21T15:00:33.364482+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -87,12 +87,43 @@
         "verwachting": "Dit duurt ten minste tot 15:15 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:05:18.106805+01:00",
-      "laatst_gezien": "2026-12-21T14:55:19.767059+01:00",
+      "laatst_gezien": "2026-12-21T15:00:33.364482+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
       "stromen": [
         "Noord"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6070065": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-21T15:00:33.364482+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": 1050,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Zevenaar – Doetinchem",
+      "infoplus_publicatie": "2026-12-21T14:58:10+01:00",
+      "infoplus_start": "2026-12-21T14:52:05+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "seinstoring",
+        "situatie": "Door een seinstoring: tussen Zevenaar en Doetinchem is er een verstoring in de treindienst.",
+        "titel": "Arnhem - Winterswijk",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 17:30 uur."
+      },
+      "laatst_gezien": "2026-12-21T15:00:33.364482+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Achterhoek",
+      "stromen": [
+        "Oost"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -121,7 +152,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T14:55:19.767059+01:00",
+      "laatst_gezien": "2026-12-21T15:00:33.364482+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
