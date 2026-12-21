@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T06:10:22.523272+01:00",
+      "laatst_gezien": "2026-12-21T06:15:21.654900+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -32,38 +32,6 @@
       "stromen": [],
       "type": "CALAMITY",
       "voorbij": 0
-    },
-    "6069894": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-15T03:15:31.193032+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 360,
-        "vervangend_vervoer": "bussen"
-      },
-      "getroffen": "Coevorden – Bad Bentheim",
-      "infoplus_publicatie": "2026-12-21T05:42:44+01:00",
-      "infoplus_start": "2026-12-13T08:47:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Tussen Coevorden en Bad Bentheim zijn de beperkingen voorbij.",
-        "titel": "Coevorden - Bad Bentheim",
-        "vervangend_vervoer": "er rijden nog bussen",
-        "verwachting": "De treinen rijden weer normaal rond 6:00 uur."
-      },
-      "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-21T06:00:32.654630+01:00",
-      "opgelost": true,
-      "reden": "station(s): Coevorden",
-      "regio": "Vechtdallijnen",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 4
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T06:10:22.523272+01:00",
+      "laatst_gezien": "2026-12-21T06:15:21.654900+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -102,6 +70,11 @@
   "fout": false,
   "maand": "2026-12",
   "recent": {
+    "6069894": {
+      "afgemeld": "2026-12-21T06:15:21.654900+01:00",
+      "eerst_gezien": "2026-12-15T03:15:31.193032+01:00",
+      "laatst_gezien": "2026-12-21T06:00:32.654630+01:00"
+    },
     "6070050": {
       "afgemeld": "2026-12-20T12:15:24.939016+01:00",
       "eerst_gezien": "2026-12-20T07:15:21.150202+01:00",
