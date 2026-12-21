@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T11:05:17.562611+01:00",
+      "laatst_gezien": "2026-12-21T11:10:23.587551+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -54,7 +54,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 23:55 uur."
       },
-      "laatst_gezien": "2026-12-21T11:05:17.562611+01:00",
+      "laatst_gezien": "2026-12-21T11:10:23.587551+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -85,12 +85,43 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 20:00 uur."
       },
-      "laatst_gezien": "2026-12-21T11:05:17.562611+01:00",
+      "laatst_gezien": "2026-12-21T11:10:23.587551+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
       "stromen": [
         "Limburg"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6070061": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-21T11:10:23.587551+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "geen treinen",
+        "prognose": 810,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Bad Nieuweschans – Leer (Ostfriesl)",
+      "infoplus_publicatie": "2026-12-21T11:08:20+01:00",
+      "infoplus_start": "2026-12-21T10:59:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "spoorproblemen buitenland",
+        "situatie": "Door spoorproblemen in het buitenland: tussen Bad Nieuweschans en Leer rijden er geen treinen.",
+        "titel": "Groningen - Leer",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 13:30 uur."
+      },
+      "laatst_gezien": "2026-12-21T11:10:23.587551+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Groningen",
+      "stromen": [
+        "Noord"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -119,7 +150,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T11:05:17.562611+01:00",
+      "laatst_gezien": "2026-12-21T11:10:23.587551+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
