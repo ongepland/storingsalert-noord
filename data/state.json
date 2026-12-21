@@ -24,13 +24,75 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T09:10:21.359293+01:00",
+      "laatst_gezien": "2026-12-21T09:15:20.842516+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
       "regio": "",
       "stromen": [],
       "type": "CALAMITY",
+      "voorbij": 0
+    },
+    "6070057": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-21T09:15:20.842516+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": 1435,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Heerlen – Maastricht",
+      "infoplus_publicatie": "2026-12-21T09:14:19+01:00",
+      "infoplus_start": "2026-12-21T09:07:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Impact bekend",
+        "oorzaak": "beperkingen materieel",
+        "situatie": "Door beperkingen in de materieelinzet: tussen Heerlen en Maastricht rijden er minder Sneltreinen.",
+        "titel": "Heerlen - Maastricht",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 23:55 uur."
+      },
+      "laatst_gezien": "2026-12-21T09:15:20.842516+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Limburg",
+      "stromen": [
+        "Limburg"
+      ],
+      "type": "DISRUPTION",
+      "voorbij": 0
+    },
+    "6070058": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-21T09:15:20.842516+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "minder treinen",
+        "prognose": 1200,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Maastricht – Liège-Guillemins",
+      "infoplus_publicatie": "2026-12-21T09:11:29+01:00",
+      "infoplus_start": "2026-12-21T09:08:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "beperkingen materieel",
+        "situatie": "Door beperkingen in de materieelinzet: tussen Maastricht en Luik Guillemins rijden er minder Sneltreinen.",
+        "titel": "Maastricht - Liège / Luik",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 20:00 uur."
+      },
+      "laatst_gezien": "2026-12-21T09:15:20.842516+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Limburg",
+      "stromen": [
+        "Limburg"
+      ],
+      "type": "DISRUPTION",
       "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
@@ -57,7 +119,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T09:10:21.359293+01:00",
+      "laatst_gezien": "2026-12-21T09:15:20.842516+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
