@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T20:05:21.368326+01:00",
+      "laatst_gezien": "2026-12-21T20:10:21.343873+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-21T20:05:21.368326+01:00",
+      "laatst_gezien": "2026-12-21T20:10:21.343873+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -87,7 +87,7 @@
         "verwachting": "De treinen rijden weer normaal rond 20:15 uur."
       },
       "laatst_geplaatst": "2026-12-21T19:40:24.985902+01:00",
-      "laatst_gezien": "2026-12-21T20:05:21.368326+01:00",
+      "laatst_gezien": "2026-12-21T20:10:21.343873+01:00",
       "opgelost": true,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -95,7 +95,7 @@
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 2
+      "voorbij": 3
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -121,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T20:05:21.368326+01:00",
+      "laatst_gezien": "2026-12-21T20:10:21.343873+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
