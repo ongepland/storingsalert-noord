@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T23:20:29.712115+01:00",
+      "laatst_gezien": "2026-12-21T23:25:17.460135+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,43 +55,12 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-21T23:20:29.712115+01:00",
+      "laatst_gezien": "2026-12-21T23:25:17.460135+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
       "stromen": [
         "Limburg"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 0
-    },
-    "6070071": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-21T22:50:38.819840+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "verstoring",
-        "prognose": 120,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Hoogezand-Sappemeer – Zuidbroek",
-      "infoplus_publicatie": "2026-12-21T22:55:39+01:00",
-      "infoplus_start": "2026-12-21T22:43:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Gevolgen bekend",
-        "oorzaak": "gestrande trein",
-        "situatie": "Door een gestrande trein: tussen Hoogezand-Sappemeer en Zuidbroek is er een verstoring in de treindienst.",
-        "titel": "Groningen - Veendam",
-        "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 2:00 uur."
-      },
-      "laatst_gezien": "2026-12-21T23:10:21.758151+01:00",
-      "opgelost": false,
-      "reden": "label Arriva",
-      "regio": "Groningen",
-      "stromen": [
-        "Noord"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -120,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T23:20:29.712115+01:00",
+      "laatst_gezien": "2026-12-21T23:25:17.460135+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -162,6 +131,11 @@
       "afgemeld": "2026-12-21T20:30:39.714827+01:00",
       "eerst_gezien": "2026-12-21T17:30:47.363410+01:00",
       "laatst_gezien": "2026-12-21T20:15:31.443705+01:00"
+    },
+    "6070071": {
+      "afgemeld": "2026-12-21T23:25:17.460135+01:00",
+      "eerst_gezien": "2026-12-21T22:50:38.819840+01:00",
+      "laatst_gezien": "2026-12-21T23:10:21.758151+01:00"
     }
   }
 }
