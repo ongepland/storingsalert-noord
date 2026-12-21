@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T16:10:20.537679+01:00",
+      "laatst_gezien": "2026-12-21T16:15:19.967271+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-21T16:10:20.537679+01:00",
+      "laatst_gezien": "2026-12-21T16:15:19.967271+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -65,37 +65,36 @@
       "type": "DISRUPTION",
       "voorbij": 0
     },
-    "6070065": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-21T15:00:33.364482+01:00",
+    "6070067": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-21T16:15:19.967271+01:00",
       "geplaatst": {
         "advies": "",
         "impact": "geen treinen",
-        "prognose": 960,
+        "prognose": 1110,
         "vervangend_vervoer": ""
       },
-      "getroffen": "Didam – Wehl",
-      "infoplus_publicatie": "2026-12-21T15:58:27+01:00",
-      "infoplus_start": "2026-12-21T14:52:05+01:00",
+      "getroffen": "Bad Nieuweschans – Weener",
+      "infoplus_publicatie": "2026-12-21T16:14:55+01:00",
+      "infoplus_start": "2026-12-21T16:04:30+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "seinstoring",
-        "situatie": "Tussen Didam en Wehl zijn de beperkingen voorbij.",
-        "titel": "Arnhem - Winterswijk",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "spoorproblemen buitenland",
+        "situatie": "Door spoorproblemen in het buitenland: tussen Bad Nieuweschans en Weener rijden er geen treinen.",
+        "titel": "Groningen - Leer",
         "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 16:00 uur."
+        "verwachting": "Dit duurt tot ongeveer 18:30 uur."
       },
-      "laatst_geplaatst": "2026-12-21T15:40:22.006794+01:00",
-      "laatst_gezien": "2026-12-21T16:00:32.695285+01:00",
+      "laatst_gezien": "2026-12-21T16:15:19.967271+01:00",
       "opgelost": false,
       "reden": "label Arriva",
-      "regio": "Achterhoek",
+      "regio": "Groningen",
       "stromen": [
-        "Oost"
+        "Noord"
       ],
       "type": "DISRUPTION",
-      "voorbij": 1
+      "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -121,7 +120,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T16:10:20.537679+01:00",
+      "laatst_gezien": "2026-12-21T16:15:19.967271+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -153,6 +152,11 @@
       "afgemeld": "2026-12-21T15:30:26.890383+01:00",
       "eerst_gezien": "2026-12-21T11:10:23.587551+01:00",
       "laatst_gezien": "2026-12-21T15:15:21.110634+01:00"
+    },
+    "6070065": {
+      "afgemeld": "2026-12-21T16:15:19.967271+01:00",
+      "eerst_gezien": "2026-12-21T15:00:33.364482+01:00",
+      "laatst_gezien": "2026-12-21T16:00:32.695285+01:00"
     }
   }
 }
