@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T20:25:17.331575+01:00",
+      "laatst_gezien": "2026-12-21T20:30:39.714827+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-21T20:25:17.331575+01:00",
+      "laatst_gezien": "2026-12-21T20:30:39.714827+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -64,38 +64,6 @@
       ],
       "type": "DISRUPTION",
       "voorbij": 0
-    },
-    "6070069": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-21T17:30:47.363410+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 1215,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Coevorden – Laarwald",
-      "infoplus_publicatie": "2026-12-21T19:59:16+01:00",
-      "infoplus_start": "2026-12-21T17:11:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Tussen Coevorden en Laarwald zijn de beperkingen voorbij.",
-        "titel": "Coevorden - Bad Bentheim",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 20:15 uur."
-      },
-      "laatst_geplaatst": "2026-12-21T19:40:24.985902+01:00",
-      "laatst_gezien": "2026-12-21T20:15:31.443705+01:00",
-      "opgelost": true,
-      "reden": "station(s): Coevorden",
-      "regio": "Vechtdallijnen",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 4
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -121,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T20:25:17.331575+01:00",
+      "laatst_gezien": "2026-12-21T20:30:39.714827+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -163,6 +131,11 @@
       "afgemeld": "2026-12-21T18:30:28.303251+01:00",
       "eerst_gezien": "2026-12-21T16:15:19.967271+01:00",
       "laatst_gezien": "2026-12-21T18:15:19.439370+01:00"
+    },
+    "6070069": {
+      "afgemeld": "2026-12-21T20:30:39.714827+01:00",
+      "eerst_gezien": "2026-12-21T17:30:47.363410+01:00",
+      "laatst_gezien": "2026-12-21T20:15:31.443705+01:00"
     }
   }
 }
