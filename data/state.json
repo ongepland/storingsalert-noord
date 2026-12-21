@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T15:25:16.130425+01:00",
+      "laatst_gezien": "2026-12-21T15:30:26.890383+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,44 +55,12 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-21T15:25:16.130425+01:00",
+      "laatst_gezien": "2026-12-21T15:30:26.890383+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
       "stromen": [
         "Limburg"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 0
-    },
-    "6070061": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-21T11:10:23.587551+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "geen treinen",
-        "prognose": 900,
-        "vervangend_vervoer": "bussen"
-      },
-      "getroffen": "Bad Nieuweschans – Leer (Ostfriesl)",
-      "infoplus_publicatie": "2026-12-21T14:18:26+01:00",
-      "infoplus_start": "2026-12-21T10:59:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Vervangend vervoer",
-        "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Door spoorproblemen in het buitenland: tussen Bad Nieuweschans en Leer rijden er geen treinen.",
-        "titel": "Groningen - Leer",
-        "vervangend_vervoer": "er rijden bussen",
-        "verwachting": "Dit duurt ten minste tot 15:15 uur."
-      },
-      "laatst_geplaatst": "2026-12-21T14:05:18.106805+01:00",
-      "laatst_gezien": "2026-12-21T15:15:21.110634+01:00",
-      "opgelost": false,
-      "reden": "label Arriva",
-      "regio": "Groningen",
-      "stromen": [
-        "Noord"
       ],
       "type": "DISRUPTION",
       "voorbij": 0
@@ -119,7 +87,7 @@
         "verwachting": "Dit duurt tot ongeveer 18:30 uur."
       },
       "laatst_geplaatst": "2026-12-21T15:20:35.061144+01:00",
-      "laatst_gezien": "2026-12-21T15:25:16.130425+01:00",
+      "laatst_gezien": "2026-12-21T15:30:26.890383+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -153,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T15:25:16.130425+01:00",
+      "laatst_gezien": "2026-12-21T15:30:26.890383+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -180,6 +148,11 @@
       "afgemeld": "2026-12-21T14:40:25.356742+01:00",
       "eerst_gezien": "2026-12-21T09:15:20.842516+01:00",
       "laatst_gezien": "2026-12-21T14:25:18.474559+01:00"
+    },
+    "6070061": {
+      "afgemeld": "2026-12-21T15:30:26.890383+01:00",
+      "eerst_gezien": "2026-12-21T11:10:23.587551+01:00",
+      "laatst_gezien": "2026-12-21T15:15:21.110634+01:00"
     }
   }
 }
