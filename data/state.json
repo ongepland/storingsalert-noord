@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T19:35:19.259798+01:00",
+      "laatst_gezien": "2026-12-21T19:40:24.985902+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-21T19:35:19.259798+01:00",
+      "laatst_gezien": "2026-12-21T19:40:24.985902+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -71,11 +71,11 @@
       "geplaatst": {
         "advies": "",
         "impact": "geen treinen",
-        "prognose": 1275,
+        "prognose": 1200,
         "vervangend_vervoer": ""
       },
       "getroffen": "Coevorden – Laarwald",
-      "infoplus_publicatie": "2026-12-21T17:50:41+01:00",
+      "infoplus_publicatie": "2026-12-21T19:35:16+01:00",
       "infoplus_start": "2026-12-21T17:11:00+01:00",
       "inhoud": {
         "advies": "",
@@ -84,10 +84,10 @@
         "situatie": "Door spoorproblemen in het buitenland: tussen Coevorden en Laarwald rijden er geen treinen.",
         "titel": "Coevorden - Bad Bentheim",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 21:15 uur."
+        "verwachting": "De treinen rijden weer normaal rond 20:00 uur."
       },
-      "laatst_geplaatst": "2026-12-21T17:55:30.629563+01:00",
-      "laatst_gezien": "2026-12-21T19:35:19.259798+01:00",
+      "laatst_geplaatst": "2026-12-21T19:40:24.985902+01:00",
+      "laatst_gezien": "2026-12-21T19:40:24.985902+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -121,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T19:35:19.259798+01:00",
+      "laatst_gezien": "2026-12-21T19:40:24.985902+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
