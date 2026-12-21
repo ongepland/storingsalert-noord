@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T15:35:18.543395+01:00",
+      "laatst_gezien": "2026-12-21T15:40:22.006794+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-21T15:35:18.543395+01:00",
+      "laatst_gezien": "2026-12-21T15:40:22.006794+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -71,11 +71,11 @@
       "geplaatst": {
         "advies": "",
         "impact": "geen treinen",
-        "prognose": 1005,
+        "prognose": 960,
         "vervangend_vervoer": ""
       },
       "getroffen": "Didam – Wehl",
-      "infoplus_publicatie": "2026-12-21T15:34:47+01:00",
+      "infoplus_publicatie": "2026-12-21T15:37:01+01:00",
       "infoplus_start": "2026-12-21T14:52:05+01:00",
       "inhoud": {
         "advies": "",
@@ -84,10 +84,10 @@
         "situatie": "Door een seinstoring: tussen Didam en Wehl rijden er geen treinen.",
         "titel": "Arnhem - Winterswijk",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 16:45 uur."
+        "verwachting": "Dit duurt tot ongeveer 16:00 uur."
       },
-      "laatst_geplaatst": "2026-12-21T15:35:18.543395+01:00",
-      "laatst_gezien": "2026-12-21T15:35:18.543395+01:00",
+      "laatst_geplaatst": "2026-12-21T15:40:22.006794+01:00",
+      "laatst_gezien": "2026-12-21T15:40:22.006794+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -121,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T15:35:18.543395+01:00",
+      "laatst_gezien": "2026-12-21T15:40:22.006794+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
