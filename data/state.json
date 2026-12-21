@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T14:35:17.630698+01:00",
+      "laatst_gezien": "2026-12-21T14:40:25.356742+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,38 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-21T14:35:17.630698+01:00",
-      "opgelost": false,
-      "reden": "label Arriva",
-      "regio": "Limburg",
-      "stromen": [
-        "Limburg"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 0
-    },
-    "6070058": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-21T09:15:20.842516+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "minder treinen",
-        "prognose": 1200,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Maastricht – Liège-Guillemins",
-      "infoplus_publicatie": "2026-12-21T14:11:27+01:00",
-      "infoplus_start": "2026-12-21T09:08:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Gevolgen bekend",
-        "oorzaak": "beperkingen materieel",
-        "situatie": "Door beperkingen in de materieelinzet: tussen Maastricht en Luik Guillemins rijden er minder Sneltreinen.",
-        "titel": "Maastricht - Liège / Luik",
-        "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 20:00 uur."
-      },
-      "laatst_gezien": "2026-12-21T14:25:18.474559+01:00",
+      "laatst_gezien": "2026-12-21T14:40:25.356742+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -118,7 +87,7 @@
         "verwachting": "Dit duurt ten minste tot 15:15 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:05:18.106805+01:00",
-      "laatst_gezien": "2026-12-21T14:35:17.630698+01:00",
+      "laatst_gezien": "2026-12-21T14:40:25.356742+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -152,7 +121,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T14:35:17.630698+01:00",
+      "laatst_gezien": "2026-12-21T14:40:25.356742+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -174,6 +143,11 @@
       "afgemeld": "2026-12-20T22:55:17.446276+01:00",
       "eerst_gezien": "2026-12-20T21:25:34.110175+01:00",
       "laatst_gezien": "2026-12-20T22:40:19.186379+01:00"
+    },
+    "6070058": {
+      "afgemeld": "2026-12-21T14:40:25.356742+01:00",
+      "eerst_gezien": "2026-12-21T09:15:20.842516+01:00",
+      "laatst_gezien": "2026-12-21T14:25:18.474559+01:00"
     }
   }
 }
