@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T05:43:14.895837+01:00",
+      "laatst_gezien": "2026-12-21T05:45:20.197339+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -43,19 +43,19 @@
         "vervangend_vervoer": "bussen"
       },
       "getroffen": "Coevorden – Bad Bentheim",
-      "infoplus_publicatie": "2026-12-19T13:01:40+01:00",
+      "infoplus_publicatie": "2026-12-21T05:42:44+01:00",
       "infoplus_start": "2026-12-13T08:47:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Vervangend vervoer",
+        "fase": "Storing voorbij",
         "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Door spoorproblemen in het buitenland: tussen Coevorden en Bad Bentheim rijden er minder treinen.",
+        "situatie": "Tussen Coevorden en Bad Bentheim zijn de beperkingen voorbij.",
         "titel": "Coevorden - Bad Bentheim",
-        "vervangend_vervoer": "er rijden ook bussen",
-        "verwachting": "Dit duurt tot ongeveer maandag 21 december 6:15 uur."
+        "vervangend_vervoer": "er rijden nog bussen",
+        "verwachting": "De treinen rijden weer normaal rond 6:00 uur."
       },
       "laatst_geplaatst": "2026-12-16T23:30:22.651719+01:00",
-      "laatst_gezien": "2026-12-21T05:43:14.895837+01:00",
+      "laatst_gezien": "2026-12-21T05:45:20.197339+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -63,7 +63,7 @@
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-21T05:43:14.895837+01:00",
+      "laatst_gezien": "2026-12-21T05:45:20.197339+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
