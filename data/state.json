@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-22T09:50:19.557583+01:00",
+      "laatst_gezien": "2026-12-22T09:55:20.429591+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -54,7 +54,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 18:30 uur."
       },
-      "laatst_gezien": "2026-12-22T09:50:19.557583+01:00",
+      "laatst_gezien": "2026-12-22T09:55:20.429591+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -86,7 +86,7 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-22T09:50:19.557583+01:00",
+      "laatst_gezien": "2026-12-22T09:55:20.429591+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -95,38 +95,6 @@
       ],
       "type": "DISRUPTION",
       "voorbij": 0
-    },
-    "6070067": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-21T16:15:19.967271+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 585,
-        "vervangend_vervoer": "stopbussen"
-      },
-      "getroffen": "Bad Nieuweschans – Weener",
-      "infoplus_publicatie": "2026-12-22T09:32:31+01:00",
-      "infoplus_start": "2026-12-21T16:04:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Tussen Bad Nieuweschans en Weener zijn de beperkingen voorbij.",
-        "titel": "Groningen - Leer",
-        "vervangend_vervoer": "er rijden nog stopbussen",
-        "verwachting": "De treinen rijden weer normaal rond 9:45 uur."
-      },
-      "laatst_geplaatst": "2026-12-22T08:15:21.893538+01:00",
-      "laatst_gezien": "2026-12-22T09:40:35.409175+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Groningen",
-      "stromen": [
-        "Noord"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 2
     },
     "6070072": {
       "afwezig": 0,
@@ -150,7 +118,7 @@
         "verwachting": "De treinen rijden weer normaal rond 10:30 uur."
       },
       "laatst_geplaatst": "2026-12-22T09:45:22.533241+01:00",
-      "laatst_gezien": "2026-12-22T09:50:19.557583+01:00",
+      "laatst_gezien": "2026-12-22T09:55:20.429591+01:00",
       "opgelost": false,
       "reden": "station(s): Coevorden",
       "regio": "Vechtdallijnen",
@@ -184,7 +152,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-22T09:50:19.557583+01:00",
+      "laatst_gezien": "2026-12-22T09:55:20.429591+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -211,6 +179,11 @@
       "afgemeld": "2026-12-21T16:15:19.967271+01:00",
       "eerst_gezien": "2026-12-21T15:00:33.364482+01:00",
       "laatst_gezien": "2026-12-21T16:00:32.695285+01:00"
+    },
+    "6070067": {
+      "afgemeld": "2026-12-22T09:55:20.429591+01:00",
+      "eerst_gezien": "2026-12-21T16:15:19.967271+01:00",
+      "laatst_gezien": "2026-12-22T09:40:35.409175+01:00"
     },
     "6070069": {
       "afgemeld": "2026-12-21T20:30:39.714827+01:00",
