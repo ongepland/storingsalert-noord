@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-22T10:35:19.010421+01:00",
+      "laatst_gezien": "2026-12-22T10:40:23.129701+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -54,7 +54,7 @@
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 18:30 uur."
       },
-      "laatst_gezien": "2026-12-22T10:35:19.010421+01:00",
+      "laatst_gezien": "2026-12-22T10:40:23.129701+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -86,7 +86,7 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-22T10:35:19.010421+01:00",
+      "laatst_gezien": "2026-12-22T10:40:23.129701+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -95,38 +95,6 @@
       ],
       "type": "DISRUPTION",
       "voorbij": 0
-    },
-    "6070072": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-22T03:55:31.275343+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "geen treinen",
-        "prognose": 630,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Coevorden – Laarwald",
-      "infoplus_publicatie": "2026-12-22T10:20:42+01:00",
-      "infoplus_start": "2026-12-22T03:50:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "spoorproblemen buitenland",
-        "situatie": "Tussen Coevorden en Laarwald zijn de beperkingen voorbij.",
-        "titel": "Coevorden - Bad Bentheim",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 10:30 uur."
-      },
-      "laatst_geplaatst": "2026-12-22T09:45:22.533241+01:00",
-      "laatst_gezien": "2026-12-22T10:25:17.189021+01:00",
-      "opgelost": false,
-      "reden": "station(s): Coevorden",
-      "regio": "Vechtdallijnen",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -152,7 +120,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-22T10:35:19.010421+01:00",
+      "laatst_gezien": "2026-12-22T10:40:23.129701+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -194,6 +162,11 @@
       "afgemeld": "2026-12-21T23:25:17.460135+01:00",
       "eerst_gezien": "2026-12-21T22:50:38.819840+01:00",
       "laatst_gezien": "2026-12-21T23:10:21.758151+01:00"
+    },
+    "6070072": {
+      "afgemeld": "2026-12-22T10:40:23.129701+01:00",
+      "eerst_gezien": "2026-12-22T03:55:31.275343+01:00",
+      "laatst_gezien": "2026-12-22T10:25:17.189021+01:00"
     },
     "6070074": {
       "afgemeld": "2026-12-22T07:40:21.632779+01:00",
