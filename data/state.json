@@ -24,44 +24,13 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-22T18:40:19.319491+01:00",
+      "laatst_gezien": "2026-12-22T18:45:19.842060+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
       "regio": "",
       "stromen": [],
       "type": "CALAMITY",
-      "voorbij": 0
-    },
-    "6070019": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-22T07:15:19.953466+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "minder treinen",
-        "prognose": 1110,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Arnhem Centraal – Doetinchem",
-      "infoplus_publicatie": "2026-12-22T07:11:01+01:00",
-      "infoplus_start": "2026-12-18T06:36:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Impact bekend",
-        "oorzaak": "beperkingen materieel",
-        "situatie": "Door beperkingen in de materieelinzet: tussen Arnhem Centraal en Doetinchem rijden er minder treinen.",
-        "titel": "Arnhem - Doetinchem",
-        "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 18:30 uur."
-      },
-      "laatst_gezien": "2026-12-22T18:30:26.797887+01:00",
-      "opgelost": false,
-      "reden": "label Arriva",
-      "regio": "Achterhoek",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
       "voorbij": 0
     },
     "6070057": {
@@ -86,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer dinsdag 22 december 23:55 uur."
       },
       "laatst_geplaatst": "2026-12-21T14:30:29.973284+01:00",
-      "laatst_gezien": "2026-12-22T18:40:19.319491+01:00",
+      "laatst_gezien": "2026-12-22T18:45:19.842060+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Limburg",
@@ -120,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-22T18:40:19.319491+01:00",
+      "laatst_gezien": "2026-12-22T18:45:19.842060+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -133,6 +102,11 @@
   "fout": false,
   "maand": "2026-12",
   "recent": {
+    "6070019": {
+      "afgemeld": "2026-12-22T18:45:19.842060+01:00",
+      "eerst_gezien": "2026-12-22T07:15:19.953466+01:00",
+      "laatst_gezien": "2026-12-22T18:30:26.797887+01:00"
+    },
     "6070067": {
       "afgemeld": "2026-12-22T09:55:20.429591+01:00",
       "eerst_gezien": "2026-12-21T16:15:19.967271+01:00",
