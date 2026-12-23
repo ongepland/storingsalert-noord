@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-23T17:35:17.431767+01:00",
+      "laatst_gezien": "2026-12-23T17:38:00.573721+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -38,24 +38,24 @@
       "eerst_gezien": "2026-12-23T16:25:17.404609+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "minder treinen",
+        "impact": "geen treinen",
         "prognose": 1095,
         "vervangend_vervoer": ""
       },
-      "getroffen": "Oldenzaal – Bad Bentheim",
-      "infoplus_publicatie": "2026-12-23T17:32:41+01:00",
+      "getroffen": "Hengelo – Oldenzaal",
+      "infoplus_publicatie": "2026-12-23T17:34:17+01:00",
       "infoplus_start": "2026-12-23T16:16:00+01:00",
       "inhoud": {
         "advies": "",
         "fase": "Impact bekend",
         "oorzaak": "seinstoring",
-        "situatie": "Door een seinstoring: tussen Oldenzaal en Bad Bentheim is er vertraging en rijden er minder treinen.",
+        "situatie": "Door een seinstoring: tussen Oldenzaal en Hengelo rijden er geen treinen.",
         "titel": "Hengelo - Bielefeld",
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 18:15 uur."
       },
-      "laatst_geplaatst": "2026-12-23T17:35:17.431767+01:00",
-      "laatst_gezien": "2026-12-23T17:35:17.431767+01:00",
+      "laatst_geplaatst": "2026-12-23T17:38:00.573721+01:00",
+      "laatst_gezien": "2026-12-23T17:38:00.573721+01:00",
       "opgelost": false,
       "reden": "station(s): Oldenzaal",
       "regio": "Twente",
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-23T17:35:17.431767+01:00",
+      "laatst_gezien": "2026-12-23T17:38:00.573721+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
