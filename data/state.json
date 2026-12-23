@@ -24,45 +24,13 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-23T21:55:18.446134+01:00",
+      "laatst_gezien": "2026-12-23T22:00:33.107456+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
       "regio": "",
       "stromen": [],
       "type": "CALAMITY",
-      "voorbij": 0
-    },
-    "6070096": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-23T16:25:17.404609+01:00",
-      "geplaatst": {
-        "advies": "ICE rijdt wel",
-        "impact": "geen treinen",
-        "prognose": 1305,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Hengelo – Bad Bentheim",
-      "infoplus_publicatie": "2026-12-23T21:05:24+01:00",
-      "infoplus_start": "2026-12-23T16:16:00+01:00",
-      "inhoud": {
-        "advies": "ICE rijdt wel",
-        "fase": "Impact bekend",
-        "oorzaak": "seinstoring",
-        "situatie": "Door een seinstoring: tussen Hengelo en Bad Bentheim rijden er geen stoptreinen.",
-        "titel": "Hengelo - Bielefeld",
-        "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 21:45 uur."
-      },
-      "laatst_geplaatst": "2026-12-23T21:00:43.854106+01:00",
-      "laatst_gezien": "2026-12-23T21:45:18.851144+01:00",
-      "opgelost": false,
-      "reden": "station(s): Oldenzaal",
-      "regio": "Twente",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
       "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
@@ -89,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-23T21:55:18.446134+01:00",
+      "laatst_gezien": "2026-12-23T22:00:33.107456+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -111,6 +79,11 @@
       "afgemeld": "2026-12-22T22:40:21.502109+01:00",
       "eerst_gezien": "2026-12-22T21:50:22.672129+01:00",
       "laatst_gezien": "2026-12-22T22:25:16.661309+01:00"
+    },
+    "6070096": {
+      "afgemeld": "2026-12-23T22:00:33.107456+01:00",
+      "eerst_gezien": "2026-12-23T16:25:17.404609+01:00",
+      "laatst_gezien": "2026-12-23T21:45:18.851144+01:00"
     }
   }
 }
