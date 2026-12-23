@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-23T18:45:19.565207+01:00",
+      "laatst_gezien": "2026-12-23T18:50:27.198654+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -39,11 +39,11 @@
       "geplaatst": {
         "advies": "ICE rijdt wel",
         "impact": "geen treinen",
-        "prognose": 1140,
+        "prognose": 1215,
         "vervangend_vervoer": ""
       },
       "getroffen": "Hengelo – Oldenzaal",
-      "infoplus_publicatie": "2026-12-23T17:39:25+01:00",
+      "infoplus_publicatie": "2026-12-23T18:48:54+01:00",
       "infoplus_start": "2026-12-23T16:16:00+01:00",
       "inhoud": {
         "advies": "ICE rijdt wel",
@@ -52,10 +52,10 @@
         "situatie": "Door een seinstoring: tussen Oldenzaal en Hengelo rijden er geen stoptreinen.",
         "titel": "Hengelo - Bielefeld",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 19:00 uur."
+        "verwachting": "Dit duurt tot ongeveer 20:15 uur."
       },
-      "laatst_geplaatst": "2026-12-23T17:45:20.346847+01:00",
-      "laatst_gezien": "2026-12-23T18:45:19.565207+01:00",
+      "laatst_geplaatst": "2026-12-23T18:50:27.198654+01:00",
+      "laatst_gezien": "2026-12-23T18:50:27.198654+01:00",
       "opgelost": false,
       "reden": "station(s): Oldenzaal",
       "regio": "Twente",
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-23T18:45:19.565207+01:00",
+      "laatst_gezien": "2026-12-23T18:50:27.198654+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -102,11 +102,6 @@
   "fout": false,
   "maand": "2026-12",
   "recent": {
-    "6070019": {
-      "afgemeld": "2026-12-22T18:45:19.842060+01:00",
-      "eerst_gezien": "2026-12-22T07:15:19.953466+01:00",
-      "laatst_gezien": "2026-12-22T18:30:26.797887+01:00"
-    },
     "6070057": {
       "afgemeld": "2026-12-23T00:25:25.609380+01:00",
       "eerst_gezien": "2026-12-21T09:15:20.842516+01:00",
