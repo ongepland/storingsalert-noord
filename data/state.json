@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-23T19:15:20.687026+01:00",
+      "laatst_gezien": "2026-12-23T19:20:22.567578+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -39,11 +39,11 @@
       "geplaatst": {
         "advies": "ICE rijdt wel",
         "impact": "geen treinen",
-        "prognose": 1215,
+        "prognose": 1350,
         "vervangend_vervoer": ""
       },
       "getroffen": "Hengelo – Oldenzaal",
-      "infoplus_publicatie": "2026-12-23T18:48:54+01:00",
+      "infoplus_publicatie": "2026-12-23T19:15:39+01:00",
       "infoplus_start": "2026-12-23T16:16:00+01:00",
       "inhoud": {
         "advies": "ICE rijdt wel",
@@ -52,10 +52,10 @@
         "situatie": "Door een seinstoring: tussen Oldenzaal en Hengelo rijden er geen stoptreinen.",
         "titel": "Hengelo - Bielefeld",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 20:15 uur."
+        "verwachting": "Dit duurt tot ongeveer 22:30 uur."
       },
-      "laatst_geplaatst": "2026-12-23T18:50:27.198654+01:00",
-      "laatst_gezien": "2026-12-23T19:15:20.687026+01:00",
+      "laatst_geplaatst": "2026-12-23T19:20:22.567578+01:00",
+      "laatst_gezien": "2026-12-23T19:20:22.567578+01:00",
       "opgelost": false,
       "reden": "station(s): Oldenzaal",
       "regio": "Twente",
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-23T19:15:20.687026+01:00",
+      "laatst_gezien": "2026-12-23T19:20:22.567578+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
