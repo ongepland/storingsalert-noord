@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-24T20:55:16.885069+01:00",
+      "laatst_gezien": "2026-12-24T21:00:29.694322+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -38,7 +38,7 @@
       "eerst_gezien": "2026-12-24T08:30:28.414575+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "minder treinen",
+        "impact": "voorbij",
         "prognose": 1260,
         "vervangend_vervoer": ""
       },
@@ -55,15 +55,15 @@
         "verwachting": "De treinen rijden weer normaal rond 21:00 uur."
       },
       "laatst_geplaatst": "2026-12-24T12:00:34.464944+01:00",
-      "laatst_gezien": "2026-12-24T20:55:16.885069+01:00",
-      "opgelost": false,
+      "laatst_gezien": "2026-12-24T21:00:29.694322+01:00",
+      "opgelost": true,
       "reden": "label Arriva",
       "regio": "Achterhoek",
       "stromen": [
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 1
+      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-24T20:55:16.885069+01:00",
+      "laatst_gezien": "2026-12-24T21:00:29.694322+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
