@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-24T21:10:22.454070+01:00",
+      "laatst_gezien": "2026-12-24T21:15:19.742566+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -32,38 +32,6 @@
       "stromen": [],
       "type": "CALAMITY",
       "voorbij": 0
-    },
-    "6070107": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-24T08:30:28.414575+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 1260,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Arnhem Centraal – Doetinchem",
-      "infoplus_publicatie": "2026-12-24T20:53:29+01:00",
-      "infoplus_start": "2026-12-24T07:53:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "beperkingen materieel",
-        "situatie": "Tussen Arnhem Centraal en Doetinchem zijn de beperkingen voorbij.",
-        "titel": "Arnhem - Doetinchem",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 21:00 uur."
-      },
-      "laatst_geplaatst": "2026-12-24T12:00:34.464944+01:00",
-      "laatst_gezien": "2026-12-24T21:00:29.694322+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Achterhoek",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-24T21:10:22.454070+01:00",
+      "laatst_gezien": "2026-12-24T21:15:19.742566+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -106,6 +74,11 @@
       "afgemeld": "2026-12-23T22:00:33.107456+01:00",
       "eerst_gezien": "2026-12-23T16:25:17.404609+01:00",
       "laatst_gezien": "2026-12-23T21:45:18.851144+01:00"
+    },
+    "6070107": {
+      "afgemeld": "2026-12-24T21:15:19.742566+01:00",
+      "eerst_gezien": "2026-12-24T08:30:28.414575+01:00",
+      "laatst_gezien": "2026-12-24T21:00:29.694322+01:00"
     }
   }
 }
