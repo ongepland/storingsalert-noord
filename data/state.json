@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-25T09:05:19.708576+01:00",
+      "laatst_gezien": "2026-12-25T09:10:37.009471+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -38,23 +38,24 @@
       "eerst_gezien": "2026-12-25T09:05:19.708576+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "verstoring",
+        "impact": "minder treinen",
         "prognose": null,
         "vervangend_vervoer": ""
       },
       "getroffen": "Arnhem Centraal – Zevenaar",
-      "infoplus_publicatie": "2026-12-25T09:03:39+01:00",
+      "infoplus_publicatie": "2026-12-25T09:07:36+01:00",
       "infoplus_start": "2026-12-25T08:23:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Nieuw",
+        "fase": "Gevolgen bekend",
         "oorzaak": "object op het spoor",
-        "situatie": "Door een object op het spoor: tussen Arnhem Centraal en Zevenaar is er een verstoring in de treindienst.",
+        "situatie": "Door een object op het spoor: tussen Arnhem Centraal en Zevenaar rijden er minder treinen.",
         "titel": "Arnhem - Winterswijk",
         "vervangend_vervoer": "",
-        "verwachting": "Zodra we meer weten informeren we u verder."
+        "verwachting": "Het is nog niet bekend hoe lang dit zal duren."
       },
-      "laatst_gezien": "2026-12-25T09:05:19.708576+01:00",
+      "laatst_geplaatst": "2026-12-25T09:10:37.009471+01:00",
+      "laatst_gezien": "2026-12-25T09:10:37.009471+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -88,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-25T09:05:19.708576+01:00",
+      "laatst_gezien": "2026-12-25T09:10:37.009471+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
