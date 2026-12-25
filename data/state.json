@@ -24,44 +24,13 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-25T13:25:18.038768+01:00",
+      "laatst_gezien": "2026-12-25T13:30:24.749436+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
       "regio": "",
       "stromen": [],
       "type": "CALAMITY",
-      "voorbij": 0
-    },
-    "6070126": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-25T13:05:19.274482+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "verstoring",
-        "prognose": 840,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Sittard – Maastricht",
-      "infoplus_publicatie": "2026-12-25T13:01:14+01:00",
-      "infoplus_start": "2026-12-25T12:56:23+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Gevolgen bekend",
-        "oorzaak": "aanrijding",
-        "situatie": "Door een aanrijding: tussen Sittard en Maastricht is er een verstoring in de treindienst.",
-        "titel": "Sittard - Maastricht",
-        "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 14:00 uur."
-      },
-      "laatst_gezien": "2026-12-25T13:15:20.195187+01:00",
-      "opgelost": false,
-      "reden": "station(s): Beek-Elsloo, Bunde, Geleen-Lutterade",
-      "regio": "Limburg",
-      "stromen": [
-        "Limburg"
-      ],
-      "type": "DISRUPTION",
       "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
@@ -88,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-25T13:25:18.038768+01:00",
+      "laatst_gezien": "2026-12-25T13:30:24.749436+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -110,6 +79,11 @@
       "afgemeld": "2026-12-25T11:20:23.104636+01:00",
       "eerst_gezien": "2026-12-25T09:05:19.708576+01:00",
       "laatst_gezien": "2026-12-25T11:05:19.170416+01:00"
+    },
+    "6070126": {
+      "afgemeld": "2026-12-25T13:30:24.749436+01:00",
+      "eerst_gezien": "2026-12-25T13:05:19.274482+01:00",
+      "laatst_gezien": "2026-12-25T13:15:20.195187+01:00"
     }
   }
 }
