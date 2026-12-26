@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T00:00:30.851413+01:00",
+      "laatst_gezien": "2026-12-27T00:05:16.839571+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -32,38 +32,6 @@
       "stromen": [],
       "type": "CALAMITY",
       "voorbij": 0
-    },
-    "6070142": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-26T22:50:18.834319+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 0,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Geldrop – Roermond",
-      "infoplus_publicatie": "2026-12-26T23:43:47+01:00",
-      "infoplus_start": "2026-12-26T21:59:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "defecte trein",
-        "situatie": "Tussen Geldrop en Roermond zijn de beperkingen voorbij.",
-        "titel": "Eindhoven - Sittard",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond zondag 27 december 0:00 uur."
-      },
-      "laatst_geplaatst": "2026-12-26T23:00:30.652797+01:00",
-      "laatst_gezien": "2026-12-26T23:50:23.166216+01:00",
-      "opgelost": true,
-      "reden": "station(s): Echt, Susteren",
-      "regio": "Limburg",
-      "stromen": [
-        "Limburg"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T00:00:30.851413+01:00",
+      "laatst_gezien": "2026-12-27T00:05:16.839571+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -101,5 +69,11 @@
   },
   "fout": false,
   "maand": "2026-12",
-  "recent": {}
+  "recent": {
+    "6070142": {
+      "afgemeld": "2026-12-27T00:05:16.839571+01:00",
+      "eerst_gezien": "2026-12-26T22:50:18.834319+01:00",
+      "laatst_gezien": "2026-12-26T23:50:23.166216+01:00"
+    }
+  }
 }
