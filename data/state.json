@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-26T22:55:16.975328+01:00",
+      "laatst_gezien": "2026-12-26T23:00:30.652797+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -39,11 +39,11 @@
       "geplaatst": {
         "advies": "",
         "impact": "minder treinen",
-        "prognose": 1410,
+        "prognose": 0,
         "vervangend_vervoer": ""
       },
       "getroffen": "Geldrop – Roermond",
-      "infoplus_publicatie": "2026-12-26T22:46:02+01:00",
+      "infoplus_publicatie": "2026-12-26T22:54:09+01:00",
       "infoplus_start": "2026-12-26T21:59:00+01:00",
       "inhoud": {
         "advies": "",
@@ -52,9 +52,10 @@
         "situatie": "Door een defecte trein: tussen Geldrop en Roermond is er vertraging en rijden er minder treinen.",
         "titel": "Eindhoven - Sittard",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 23:30 uur."
+        "verwachting": "Dit duurt tot ongeveer zondag 27 december 0:00 uur."
       },
-      "laatst_gezien": "2026-12-26T22:55:16.975328+01:00",
+      "laatst_geplaatst": "2026-12-26T23:00:30.652797+01:00",
+      "laatst_gezien": "2026-12-26T23:00:30.652797+01:00",
       "opgelost": false,
       "reden": "station(s): Echt, Susteren",
       "regio": "Limburg",
@@ -88,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-26T22:55:16.975328+01:00",
+      "laatst_gezien": "2026-12-26T23:00:30.652797+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
