@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T13:15:18.824945+01:00",
+      "laatst_gezien": "2026-12-27T13:20:19.544205+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -40,21 +40,22 @@
         "advies": "",
         "impact": "geen treinen",
         "prognose": 945,
-        "vervangend_vervoer": ""
+        "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Didam – Wehl",
-      "infoplus_publicatie": "2026-12-27T12:35:12+01:00",
+      "infoplus_publicatie": "2026-12-27T13:16:15+01:00",
       "infoplus_start": "2026-12-27T12:26:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Impact bekend",
+        "fase": "Vervangend vervoer",
         "oorzaak": "aanrijding",
         "situatie": "Door een aanrijding: tussen Didam en Wehl rijden er geen treinen.",
         "titel": "Arnhem - Winterswijk",
-        "vervangend_vervoer": "",
+        "vervangend_vervoer": "er rijden stopbussen",
         "verwachting": "Dit duurt tot ongeveer 15:45 uur."
       },
-      "laatst_gezien": "2026-12-27T13:15:18.824945+01:00",
+      "laatst_geplaatst": "2026-12-27T13:20:19.544205+01:00",
+      "laatst_gezien": "2026-12-27T13:20:19.544205+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -88,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T13:15:18.824945+01:00",
+      "laatst_gezien": "2026-12-27T13:20:19.544205+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
