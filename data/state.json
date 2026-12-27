@@ -24,13 +24,44 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T08:05:20.271085+01:00",
+      "laatst_gezien": "2026-12-27T08:10:21.369760+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
       "regio": "",
       "stromen": [],
       "type": "CALAMITY",
+      "voorbij": 0
+    },
+    "6070148": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-27T08:10:21.369760+01:00",
+      "geplaatst": {
+        "advies": "Treinen kunnen niet stoppen in Zevenaar",
+        "impact": "verstoring",
+        "prognose": 585,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Zevenaar – Doetinchem; Arnhem Centraal – Zevenaar; Zevenaar – Emmerich",
+      "infoplus_publicatie": "2026-12-27T08:08:45+01:00",
+      "infoplus_start": "2026-12-27T07:44:00+01:00",
+      "inhoud": {
+        "advies": "Treinen kunnen niet stoppen in Zevenaar",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "aanrijding",
+        "situatie": "Door een aanrijding: tussen Zevenaar en Doetinchem is de treindienst aangepast en tussen Arnhem Centraal en Zevenaar is er een verstoring in de treindienst en tussen Zevenaar en Emmerich is er een verstoring in de treindienst.",
+        "titel": "Arnhem - Winterswijk; Arnhem - Duisburg - Düsseldorf",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 9:45 uur."
+      },
+      "laatst_gezien": "2026-12-27T08:10:21.369760+01:00",
+      "opgelost": false,
+      "reden": "label Arriva",
+      "regio": "Achterhoek",
+      "stromen": [
+        "Oost"
+      ],
+      "type": "DISRUPTION",
       "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
@@ -57,7 +88,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T08:05:20.271085+01:00",
+      "laatst_gezien": "2026-12-27T08:10:21.369760+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
