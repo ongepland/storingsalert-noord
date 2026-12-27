@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T08:20:22.782761+01:00",
+      "laatst_gezien": "2026-12-27T08:25:18.748369+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -43,18 +43,18 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Arnhem Centraal – Doetinchem; Zevenaar – Emmerich",
-      "infoplus_publicatie": "2026-12-27T08:16:28+01:00",
+      "infoplus_publicatie": "2026-12-27T08:21:34+01:00",
       "infoplus_start": "2026-12-27T07:44:00+01:00",
       "inhoud": {
         "advies": "Treinen kunnen niet stoppen in Zevenaar",
         "fase": "Impact bekend",
-        "oorzaak": "aanrijding",
-        "situatie": "Door een aanrijding: tussen Arnhem Centraal en Doetinchem is de treindienst aangepast en tussen Zevenaar en Emmerich is de treindienst aangepast.",
+        "oorzaak": "object op het spoor",
+        "situatie": "Door een object op het spoor: tussen Arnhem Centraal en Doetinchem is de treindienst aangepast en tussen Zevenaar en Emmerich is de treindienst aangepast.",
         "titel": "Arnhem - Winterswijk; Arnhem - Duisburg - Düsseldorf",
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 9:45 uur."
       },
-      "laatst_gezien": "2026-12-27T08:20:22.782761+01:00",
+      "laatst_gezien": "2026-12-27T08:25:18.748369+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -88,7 +88,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T08:20:22.782761+01:00",
+      "laatst_gezien": "2026-12-27T08:25:18.748369+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
