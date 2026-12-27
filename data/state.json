@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T12:35:15.362426+01:00",
+      "laatst_gezien": "2026-12-27T12:40:28.163659+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -42,19 +42,19 @@
         "prognose": 945,
         "vervangend_vervoer": ""
       },
-      "getroffen": "Zevenaar – Doetinchem",
-      "infoplus_publicatie": "2026-12-27T12:30:59+01:00",
+      "getroffen": "Didam – Wehl",
+      "infoplus_publicatie": "2026-12-27T12:35:12+01:00",
       "infoplus_start": "2026-12-27T12:26:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Impact bekend",
         "oorzaak": "aanrijding",
-        "situatie": "Door een aanrijding: tussen Zevenaar en Doetinchem rijden er geen treinen.",
+        "situatie": "Door een aanrijding: tussen Didam en Wehl rijden er geen treinen.",
         "titel": "Arnhem - Winterswijk",
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 15:45 uur."
       },
-      "laatst_gezien": "2026-12-27T12:35:15.362426+01:00",
+      "laatst_gezien": "2026-12-27T12:40:28.163659+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -88,7 +88,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T12:35:15.362426+01:00",
+      "laatst_gezien": "2026-12-27T12:40:28.163659+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
