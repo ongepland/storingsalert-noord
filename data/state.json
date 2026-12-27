@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T15:45:19.330322+01:00",
+      "laatst_gezien": "2026-12-27T15:50:21.021439+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -38,8 +38,8 @@
       "eerst_gezien": "2026-12-27T12:35:15.362426+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "geen treinen",
-        "prognose": 945,
+        "impact": "voorbij",
+        "prognose": 960,
         "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Didam – Wehl",
@@ -55,15 +55,15 @@
         "verwachting": "De treinen rijden weer normaal rond 16:00 uur."
       },
       "laatst_geplaatst": "2026-12-27T13:20:19.544205+01:00",
-      "laatst_gezien": "2026-12-27T15:45:19.330322+01:00",
-      "opgelost": false,
+      "laatst_gezien": "2026-12-27T15:50:21.021439+01:00",
+      "opgelost": true,
       "reden": "label Arriva",
       "regio": "Achterhoek",
       "stromen": [
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 1
+      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T15:45:19.330322+01:00",
+      "laatst_gezien": "2026-12-27T15:50:21.021439+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
