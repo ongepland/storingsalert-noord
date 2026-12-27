@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T16:05:17.162202+01:00",
+      "laatst_gezien": "2026-12-27T16:10:21.929244+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -32,38 +32,6 @@
       "stromen": [],
       "type": "CALAMITY",
       "voorbij": 0
-    },
-    "6070152": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-27T12:35:15.362426+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 960,
-        "vervangend_vervoer": "stopbussen"
-      },
-      "getroffen": "Didam – Wehl",
-      "infoplus_publicatie": "2026-12-27T15:43:45+01:00",
-      "infoplus_start": "2026-12-27T12:26:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "aanrijding",
-        "situatie": "Tussen Didam en Wehl zijn de beperkingen voorbij.",
-        "titel": "Arnhem - Winterswijk",
-        "vervangend_vervoer": "er rijden nog stopbussen",
-        "verwachting": "De treinen rijden weer normaal rond 16:00 uur."
-      },
-      "laatst_geplaatst": "2026-12-27T13:20:19.544205+01:00",
-      "laatst_gezien": "2026-12-27T15:58:04.146802+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Achterhoek",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 4
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T16:05:17.162202+01:00",
+      "laatst_gezien": "2026-12-27T16:10:21.929244+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -111,6 +79,11 @@
       "afgemeld": "2026-12-27T10:35:18.696240+01:00",
       "eerst_gezien": "2026-12-27T08:10:21.369760+01:00",
       "laatst_gezien": "2026-12-27T10:20:21.261934+01:00"
+    },
+    "6070152": {
+      "afgemeld": "2026-12-27T16:10:21.929244+01:00",
+      "eerst_gezien": "2026-12-27T12:35:15.362426+01:00",
+      "laatst_gezien": "2026-12-27T15:58:04.146802+01:00"
     }
   }
 }
