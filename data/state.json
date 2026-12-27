@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T10:30:27.910497+01:00",
+      "laatst_gezien": "2026-12-27T10:35:18.696240+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -32,38 +32,6 @@
       "stromen": [],
       "type": "CALAMITY",
       "voorbij": 0
-    },
-    "6070148": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-27T08:10:21.369760+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 615,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Arnhem Centraal – Doetinchem; Zevenaar – Emmerich",
-      "infoplus_publicatie": "2026-12-27T09:39:01+01:00",
-      "infoplus_start": "2026-12-27T07:44:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "object op het spoor",
-        "situatie": "Tussen Arnhem Centraal en Doetinchem zijn de beperkingen voorbij en tussen Zevenaar en Emmerich zijn de beperkingen voorbij.",
-        "titel": "Arnhem - Winterswijk; Arnhem - Duisburg - Düsseldorf",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 10:15 uur."
-      },
-      "laatst_geplaatst": "2026-12-27T09:20:19.901837+01:00",
-      "laatst_gezien": "2026-12-27T10:20:21.261934+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Achterhoek",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 9
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-27T10:30:27.910497+01:00",
+      "laatst_gezien": "2026-12-27T10:35:18.696240+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -106,6 +74,11 @@
       "afgemeld": "2026-12-27T00:05:16.839571+01:00",
       "eerst_gezien": "2026-12-26T22:50:18.834319+01:00",
       "laatst_gezien": "2026-12-26T23:50:23.166216+01:00"
+    },
+    "6070148": {
+      "afgemeld": "2026-12-27T10:35:18.696240+01:00",
+      "eerst_gezien": "2026-12-27T08:10:21.369760+01:00",
+      "laatst_gezien": "2026-12-27T10:20:21.261934+01:00"
     }
   }
 }
