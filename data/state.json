@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-28T19:15:21.507533+01:00",
+      "laatst_gezien": "2026-12-28T19:20:21.180672+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -40,22 +40,22 @@
         "advies": "",
         "impact": "minder treinen",
         "prognose": 1290,
-        "vervangend_vervoer": ""
+        "vervangend_vervoer": "bussen"
       },
       "getroffen": "Deventer – Rijssen",
-      "infoplus_publicatie": "2026-12-28T18:45:04+01:00",
+      "infoplus_publicatie": "2026-12-28T19:18:03+01:00",
       "infoplus_start": "2026-12-28T18:15:27+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Impact bekend",
+        "fase": "Vervangend vervoer",
         "oorzaak": "aanrijding",
         "situatie": "Door een aanrijding: tussen Deventer en Rijssen rijden er veel minder treinen.",
         "titel": "Deventer - Enschede",
-        "vervangend_vervoer": "",
+        "vervangend_vervoer": "er rijden zeer beperkt bussen",
         "verwachting": "Dit duurt tot ongeveer 21:30 uur."
       },
-      "laatst_geplaatst": "2026-12-28T18:50:22.470187+01:00",
-      "laatst_gezien": "2026-12-28T19:15:21.507533+01:00",
+      "laatst_geplaatst": "2026-12-28T19:20:21.180672+01:00",
+      "laatst_gezien": "2026-12-28T19:20:21.180672+01:00",
       "opgelost": false,
       "reden": "station(s): Enschede Kennispark",
       "regio": "Twente",
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-28T19:15:21.507533+01:00",
+      "laatst_gezien": "2026-12-28T19:20:21.180672+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
