@@ -24,45 +24,13 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-28T22:30:57.799542+01:00",
+      "laatst_gezien": "2026-12-28T22:35:19.674290+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
       "regio": "",
       "stromen": [],
       "type": "CALAMITY",
-      "voorbij": 0
-    },
-    "6070175": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-28T18:25:29.748197+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "geen treinen",
-        "prognose": 1365,
-        "vervangend_vervoer": "stopbussen"
-      },
-      "getroffen": "Deventer – Rijssen",
-      "infoplus_publicatie": "2026-12-28T20:46:25+01:00",
-      "infoplus_start": "2026-12-28T18:15:27+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Vervangend vervoer",
-        "oorzaak": "aanrijding",
-        "situatie": "Door een aanrijding: tussen Deventer en Rijssen rijden er geen treinen.",
-        "titel": "Deventer - Enschede",
-        "vervangend_vervoer": "er rijden stopbussen",
-        "verwachting": "Dit duurt tot ongeveer 22:45 uur."
-      },
-      "laatst_geplaatst": "2026-12-28T20:50:20.250157+01:00",
-      "laatst_gezien": "2026-12-28T22:25:17.073891+01:00",
-      "opgelost": false,
-      "reden": "station(s): Enschede Kennispark",
-      "regio": "Twente",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
       "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
@@ -89,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-28T22:30:57.799542+01:00",
+      "laatst_gezien": "2026-12-28T22:35:19.674290+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -106,6 +74,11 @@
       "afgemeld": "2026-12-28T18:35:24.028494+01:00",
       "eerst_gezien": "2026-12-28T18:05:36.856557+01:00",
       "laatst_gezien": "2026-12-28T18:20:21.776979+01:00"
+    },
+    "6070175": {
+      "afgemeld": "2026-12-28T22:35:19.674290+01:00",
+      "eerst_gezien": "2026-12-28T18:25:29.748197+01:00",
+      "laatst_gezien": "2026-12-28T22:25:17.073891+01:00"
     }
   }
 }
