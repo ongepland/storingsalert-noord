@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T10:50:20.539546+01:00",
+      "laatst_gezien": "2026-12-29T10:55:33.545452+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -42,19 +42,19 @@
         "prognose": 825,
         "vervangend_vervoer": ""
       },
-      "getroffen": "Zutphen – Winterswijk",
-      "infoplus_publicatie": "2026-12-29T10:46:27+01:00",
+      "getroffen": "Vorden – Lichtenvoorde-Groenlo",
+      "infoplus_publicatie": "2026-12-29T10:49:18+01:00",
       "infoplus_start": "2026-12-29T10:35:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Impact bekend",
         "oorzaak": "aanrijding",
-        "situatie": "Door een aanrijding: tussen Zutphen en Winterswijk rijden er geen treinen.",
+        "situatie": "Door een aanrijding: tussen Vorden en Lichtenvoorde-Groenlo rijden er geen treinen.",
         "titel": "Zutphen - Winterswijk",
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 13:45 uur."
       },
-      "laatst_gezien": "2026-12-29T10:50:20.539546+01:00",
+      "laatst_gezien": "2026-12-29T10:55:33.545452+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -88,7 +88,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T10:50:20.539546+01:00",
+      "laatst_gezien": "2026-12-29T10:55:33.545452+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
