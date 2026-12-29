@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T20:55:30.641883+01:00",
+      "laatst_gezien": "2026-12-29T21:00:45.052951+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -32,38 +32,6 @@
       "stromen": [],
       "type": "CALAMITY",
       "voorbij": 0
-    },
-    "6070199": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-29T20:00:32.696002+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 1245,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Deventer – Wierden",
-      "infoplus_publicatie": "2026-12-29T20:26:35+01:00",
-      "infoplus_start": "2026-12-29T19:49:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "aanrijding",
-        "situatie": "Tussen Deventer en Wierden zijn de beperkingen voorbij.",
-        "titel": "Deventer - Enschede",
-        "vervangend_vervoer": "",
-        "verwachting": "De treinen rijden weer normaal rond 20:45 uur."
-      },
-      "laatst_geplaatst": "2026-12-29T20:15:23.007747+01:00",
-      "laatst_gezien": "2026-12-29T20:45:22.465411+01:00",
-      "opgelost": true,
-      "reden": "station(s): Enschede Kennispark",
-      "regio": "Twente",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 4
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T20:55:30.641883+01:00",
+      "laatst_gezien": "2026-12-29T21:00:45.052951+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -121,6 +89,11 @@
       "afgemeld": "2026-12-29T17:00:36.747754+01:00",
       "eerst_gezien": "2026-12-29T14:50:24.184664+01:00",
       "laatst_gezien": "2026-12-29T16:45:20.965383+01:00"
+    },
+    "6070199": {
+      "afgemeld": "2026-12-29T21:00:45.052951+01:00",
+      "eerst_gezien": "2026-12-29T20:00:32.696002+01:00",
+      "laatst_gezien": "2026-12-29T20:45:22.465411+01:00"
     }
   }
 }
