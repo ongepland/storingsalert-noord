@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T16:35:16.252107+01:00",
+      "laatst_gezien": "2026-12-29T16:40:36.771832+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -43,19 +43,19 @@
         "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Sauwerd – Eemshaven",
-      "infoplus_publicatie": "2026-12-29T15:13:05+01:00",
+      "infoplus_publicatie": "2026-12-29T16:35:01+01:00",
       "infoplus_start": "2026-12-29T14:22:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Vervangend vervoer",
+        "fase": "Storing voorbij",
         "oorzaak": "seinstoring",
-        "situatie": "Door een seinstoring: tussen Sauwerd en Eemshaven rijden er geen treinen.",
+        "situatie": "Tussen Sauwerd en Eemshaven zijn de beperkingen voorbij.",
         "titel": "Groningen - Eemshaven",
-        "vervangend_vervoer": "er rijden stopbussen",
-        "verwachting": "Dit duurt tot ongeveer 16:45 uur."
+        "vervangend_vervoer": "er rijden nog stopbussen",
+        "verwachting": "De treinen rijden weer normaal rond 16:45 uur."
       },
       "laatst_geplaatst": "2026-12-29T15:15:21.555865+01:00",
-      "laatst_gezien": "2026-12-29T16:35:16.252107+01:00",
+      "laatst_gezien": "2026-12-29T16:40:36.771832+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -63,7 +63,7 @@
         "Noord"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T16:35:16.252107+01:00",
+      "laatst_gezien": "2026-12-29T16:40:36.771832+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
