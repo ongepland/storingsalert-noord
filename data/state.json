@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T16:55:23.128110+01:00",
+      "laatst_gezien": "2026-12-29T17:00:36.747754+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -32,38 +32,6 @@
       "stromen": [],
       "type": "CALAMITY",
       "voorbij": 0
-    },
-    "6070193": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-29T14:50:24.184664+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "voorbij",
-        "prognose": 1005,
-        "vervangend_vervoer": "stopbussen"
-      },
-      "getroffen": "Sauwerd – Eemshaven",
-      "infoplus_publicatie": "2026-12-29T16:35:01+01:00",
-      "infoplus_start": "2026-12-29T14:22:00+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "seinstoring",
-        "situatie": "Tussen Sauwerd en Eemshaven zijn de beperkingen voorbij.",
-        "titel": "Groningen - Eemshaven",
-        "vervangend_vervoer": "er rijden nog stopbussen",
-        "verwachting": "De treinen rijden weer normaal rond 16:45 uur."
-      },
-      "laatst_geplaatst": "2026-12-29T15:15:21.555865+01:00",
-      "laatst_gezien": "2026-12-29T16:45:20.965383+01:00",
-      "opgelost": true,
-      "reden": "label Arriva",
-      "regio": "Groningen",
-      "stromen": [
-        "Noord"
-      ],
-      "type": "DISRUPTION",
-      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T16:55:23.128110+01:00",
+      "laatst_gezien": "2026-12-29T17:00:36.747754+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -121,6 +89,11 @@
       "afgemeld": "2026-12-29T14:30:25.057066+01:00",
       "eerst_gezien": "2026-12-29T14:15:19.675291+01:00",
       "laatst_gezien": "2026-12-29T14:15:19.675291+01:00"
+    },
+    "6070193": {
+      "afgemeld": "2026-12-29T17:00:36.747754+01:00",
+      "eerst_gezien": "2026-12-29T14:50:24.184664+01:00",
+      "laatst_gezien": "2026-12-29T16:45:20.965383+01:00"
     }
   }
 }
