@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T20:30:41.967385+01:00",
+      "laatst_gezien": "2026-12-29T20:35:19.441592+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -38,7 +38,7 @@
       "eerst_gezien": "2026-12-29T20:00:32.696002+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "vertraging",
+        "impact": "voorbij",
         "prognose": 1245,
         "vervangend_vervoer": ""
       },
@@ -55,15 +55,15 @@
         "verwachting": "De treinen rijden weer normaal rond 20:45 uur."
       },
       "laatst_geplaatst": "2026-12-29T20:15:23.007747+01:00",
-      "laatst_gezien": "2026-12-29T20:30:41.967385+01:00",
-      "opgelost": false,
+      "laatst_gezien": "2026-12-29T20:35:19.441592+01:00",
+      "opgelost": true,
       "reden": "station(s): Enschede Kennispark",
       "regio": "Twente",
       "stromen": [
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 1
+      "voorbij": 2
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T20:30:41.967385+01:00",
+      "laatst_gezien": "2026-12-29T20:35:19.441592+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
