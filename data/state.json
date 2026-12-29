@@ -24,13 +24,44 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T19:55:20.081767+01:00",
+      "laatst_gezien": "2026-12-29T20:00:32.696002+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
       "regio": "",
       "stromen": [],
       "type": "CALAMITY",
+      "voorbij": 0
+    },
+    "6070199": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-29T20:00:32.696002+01:00",
+      "geplaatst": {
+        "advies": "",
+        "impact": "verstoring",
+        "prognose": 1245,
+        "vervangend_vervoer": ""
+      },
+      "getroffen": "Deventer – Wierden",
+      "infoplus_publicatie": "2026-12-29T19:57:07+01:00",
+      "infoplus_start": "2026-12-29T19:49:00+01:00",
+      "inhoud": {
+        "advies": "",
+        "fase": "Gevolgen bekend",
+        "oorzaak": "aanrijding",
+        "situatie": "Door een aanrijding: tussen Deventer en Wierden is er een verstoring in de treindienst.",
+        "titel": "Deventer - Enschede",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 20:45 uur."
+      },
+      "laatst_gezien": "2026-12-29T20:00:32.696002+01:00",
+      "opgelost": false,
+      "reden": "station(s): Enschede Kennispark",
+      "regio": "Twente",
+      "stromen": [
+        "Oost"
+      ],
+      "type": "DISRUPTION",
       "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
@@ -57,7 +88,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T19:55:20.081767+01:00",
+      "laatst_gezien": "2026-12-29T20:00:32.696002+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
