@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T12:55:18.822362+01:00",
+      "laatst_gezien": "2026-12-29T13:00:34.936209+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -39,11 +39,11 @@
       "geplaatst": {
         "advies": "",
         "impact": "geen treinen",
-        "prognose": 795,
+        "prognose": 840,
         "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Vorden – Winterswijk",
-      "infoplus_publicatie": "2026-12-29T12:24:56+01:00",
+      "infoplus_publicatie": "2026-12-29T12:57:07+01:00",
       "infoplus_start": "2026-12-29T10:35:00+01:00",
       "inhoud": {
         "advies": "",
@@ -52,10 +52,10 @@
         "situatie": "Door een aanrijding: tussen Vorden en Winterswijk rijden er geen treinen.",
         "titel": "Zutphen - Winterswijk",
         "vervangend_vervoer": "er rijden stopbussen",
-        "verwachting": "Dit duurt tot ongeveer 13:15 uur."
+        "verwachting": "Dit duurt tot ongeveer 14:00 uur."
       },
-      "laatst_geplaatst": "2026-12-29T11:55:17.870973+01:00",
-      "laatst_gezien": "2026-12-29T12:55:18.822362+01:00",
+      "laatst_geplaatst": "2026-12-29T13:00:34.936209+01:00",
+      "laatst_gezien": "2026-12-29T13:00:34.936209+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T12:55:18.822362+01:00",
+      "laatst_gezien": "2026-12-29T13:00:34.936209+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
