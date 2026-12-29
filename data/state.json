@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T14:10:22.649086+01:00",
+      "laatst_gezien": "2026-12-29T14:15:19.675291+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -33,37 +33,36 @@
       "type": "CALAMITY",
       "voorbij": 0
     },
-    "6070189": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-29T10:50:20.539546+01:00",
+    "6070190": {
+      "afwezig": 0,
+      "eerst_gezien": "2026-12-29T14:15:19.675291+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "voorbij",
-        "prognose": 840,
-        "vervangend_vervoer": "stopbussen"
+        "impact": "verstoring",
+        "prognose": 885,
+        "vervangend_vervoer": ""
       },
-      "getroffen": "Vorden – Winterswijk",
-      "infoplus_publicatie": "2026-12-29T13:49:01+01:00",
-      "infoplus_start": "2026-12-29T10:35:00+01:00",
+      "getroffen": "Venlo – Mönchengladbach Hbf; Venlo – Roermond",
+      "infoplus_publicatie": "2026-12-29T14:12:51+01:00",
+      "infoplus_start": "2026-12-29T14:01:27+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Storing voorbij",
-        "oorzaak": "aanrijding",
-        "situatie": "Tussen Vorden en Winterswijk zijn de beperkingen voorbij.",
-        "titel": "Zutphen - Winterswijk",
-        "vervangend_vervoer": "er rijden nog stopbussen",
-        "verwachting": "De treinen rijden weer normaal rond 14:00 uur."
+        "fase": "Gevolgen bekend",
+        "oorzaak": "defecte trein",
+        "situatie": "Door een defecte trein: tussen Venlo en Mönchengladbach is er een verstoring in de treindienst en tussen Venlo en Roermond is er een verstoring in de treindienst.",
+        "titel": "Venlo - Düsseldorf - Hamm (Westf.); Venlo - Roermond",
+        "vervangend_vervoer": "",
+        "verwachting": "Dit duurt tot ongeveer 14:45 uur."
       },
-      "laatst_geplaatst": "2026-12-29T13:00:34.936209+01:00",
-      "laatst_gezien": "2026-12-29T14:00:47.258019+01:00",
-      "opgelost": true,
+      "laatst_gezien": "2026-12-29T14:15:19.675291+01:00",
+      "opgelost": false,
       "reden": "label Arriva",
-      "regio": "Achterhoek",
+      "regio": "Limburg",
       "stromen": [
-        "Oost"
+        "Limburg"
       ],
       "type": "DISRUPTION",
-      "voorbij": 3
+      "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +88,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T14:10:22.649086+01:00",
+      "laatst_gezien": "2026-12-29T14:15:19.675291+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -111,6 +110,11 @@
       "afgemeld": "2026-12-28T22:35:19.674290+01:00",
       "eerst_gezien": "2026-12-28T18:25:29.748197+01:00",
       "laatst_gezien": "2026-12-28T22:25:17.073891+01:00"
+    },
+    "6070189": {
+      "afgemeld": "2026-12-29T14:15:19.675291+01:00",
+      "eerst_gezien": "2026-12-29T10:50:20.539546+01:00",
+      "laatst_gezien": "2026-12-29T14:00:47.258019+01:00"
     }
   }
 }
