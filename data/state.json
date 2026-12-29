@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T13:45:23.144474+01:00",
+      "laatst_gezien": "2026-12-29T13:50:22.525924+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -43,19 +43,19 @@
         "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Vorden – Winterswijk",
-      "infoplus_publicatie": "2026-12-29T12:57:07+01:00",
+      "infoplus_publicatie": "2026-12-29T13:49:01+01:00",
       "infoplus_start": "2026-12-29T10:35:00+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Vervangend vervoer",
+        "fase": "Storing voorbij",
         "oorzaak": "aanrijding",
-        "situatie": "Door een aanrijding: tussen Vorden en Winterswijk rijden er geen treinen.",
+        "situatie": "Tussen Vorden en Winterswijk zijn de beperkingen voorbij.",
         "titel": "Zutphen - Winterswijk",
-        "vervangend_vervoer": "er rijden stopbussen",
-        "verwachting": "Dit duurt tot ongeveer 14:00 uur."
+        "vervangend_vervoer": "er rijden nog stopbussen",
+        "verwachting": "De treinen rijden weer normaal rond 14:00 uur."
       },
       "laatst_geplaatst": "2026-12-29T13:00:34.936209+01:00",
-      "laatst_gezien": "2026-12-29T13:45:23.144474+01:00",
+      "laatst_gezien": "2026-12-29T13:50:22.525924+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -63,7 +63,7 @@
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T13:45:23.144474+01:00",
+      "laatst_gezien": "2026-12-29T13:50:22.525924+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
