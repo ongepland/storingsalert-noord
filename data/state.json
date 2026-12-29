@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T18:35:18.990098+01:00",
+      "laatst_gezien": "2026-12-29T18:40:20.492695+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -57,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T18:35:18.990098+01:00",
+      "laatst_gezien": "2026-12-29T18:40:20.492695+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -70,11 +70,6 @@
   "fout": false,
   "maand": "2026-12",
   "recent": {
-    "6070174": {
-      "afgemeld": "2026-12-28T18:35:24.028494+01:00",
-      "eerst_gezien": "2026-12-28T18:05:36.856557+01:00",
-      "laatst_gezien": "2026-12-28T18:20:21.776979+01:00"
-    },
     "6070175": {
       "afgemeld": "2026-12-28T22:35:19.674290+01:00",
       "eerst_gezien": "2026-12-28T18:25:29.748197+01:00",
