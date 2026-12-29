@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T15:10:22.583451+01:00",
+      "laatst_gezien": "2026-12-29T15:15:21.555865+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -39,11 +39,11 @@
       "geplaatst": {
         "advies": "",
         "impact": "geen treinen",
-        "prognose": null,
+        "prognose": 1005,
         "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Sauwerd – Eemshaven",
-      "infoplus_publicatie": "2026-12-29T14:49:48+01:00",
+      "infoplus_publicatie": "2026-12-29T15:13:05+01:00",
       "infoplus_start": "2026-12-29T14:22:00+01:00",
       "inhoud": {
         "advies": "",
@@ -52,10 +52,10 @@
         "situatie": "Door een seinstoring: tussen Sauwerd en Eemshaven rijden er geen treinen.",
         "titel": "Groningen - Eemshaven",
         "vervangend_vervoer": "er rijden stopbussen",
-        "verwachting": "Het is nog niet bekend hoe lang dit zal duren."
+        "verwachting": "Dit duurt tot ongeveer 16:45 uur."
       },
-      "laatst_geplaatst": "2026-12-29T14:55:19.195446+01:00",
-      "laatst_gezien": "2026-12-29T15:10:22.583451+01:00",
+      "laatst_geplaatst": "2026-12-29T15:15:21.555865+01:00",
+      "laatst_gezien": "2026-12-29T15:15:21.555865+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-29T15:10:22.583451+01:00",
+      "laatst_gezien": "2026-12-29T15:15:21.555865+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
