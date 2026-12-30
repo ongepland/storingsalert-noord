@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-30T22:15:34.417457+01:00",
+      "laatst_gezien": "2026-12-30T22:20:21.562285+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -55,7 +55,7 @@
         "verwachting": "Dit duurt tot ongeveer 22:30 uur."
       },
       "laatst_geplaatst": "2026-12-30T20:10:21.959088+01:00",
-      "laatst_gezien": "2026-12-30T22:15:34.417457+01:00",
+      "laatst_gezien": "2026-12-30T22:20:21.562285+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-30T22:15:34.417457+01:00",
+      "laatst_gezien": "2026-12-30T22:20:21.562285+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -102,11 +102,6 @@
   "fout": false,
   "maand": "2026-12",
   "recent": {
-    "6070200": {
-      "afgemeld": "2026-12-29T22:20:20.894414+01:00",
-      "eerst_gezien": "2026-12-29T21:15:21.909607+01:00",
-      "laatst_gezien": "2026-12-29T22:05:16.547933+01:00"
-    },
     "6070224": {
       "afgemeld": "2026-12-30T19:30:29.145534+01:00",
       "eerst_gezien": "2026-12-30T18:35:21.550135+01:00",
