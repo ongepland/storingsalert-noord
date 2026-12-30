@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-30T18:45:20.224874+01:00",
+      "laatst_gezien": "2026-12-30T18:50:21.323624+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -38,23 +38,24 @@
       "eerst_gezien": "2026-12-30T18:35:21.550135+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "verstoring",
+        "impact": "minder treinen",
         "prognose": 1260,
         "vervangend_vervoer": ""
       },
       "getroffen": "Arnhem Centraal – Zevenaar",
-      "infoplus_publicatie": "2026-12-30T18:33:05+01:00",
+      "infoplus_publicatie": "2026-12-30T18:44:35+01:00",
       "infoplus_start": "2026-12-30T18:28:26+01:00",
       "inhoud": {
         "advies": "",
         "fase": "Gevolgen bekend",
         "oorzaak": "seinstoring",
-        "situatie": "Door een seinstoring: tussen Arnhem Centraal en Zevenaar is er een verstoring in de treindienst.",
+        "situatie": "Door een seinstoring: tussen Arnhem Centraal en Zevenaar is er vertraging en rijden er minder treinen.",
         "titel": "Arnhem - Duisburg - Düsseldorf",
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 21:00 uur."
       },
-      "laatst_gezien": "2026-12-30T18:45:20.224874+01:00",
+      "laatst_geplaatst": "2026-12-30T18:50:21.323624+01:00",
+      "laatst_gezien": "2026-12-30T18:50:21.323624+01:00",
       "opgelost": false,
       "reden": "station(s): Duiven, Westervoort",
       "regio": "Achterhoek",
@@ -88,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-30T18:45:20.224874+01:00",
+      "laatst_gezien": "2026-12-30T18:50:21.323624+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
