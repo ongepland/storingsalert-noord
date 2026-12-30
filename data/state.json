@@ -24,45 +24,13 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-30T19:25:31.370978+01:00",
+      "laatst_gezien": "2026-12-30T19:30:29.145534+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
       "regio": "",
       "stromen": [],
       "type": "CALAMITY",
-      "voorbij": 0
-    },
-    "6070224": {
-      "afwezig": 2,
-      "eerst_gezien": "2026-12-30T18:35:21.550135+01:00",
-      "geplaatst": {
-        "advies": "",
-        "impact": "minder treinen",
-        "prognose": 1155,
-        "vervangend_vervoer": ""
-      },
-      "getroffen": "Arnhem Centraal – Zevenaar",
-      "infoplus_publicatie": "2026-12-30T19:06:33+01:00",
-      "infoplus_start": "2026-12-30T18:28:26+01:00",
-      "inhoud": {
-        "advies": "",
-        "fase": "Impact bekend",
-        "oorzaak": "seinstoring",
-        "situatie": "Door een seinstoring: tussen Arnhem Centraal en Zevenaar rijden er minder stoptreinen.",
-        "titel": "Arnhem - Winterswijk",
-        "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 19:15 uur."
-      },
-      "laatst_geplaatst": "2026-12-30T19:10:23.962202+01:00",
-      "laatst_gezien": "2026-12-30T19:15:21.597508+01:00",
-      "opgelost": false,
-      "reden": "station(s): Duiven, Westervoort",
-      "regio": "Achterhoek",
-      "stromen": [
-        "Oost"
-      ],
-      "type": "DISRUPTION",
       "voorbij": 0
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
@@ -89,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-30T19:25:31.370978+01:00",
+      "laatst_gezien": "2026-12-30T19:30:29.145534+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -111,6 +79,11 @@
       "afgemeld": "2026-12-29T22:20:20.894414+01:00",
       "eerst_gezien": "2026-12-29T21:15:21.909607+01:00",
       "laatst_gezien": "2026-12-29T22:05:16.547933+01:00"
+    },
+    "6070224": {
+      "afgemeld": "2026-12-30T19:30:29.145534+01:00",
+      "eerst_gezien": "2026-12-30T18:35:21.550135+01:00",
+      "laatst_gezien": "2026-12-30T19:15:21.597508+01:00"
     }
   }
 }
