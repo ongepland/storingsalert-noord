@@ -24,7 +24,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-30T22:25:17.968927+01:00",
+      "laatst_gezien": "2026-12-30T22:30:26.421323+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
@@ -43,19 +43,19 @@
         "vervangend_vervoer": ""
       },
       "getroffen": "Arnhem Centraal – Zevenaar",
-      "infoplus_publicatie": "2026-12-30T21:04:21+01:00",
+      "infoplus_publicatie": "2026-12-30T22:24:49+01:00",
       "infoplus_start": "2026-12-30T19:13:48+01:00",
       "inhoud": {
         "advies": "",
-        "fase": "Gevolgen bekend",
+        "fase": "Storing voorbij",
         "oorzaak": "seinstoring",
-        "situatie": "Door een seinstoring: tussen Arnhem Centraal en Zevenaar rijden er minder treinen.",
+        "situatie": "Tussen Arnhem Centraal en Zevenaar zijn de beperkingen voorbij.",
         "titel": "Arnhem - Winterswijk",
         "vervangend_vervoer": "",
-        "verwachting": "Dit duurt tot ongeveer 22:30 uur."
+        "verwachting": "De treinen rijden weer normaal rond 22:30 uur."
       },
       "laatst_geplaatst": "2026-12-30T20:10:21.959088+01:00",
-      "laatst_gezien": "2026-12-30T22:25:17.968927+01:00",
+      "laatst_gezien": "2026-12-30T22:30:26.421323+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Achterhoek",
@@ -63,7 +63,7 @@
         "Oost"
       ],
       "type": "DISRUPTION",
-      "voorbij": 0
+      "voorbij": 1
     },
     "72d2c6b7-bd7f-4c0e-9e6a-7cf67c1e2e35": {
       "afwezig": 0,
@@ -89,7 +89,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2026-12-30T22:25:17.968927+01:00",
+      "laatst_gezien": "2026-12-30T22:30:26.421323+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
