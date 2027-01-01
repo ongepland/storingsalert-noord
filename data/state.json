@@ -1,7 +1,7 @@
 {
   "actief": {
     "5e431656-04e4-4526-8f8a-698b0234fd30": {
-      "afwezig": 7,
+      "afwezig": 8,
       "alle_regios": false,
       "betreft": "niet herkend (landelijk bericht)",
       "eerst_gezien": "2026-12-17T00:35:13.245881+01:00",
@@ -57,7 +57,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2027-01-01T06:10:19.502250+01:00",
+      "laatst_gezien": "2027-01-01T06:15:25.389141+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
