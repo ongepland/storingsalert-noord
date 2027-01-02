@@ -5,23 +5,24 @@
       "eerst_gezien": "2027-01-02T09:05:28.123342+01:00",
       "geplaatst": {
         "advies": "",
-        "impact": "verstoring",
+        "impact": "vertraging",
         "prognose": 660,
         "vervangend_vervoer": ""
       },
       "getroffen": "Almelo – Hengelo; Zutphen – Hengelo",
-      "infoplus_publicatie": "2027-01-02T09:00:36+01:00",
+      "infoplus_publicatie": "2027-01-02T09:05:32+01:00",
       "infoplus_start": "2027-01-02T08:52:00+01:00",
       "inhoud": {
         "advies": "",
         "fase": "Gevolgen bekend",
         "oorzaak": "seinstoring",
-        "situatie": "Door een seinstoring: tussen Almelo en Hengelo is er een verstoring in de treindienst en tussen Zutphen en Hengelo is er een verstoring in de treindienst.",
+        "situatie": "Door een seinstoring: tussen Almelo en Hengelo is er vertraging en tussen Zutphen en Hengelo is er vertraging.",
         "titel": "Almelo - Hengelo; Zutphen - Hengelo",
         "vervangend_vervoer": "",
         "verwachting": "Dit duurt tot ongeveer 11:00 uur."
       },
-      "laatst_gezien": "2027-01-02T09:05:28.123342+01:00",
+      "laatst_geplaatst": "2027-01-02T09:10:16.000104+01:00",
+      "laatst_gezien": "2027-01-02T09:10:16.000104+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Twente",
@@ -55,7 +56,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2027-01-02T09:05:28.123342+01:00",
+      "laatst_gezien": "2027-01-02T09:10:16.000104+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
