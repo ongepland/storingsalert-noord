@@ -6,11 +6,11 @@
       "geplaatst": {
         "advies": "",
         "impact": "geen treinen",
-        "prognose": 1320,
+        "prognose": 1260,
         "vervangend_vervoer": "stopbussen"
       },
       "getroffen": "Winschoten – Bad Nieuweschans",
-      "infoplus_publicatie": "2027-01-02T19:29:11+01:00",
+      "infoplus_publicatie": "2027-01-02T19:51:29+01:00",
       "infoplus_start": "2027-01-02T18:59:00+01:00",
       "inhoud": {
         "advies": "",
@@ -19,9 +19,10 @@
         "situatie": "Door een seinstoring: tussen Winschoten en Bad Nieuweschans rijden er geen treinen.",
         "titel": "Groningen - Bad Nieuweschans",
         "vervangend_vervoer": "er rijden stopbussen",
-        "verwachting": "Dit duurt tot ongeveer 22:00 uur."
+        "verwachting": "Dit duurt tot ongeveer 21:00 uur."
       },
-      "laatst_gezien": "2027-01-02T19:50:19.094872+01:00",
+      "laatst_geplaatst": "2027-01-02T19:55:13.083111+01:00",
+      "laatst_gezien": "2027-01-02T19:55:13.083111+01:00",
       "opgelost": false,
       "reden": "label Arriva",
       "regio": "Groningen",
@@ -55,7 +56,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2027-01-02T19:50:19.094872+01:00",
+      "laatst_gezien": "2027-01-02T19:55:13.083111+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
