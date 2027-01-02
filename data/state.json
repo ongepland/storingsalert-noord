@@ -1,7 +1,7 @@
 {
   "actief": {
     "6070256": {
-      "afwezig": 1,
+      "afwezig": 2,
       "eerst_gezien": "2027-01-02T09:05:28.123342+01:00",
       "geplaatst": {
         "advies": "",
@@ -56,7 +56,7 @@
         "vervangend_vervoer": "",
         "verwachting": ""
       },
-      "laatst_gezien": "2027-01-02T09:20:15.840166+01:00",
+      "laatst_gezien": "2027-01-02T09:25:14.002687+01:00",
       "link": "https://www.ns.nl/reisplanner/#/",
       "opgelost": false,
       "reden": "calamiteit (wordt altijd gemeld)",
